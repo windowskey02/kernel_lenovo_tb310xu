@@ -1,0 +1,60 @@
+!<thin>
+//                                              876       `
+tee_core.o/
+tee_shm.o/
+tee_shm_pool.o/
+teei/400/tee/tee_core.o/
+teei/400/tee/tee_shm.o/
+teei/400/tee/tee_shm_pool.o/
+teei/400/tee/tee_client_api.o/
+teei/400/tee/soter/core.o/
+teei/400/tee/soter/call.o/
+teei/400/tz_driver/teei_client_main.o/
+teei/400/tz_driver/fdrv.o/
+teei/400/tz_driver/backward_driver.o/
+teei/400/tz_driver/irq_register.o/
+teei/400/tz_driver/notify_queue.o/
+teei/400/tz_driver/teei_fp.o/
+teei/400/tz_driver/teei_smc_call.o/
+teei/400/tz_driver/tz_log.o/
+teei/400/tz_driver/switch_queue.o/
+teei/400/tz_driver/teei_keymaster.o/
+teei/400/tz_driver/teei_cancel_cmd.o/
+teei/400/tz_driver/teei_client_transfer_data.o/
+teei/400/tz_driver/sysfs.o/
+teei/400/tz_driver/teei_task_link.o/
+teei/400/tz_vfs/vfsFun.o/
+teei/400/tz_vfs/fp_vendor.o/
+teei/400/teei_fp/fp_func.o/
+teei/400/ut_keymaster/ut_keymaster.o/
+teei/400/tz_dcih/tz_dcih.o/
+teei/400/tz_dcih/tz_dcih_test.o/
+/0              0           0     0     644     429648    `
+/12             0           0     0     644     178600    `
+/23             0           0     0     644     146416    `
+/39             0           0     0     644     465688    `
+/64             0           0     0     644     174568    `
+/88             0           0     0     644     140424    `
+/117            0           0     0     644     210544    `
+/148            0           0     0     644     118328    `
+/175            0           0     0     644     36984     `
+/202            0           0     0     644     259784    `
+/241            0           0     0     644     23656     `
+/268            0           0     0     644     32864     `
+/306            0           0     0     644     26896     `
+/341            0           0     0     644     25960     `
+/376            0           0     0     644     8848      `
+/406            0           0     0     644     12912     `
+/442            0           0     0     644     181600    `
+/471            0           0     0     644     167432    `
+/506            0           0     0     644     7616      `
+/543            0           0     0     644     7400      `
+/581            0           0     0     644     66064     `
+/629            0           0     0     644     202520    `
+/657            0           0     0     644     20104     `
+/694            0           0     0     644     203944    `
+/720            0           0     0     644     9232      `
+/749            0           0     0     644     203232    `
+/777            0           0     0     644     186736    `
+/815            0           0     0     644     142672    `
+/843            0           0     0     644     131056    `

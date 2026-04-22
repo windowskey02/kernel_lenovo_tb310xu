@@ -1,0 +1,55 @@
+!<thin>
+//                                              604       `
+tee/tee_core.o/
+tee/tee_shm.o/
+tee/tee_shm_pool.o/
+tee/tee_client_api.o/
+tee/soter/core.o/
+tee/soter/call.o/
+tz_driver/teei_client_main.o/
+tz_driver/fdrv.o/
+tz_driver/backward_driver.o/
+tz_driver/irq_register.o/
+tz_driver/notify_queue.o/
+tz_driver/teei_fp.o/
+tz_driver/teei_smc_call.o/
+tz_driver/tz_log.o/
+tz_driver/switch_queue.o/
+tz_driver/teei_keymaster.o/
+tz_driver/teei_cancel_cmd.o/
+tz_driver/teei_client_transfer_data.o/
+tz_driver/sysfs.o/
+tz_driver/teei_task_link.o/
+tz_vfs/vfsFun.o/
+tz_vfs/fp_vendor.o/
+teei_fp/fp_func.o/
+ut_keymaster/ut_keymaster.o/
+tz_dcih/tz_dcih.o/
+tz_dcih/tz_dcih_test.o/
+
+/0              0           0     0     644     465688    `
+/16             0           0     0     644     174568    `
+/31             0           0     0     644     140424    `
+/51             0           0     0     644     210544    `
+/73             0           0     0     644     118328    `
+/91             0           0     0     644     36984     `
+/109            0           0     0     644     259784    `
+/139            0           0     0     644     23656     `
+/157            0           0     0     644     32864     `
+/186            0           0     0     644     26896     `
+/212            0           0     0     644     25960     `
+/238            0           0     0     644     8848      `
+/259            0           0     0     644     12912     `
+/286            0           0     0     644     181600    `
+/306            0           0     0     644     167432    `
+/332            0           0     0     644     7616      `
+/360            0           0     0     644     7400      `
+/389            0           0     0     644     66064     `
+/428            0           0     0     644     202520    `
+/447            0           0     0     644     20104     `
+/475            0           0     0     644     203944    `
+/492            0           0     0     644     9232      `
+/512            0           0     0     644     203232    `
+/531            0           0     0     644     186736    `
+/560            0           0     0     644     142672    `
+/579            0           0     0     644     131056    `

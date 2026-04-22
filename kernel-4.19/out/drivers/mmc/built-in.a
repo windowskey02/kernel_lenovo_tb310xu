@@ -1,0 +1,55 @@
+!<thin>
+//                                              418       `
+core/core.o/
+core/bus.o/
+core/host.o/
+core/mmc.o/
+core/mmc_ops.o/
+core/sd.o/
+core/sd_ops.o/
+core/sdio.o/
+core/sdio_ops.o/
+core/sdio_bus.o/
+core/sdio_cis.o/
+core/sdio_io.o/
+core/sdio_irq.o/
+core/slot-gpio.o/
+core/pwrseq.o/
+core/pwrseq_simple.o/
+core/pwrseq_emmc.o/
+core/block.o/
+core/queue.o/
+core/mmc_crypto.o/
+core/crypto.o/
+core/mtk_mmc_block.o/
+host/mtk-sd.o/
+host/mtk-sd-dbg.o/
+host/cqhci.o/
+host/cqhci-crypto.o/
+
+/0              0           0     0     644     599712    `
+/13             0           0     0     644     207728    `
+/25             0           0     0     644     243080    `
+/38             0           0     0     644     316448    `
+/50             0           0     0     644     251656    `
+/66             0           0     0     644     271056    `
+/77             0           0     0     644     199216    `
+/92             0           0     0     644     242984    `
+/105            0           0     0     644     192240    `
+/122            0           0     0     644     213672    `
+/139            0           0     0     644     158760    `
+/156            0           0     0     644     244600    `
+/172            0           0     0     644     211344    `
+/189            0           0     0     644     189464    `
+/207            0           0     0     644     159448    `
+/222            0           0     0     644     166552    `
+/244            0           0     0     644     158232    `
+/264            0           0     0     644     489456    `
+/278            0           0     0     644     239672    `
+/292            0           0     0     644     207352    `
+/311            0           0     0     644     191560    `
+/326            0           0     0     644     292624    `
+/348            0           0     0     644     696752    `
+/363            0           0     0     644     245152    `
+/382            0           0     0     644     330456    `
+/396            0           0     0     644     176696    `

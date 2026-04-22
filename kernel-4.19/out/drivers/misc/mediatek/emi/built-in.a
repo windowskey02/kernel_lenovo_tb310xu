@@ -1,0 +1,19 @@
+!<thin>
+//                                              172       `
+mt6768/bwl_platform.o/
+mt6768/mpu_platform.o/
+mt6768/plat_debug_api.o/
+emi_ctrl_v1.o/
+submodule/bwl_v1.o/
+submodule/mpu_v1.o/
+submodule/elm_v2.o/
+submodule/pasr_api_v1.o/
+
+/0              0           0     0     644     19584     `
+/23             0           0     0     644     8760      `
+/46             0           0     0     644     94776     `
+/71             0           0     0     644     177312    `
+/86             0           0     0     644     152056    `
+/106            0           0     0     644     235184    `
+/126            0           0     0     644     157344    `
+/146            0           0     0     644     7040      `

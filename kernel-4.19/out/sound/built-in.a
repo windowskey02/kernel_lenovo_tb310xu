@@ -1,0 +1,171 @@
+!<thin>
+//                                              1870      `
+sound_core.o/
+core/sound.o/
+core/init.o/
+core/memory.o/
+core/control.o/
+core/misc.o/
+core/device.o/
+core/info.o/
+core/ctljack.o/
+core/jack.o/
+core/hwdep.o/
+core/timer.o/
+core/hrtimer.o/
+core/pcm.o/
+core/pcm_native.o/
+core/pcm_lib.o/
+core/pcm_misc.o/
+core/pcm_memory.o/
+core/memalloc.o/
+core/pcm_timer.o/
+core/seq_device.o/
+core/rawmidi.o/
+core/seq/seq.o/
+core/seq/seq_lock.o/
+core/seq/seq_clientmgr.o/
+core/seq/seq_memory.o/
+core/seq/seq_queue.o/
+core/seq/seq_fifo.o/
+core/seq/seq_prioq.o/
+core/seq/seq_timer.o/
+core/seq/seq_system.o/
+core/seq/seq_ports.o/
+core/seq/seq_info.o/
+core/seq/seq_dummy.o/
+core/seq/seq_midi.o/
+core/seq/seq_midi_event.o/
+usb/card.o/
+usb/clock.o/
+usb/endpoint.o/
+usb/format.o/
+usb/helper.o/
+usb/mixer.o/
+usb/mixer_quirks.o/
+usb/mixer_scarlett.o/
+usb/mixer_us16x08.o/
+usb/pcm.o/
+usb/power.o/
+usb/proc.o/
+usb/quirks.o/
+usb/stream.o/
+usb/validate.o/
+usb/midi.o/
+soc/soc-core.o/
+soc/soc-dapm.o/
+soc/soc-jack.o/
+soc/soc-utils.o/
+soc/soc-pcm.o/
+soc/soc-io.o/
+soc/soc-devres.o/
+soc/soc-ops.o/
+soc/codecs/richtek_spm_cls.o/
+soc/codecs/mt6358.o/
+soc/codecs/mt6660.o/
+soc/mediatek/common/mtk-mmap-ion.o/
+soc/mediatek/common/mtk-afe-platform-driver.o/
+soc/mediatek/common/mtk-afe-fe-dai.o/
+soc/mediatek/common/mtk-sram-manager.o/
+soc/mediatek/common/mtk-sp-pcm-ops.o/
+soc/mediatek/common/mtk-afe-debug.o/
+soc/mediatek/common/mtk-sp-spk-amp.o/
+soc/mediatek/common/mtk-usip.o/
+soc/mediatek/common/mtk-btcvsd.o/
+soc/mediatek/mt6768/mt6768-afe-pcm.o/
+soc/mediatek/mt6768/mt6768-afe-clk.o/
+soc/mediatek/mt6768/mt6768-afe-gpio.o/
+soc/mediatek/mt6768/mt6768-dai-adda.o/
+soc/mediatek/mt6768/mt6768-afe-control.o/
+soc/mediatek/mt6768/mt6768-dai-i2s.o/
+soc/mediatek/mt6768/mt6768-dai-hw-gain.o/
+soc/mediatek/mt6768/mt6768-dai-pcm.o/
+soc/mediatek/mt6768/mt6768-dai-hostless.o/
+soc/mediatek/mt6768/mt6768-misc-control.o/
+soc/mediatek/mt6768/mt6768-mt6358.o/
+last.o/
+
+/0              0           0     0     644     46384     `
+/14             0           0     0     644     161880    `
+/28             0           0     0     644     233424    `
+/41             0           0     0     644     59600     `
+/56             0           0     0     644     564688    `
+/72             0           0     0     644     13800     `
+/85             0           0     0     644     92872     `
+/100            0           0     0     644     219992    `
+/113            0           0     0     644     72864     `
+/129            0           0     0     644     172336    `
+/142            0           0     0     644     321856    `
+/156            0           0     0     644     489472    `
+/170            0           0     0     644     100176    `
+/186            0           0     0     644     330968    `
+/198            0           0     0     644     1516168   `
+/217            0           0     0     644     620168    `
+/233            0           0     0     644     161840    `
+/250            0           0     0     644     178840    `
+/269            0           0     0     644     143424    `
+/286            0           0     0     644     142152    `
+/304            0           0     0     644     165136    `
+/323            0           0     0     644     585544    `
+/339            0           0     0     644     117872    `
+/355            0           0     0     644     8600      `
+/376            0           0     0     644     432464    `
+/402            0           0     0     644     163256    `
+/425            0           0     0     644     222928    `
+/447            0           0     0     644     134344    `
+/468            0           0     0     644     31032     `
+/490            0           0     0     644     174504    `
+/512            0           0     0     644     126472    `
+/535            0           0     0     644     191584    `
+/557            0           0     0     644     123224    `
+/578            0           0     0     644     137672    `
+/600            0           0     0     644     131728    `
+/621            0           0     0     644     40272     `
+/648            0           0     0     644     346320    `
+/660            0           0     0     644     193488    `
+/673            0           0     0     644     233360    `
+/689            0           0     0     644     165336    `
+/703            0           0     0     644     133960    `
+/717            0           0     0     644     412336    `
+/730            0           0     0     644     309688    `
+/750            0           0     0     644     206464    `
+/772            0           0     0     644     209200    `
+/793            0           0     0     644     287896    `
+/804            0           0     0     644     135440    `
+/817            0           0     0     644     178176    `
+/829            0           0     0     644     253720    `
+/843            0           0     0     644     282808    `
+/857            0           0     0     644     17024     `
+/873            0           0     0     644     320008    `
+/885            0           0     0     644     760928    `
+/901            0           0     0     644     555912    `
+/917            0           0     0     644     292024    `
+/933            0           0     0     644     240936    `
+/950            0           0     0     644     440808    `
+/965            0           0     0     644     212920    `
+/979            0           0     0     644     204848    `
+/997            0           0     0     644     269240    `
+/1012           0           0     0     644     187192    `
+/1042           0           0     0     644     656896    `
+/1063           0           0     0     644     278704    `
+/1084           0           0     0     644     155928    `
+/1120           0           0     0     644     240576    `
+/1167           0           0     0     644     293256    `
+/1205           0           0     0     644     162088    `
+/1245           0           0     0     644     158216    `
+/1283           0           0     0     644     219192    `
+/1320           0           0     0     644     247712    `
+/1358           0           0     0     644     163696    `
+/1390           0           0     0     644     343704    `
+/1424           0           0     0     644     384808    `
+/1462           0           0     0     644     252520    `
+/1500           0           0     0     644     218016    `
+/1539           0           0     0     644     244312    `
+/1578           0           0     0     644     221336    `
+/1620           0           0     0     644     296120    `
+/1658           0           0     0     644     210864    `
+/1700           0           0     0     644     210720    `
+/1738           0           0     0     644     208560    `
+/1781           0           0     0     644     330800    `
+/1824           0           0     0     644     249728    `
+/1861           0           0     0     644     4816      `

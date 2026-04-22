@@ -1,0 +1,64 @@
+!<thin>
+//                                              852       `
+soc-core.o/
+soc-dapm.o/
+soc-jack.o/
+soc-utils.o/
+soc-pcm.o/
+soc-io.o/
+soc-devres.o/
+soc-ops.o/
+codecs/richtek_spm_cls.o/
+codecs/mt6358.o/
+codecs/mt6660.o/
+mediatek/common/mtk-mmap-ion.o/
+mediatek/common/mtk-afe-platform-driver.o/
+mediatek/common/mtk-afe-fe-dai.o/
+mediatek/common/mtk-sram-manager.o/
+mediatek/common/mtk-sp-pcm-ops.o/
+mediatek/common/mtk-afe-debug.o/
+mediatek/common/mtk-sp-spk-amp.o/
+mediatek/common/mtk-usip.o/
+mediatek/common/mtk-btcvsd.o/
+mediatek/mt6768/mt6768-afe-pcm.o/
+mediatek/mt6768/mt6768-afe-clk.o/
+mediatek/mt6768/mt6768-afe-gpio.o/
+mediatek/mt6768/mt6768-dai-adda.o/
+mediatek/mt6768/mt6768-afe-control.o/
+mediatek/mt6768/mt6768-dai-i2s.o/
+mediatek/mt6768/mt6768-dai-hw-gain.o/
+mediatek/mt6768/mt6768-dai-pcm.o/
+mediatek/mt6768/mt6768-dai-hostless.o/
+mediatek/mt6768/mt6768-misc-control.o/
+mediatek/mt6768/mt6768-mt6358.o/
+/0              0           0     0     644     760928    `
+/12             0           0     0     644     555912    `
+/24             0           0     0     644     292024    `
+/36             0           0     0     644     240936    `
+/49             0           0     0     644     440808    `
+/60             0           0     0     644     212920    `
+/70             0           0     0     644     204848    `
+/84             0           0     0     644     269240    `
+/95             0           0     0     644     187192    `
+/121            0           0     0     644     656896    `
+/138            0           0     0     644     278704    `
+/155            0           0     0     644     155928    `
+/187            0           0     0     644     240576    `
+/230            0           0     0     644     293256    `
+/264            0           0     0     644     162088    `
+/300            0           0     0     644     158216    `
+/334            0           0     0     644     219192    `
+/367            0           0     0     644     247712    `
+/401            0           0     0     644     163696    `
+/429            0           0     0     644     343704    `
+/459            0           0     0     644     384808    `
+/493            0           0     0     644     252520    `
+/527            0           0     0     644     218016    `
+/562            0           0     0     644     244312    `
+/597            0           0     0     644     221336    `
+/635            0           0     0     644     296120    `
+/669            0           0     0     644     210864    `
+/707            0           0     0     644     210720    `
+/741            0           0     0     644     208560    `
+/780            0           0     0     644     330800    `
+/819            0           0     0     644     249728    `

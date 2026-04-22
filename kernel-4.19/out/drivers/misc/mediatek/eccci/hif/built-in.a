@@ -1,0 +1,21 @@
+!<thin>
+//                                              156       `
+ccci_hif.o/
+ccci_cldma_plat.o/
+ccci_hif_cldma.o/
+ccci_hif_dpmaif.o/
+dpmaif_drv.o/
+ccci_debug_info.o/
+net_speed_monitor.o/
+ccci_ringbuf.o/
+ccci_hif_ccif.o/
+
+/0              0           0     0     644     293136    `
+/12             0           0     0     644     51656     `
+/31             0           0     0     644     891256    `
+/49             0           0     0     644     793864    `
+/68             0           0     0     644     111144    `
+/82             0           0     0     644     14584     `
+/101            0           0     0     644     283800    `
+/122            0           0     0     644     67136     `
+/138            0           0     0     644     733016    `

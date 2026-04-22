@@ -1,0 +1,13 @@
+!<thin>
+//                                              94        `
+videobuf2-core.o/
+vb2-trace.o/
+videobuf2-v4l2.o/
+videobuf2-memops.o/
+videobuf2-dma-contig.o/
+
+/0              0           0     0     644     357336    `
+/18             0           0     0     644     227568    `
+/31             0           0     0     644     285152    `
+/49             0           0     0     644     139136    `
+/69             0           0     0     644     205568    `

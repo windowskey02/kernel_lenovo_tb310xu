@@ -1,0 +1,20 @@
+!<thin>
+//                                              202       `
+mt6768/external_display.o/
+mt6768/mtk_extd_mgr.o/
+mt6768/extd_debug.o/
+mt6768/extd_utils.o/
+mt6768/extd_hdmi.o/
+mt6768/extd_epd.o/
+mt6768/extd_lcm.o/
+mt6768/extd_multi_control.o/
+mt6768/extd_factory.o/
+/0              0           0     0     644     721544    `
+/27             0           0     0     644     240280    `
+/50             0           0     0     644     968       `
+/71             0           0     0     644     18536     `
+/92             0           0     0     644     4688      `
+/112            0           0     0     644     4680      `
+/131            0           0     0     644     4672      `
+/150            0           0     0     644     238328    `
+/179            0           0     0     644     5296      `

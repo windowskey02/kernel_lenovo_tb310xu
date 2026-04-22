@@ -1,0 +1,12 @@
+!<thin>
+//                                              148       `
+common/v1/eeprom_driver.o/
+common/v1/eeprom_i2c_common_driver.o/
+mt6768/eeprom_i2c_custom_driver.o/
+mt6768/cam_cal_list.o/
+mt6768/eeprom_i2c_dev.o/
+/0              0           0     0     644     450992    `
+/27             0           0     0     644     143992    `
+/65             0           0     0     644     152336    `
+/100            0           0     0     644     70440     `
+/123            0           0     0     644     5064      `

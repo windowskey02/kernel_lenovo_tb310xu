@@ -1,0 +1,17 @@
+!<thin>
+//                                              130       `
+mtk_ta.o/
+mtk_cooler_mutt.o/
+mtk_cooler_bcct_v2.o/
+mtk_cooler_atm.o/
+mtk_cooler_dtm.o/
+mtk_cooler_sysrst.o/
+mtk_cooler_VR_FPS.o/
+
+/0              0           0     0     644     354336    `
+/10             0           0     0     644     297872    `
+/29             0           0     0     644     352320    `
+/51             0           0     0     644     451904    `
+/69             0           0     0     644     174064    `
+/87             0           0     0     644     159624    `
+/108            0           0     0     644     161192    `

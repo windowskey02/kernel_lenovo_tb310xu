@@ -1,0 +1,28 @@
+!<thin>
+//                                              204       `
+pmic_ipi.o/
+mt6358_gauge.o/
+pmic.o/
+pmic_common.o/
+pmic_debugfs.o/
+pmic_irq.o/
+pmic_initial_setting.o/
+pmic_api.o/
+pmic_auxadc.o/
+regulator_codegen.o/
+pmic_lp_api.o/
+pmic_efuse.o/
+pmic_throttling_dlpt.o/
+/0              0           0     0     644     12808     `
+/12             0           0     0     644     888376    `
+/28             0           0     0     644     503456    `
+/36             0           0     0     644     372568    `
+/51             0           0     0     644     472648    `
+/67             0           0     0     644     503208    `
+/79             0           0     0     644     481072    `
+/103            0           0     0     644     3672392   `
+/115            0           0     0     644     668392    `
+/130            0           0     0     644     852288    `
+/151            0           0     0     644     38120     `
+/166            0           0     0     644     312000    `
+/180            0           0     0     644     785352    `

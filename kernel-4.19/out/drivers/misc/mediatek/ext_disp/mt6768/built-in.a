@@ -1,0 +1,21 @@
+!<thin>
+//                                              140       `
+external_display.o/
+mtk_extd_mgr.o/
+extd_debug.o/
+extd_utils.o/
+extd_hdmi.o/
+extd_epd.o/
+extd_lcm.o/
+extd_multi_control.o/
+extd_factory.o/
+
+/0              0           0     0     644     721544    `
+/20             0           0     0     644     240280    `
+/36             0           0     0     644     968       `
+/50             0           0     0     644     18536     `
+/64             0           0     0     644     4688      `
+/77             0           0     0     644     4680      `
+/89             0           0     0     644     4672      `
+/101            0           0     0     644     238328    `
+/123            0           0     0     644     5296      `

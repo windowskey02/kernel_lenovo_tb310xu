@@ -1,0 +1,277 @@
+/* charger start */
+#include <dt-bindings/usb/pd.h>
+&extcon_usb {
+	vbus = <&sgm41542_regulator>,<&sc_regulator>;
+};
+
+&i2c5 {
+	clock-frequency = <400000>;
+
+	sgm41512@0b {
+		status = "okay";
+		reg = <0x0b>;
+		compatible = "sgm,sgm41542";
+		interrupt-parent = <&pio>;
+		interrupts = <7 0>;
+		sgm,irq-gpio = <&pio 7 0>;
+		sgm,chg-en-gpio = <&pio 166 0>;
+		//io-channels = <&pmic_auxadc AUXADC_VCDT>;
+		//io-channel-names = "pmic_vbus";
+
+		sgm41542_regulator: sgm41542_vbus {
+			regulator-name = "charger-vbus";
+			regulator-compatible = "sgm41542-otg-vbus";
+		};
+	};
+
+	sc89890@6a {
+		compatible = "southchip,sc89890h";
+		status = "okay";
+		reg = <0x6a>;
+		sc,irq-gpio = <&pio 7 0>;
+		sc,chg-en-gpio = <&pio 166 0>;
+		//sc,otg-en-gpio = <&pio 42 0>;
+		//io-channels = <&pmic_auxadc AUXADC_VCDT>;
+		//io-channel-names = "pmic_vbus";
+
+		sc_regulator: sc89890h_vbus {
+			regulator-name = "charger-vbus";
+			regulator-compatible = "sc89890h-otg-vbus";
+		};
+	};
+};
+
+&i2c0 {
+	clock-frequency = <400000>;
+	status = "okay";
+
+	aw35615@22 {
+		compatible = "awinic,aw35615";
+		reg = <0x22>;
+		awinic,int_n = <&pio 41 0>;
+		status = "okay";
+	};
+
+	rt1711h@4e {
+		compatible = "richtek,usb_type_c";
+		reg = <0x4e>;
+		status = "okay";
+		rt-tcpc,name = "type_c_port0"; /* tcpc_device's name */
+		rt-tcpc,role_def = <5>; /* 0: Unknown, 1: SNK, 2: SRC */
+					/* 3: DRP, 4: Try.SRC, 5: Try.SNK */
+		rt-tcpc,rp_level = <0>; /* 0: Default, 1: 1.5, 2: 3.0 */
+		rt-tcpc,vconn_supply  = <1>;  /* 0: Never, 1: Always, */
+					      /* 2: EMarkOnly, 3: StartOnly */
+		rt-tcpc,notifier_supply_num = <2>;
+		rt1711pd,intr_gpio = <&pio 41 0>;
+		pd-data {
+			pd,vid = <0x29cf>;
+			pd,pid = <0x1711>;
+			pd,source-cap-ext = /bits/ 8 <0xcf 0x29 0x11 0x17
+						      0x00 0x00 0x00 0x00
+						      0x00 0x00 0x00 0x00
+						      0x00 0x00 0x00 0x00
+						      0x00 0x00 0x00 0x00
+						      0x00 0x00 0x01 0x02
+						      0x00>;
+			pd,mfrs = "RichtekTCPC";
+
+			/*
+			 *	VSAFE5V = 0, MAX_POWER = 1, CUSTOM = 2,
+			 *	MAX_POWER_LV = 0x21, MAX_POWER_LVIC = 0x31
+			 *	MAX_POWER_HV = 0x41, MAX_POWER_HVIC = 0x51
+			 */
+			pd,charging_policy= <0x31>;
+
+			/*
+			 * Fixed 5V, 500 mA <0x00019032>
+			 * Fixed 5V, 1A <0x00019064>
+			 * Fixed 5V, 2A <0x000190c8>
+			 * Fixed 5V, 3A <0x0001912c>
+			 * Fixed 9V, 500 mA <0x0002d032>
+			 * Fixed 9V, 1A <0x0002d064>
+			 * Fixed 9V, 2A <0x0002d0c8>
+			 * Fixed 9V, 3A <0x0002d12c>
+			 * Variable 5-9V, 1A <0x8642d064>
+			 * Variable 5-9V, 2A <0x8642d0c8>
+			 * Variable 5-9V, 3A <0x8642d12c>
+			 * PPS 3V~5.9V, 3A <0xC0761E3C>
+			 */
+			pd,source-pdo-size = <1>;
+			pd,source-pdo-data = <0x00019032>;
+			pd,sink-pdo-size = <1>;
+			//pd,sink-pdo-data = <0x000190c8 0x0002d0c8>;
+			pd,sink-pdo-data = <0x0001912c>;
+			
+			/*
+			 * No DP, host + device
+			 *	pd,id-vdo-size = <6>;
+			 *	pd,id-vdo-data = <0xd14029cf 0x0 0x17110000
+						  0x61000000 0x0 0x41000000>;
+			 * With DP
+			 *	pd,id-vdo-size = <6>;
+			 *	pd,id-vdo-data = <0xd54029cf 0x0 0x17110000
+						  0x61000000 0x0 0x41000000>;
+			 */
+
+			pd,id-vdo-size = <6>;
+			pd,id-vdo-data = <0xd14029cf 0x0 0x17110000
+					  0x61000000 0x0 0x41000000>;
+
+			bat,nr = <1>;
+			pd,country_nr = <0>;
+
+			bat-info0 {
+				bat,vid = <0x29cf>;
+				bat,pid = <0x1711>;
+				bat,mfrs = "bat1";
+				bat,design_cap = <3000>;
+			};
+
+			//bat-info1 {
+			//	bat,vid = <0x8abc>;
+			//	bat,pid = <0x5234>;
+			//	bat,mfrs = "bat2";
+			//	bat,design_cap = <4000>;
+			//};
+
+			//country0 {
+			//	pd,country_code = <0x5457>;
+			//	pd,country_len = <2>; /* max len = 26 */
+			//	pd,country_data = <0xff 0xff>;
+			//};
+
+			//country1 {
+			//	pd,country_code = <0x5553>;
+			//	pd,country_len = <3>; /* max len = 26 */
+			//	pd,country_data = <0xf1 0xf2 0xf3>;
+			//};
+		};
+		dpm_caps {
+			local_dr_power;
+			local_dr_data;
+			//local_ext_power;
+			local_usb_comm;
+			//local_usb_suspend;
+			//local_high_cap;
+			//local_give_back;
+			local_no_suspend;
+			local_vconn_supply;
+
+			//attempt_discover_cable_dfp;
+			attempt_enter_dp_mode;
+			attempt_discover_cable;
+			attempt_discover_id;
+
+			/* 0: disable, 1: prefer_snk, 2: prefer_src */
+			pr_check = <0>;
+			//pr_reject_as_source;
+			//pr_reject_as_sink;
+			//pr_check_gp_source;
+			//pr_check_gp_sink;
+
+			/* 0: disable, 1: prefer_ufp, 2: prefer_dfp */
+			dr_check = <0>;
+			//dr_reject_as_dfp;
+			//dr_reject_as_ufp;
+		};
+		displayport {
+			/* connection type = "both", "ufp_d", "dfp_d" */
+			1st_connection = "dfp_d";
+			2nd_connection = "dfp_d";
+			signal,dp_v13;
+			//signal,dp_gen2;
+			//usbr20_not_used;
+			typec,receptacle;
+			ufp_d {
+				//pin_assignment,mode_a;
+				//pin_assignment,mode_b;
+				//pin_assignment,mode_c;
+				//pin_assignment,mode_d;
+				//pin_assignment,mode_e;
+			};
+			dfp_d {
+				//pin_assignment,mode_a;
+				//pin_assignment,mode_b;
+				pin_assignment,mode_c;
+				pin_assignment,mode_d;
+				pin_assignment,mode_e;
+				//pin_assignment,mode_f;
+			};
+		};
+	};
+};
+
+&charger {
+	compatible = "mediatek,charger";
+	algorithm_name = "SwitchCharging";
+	enable_sw_jeita;
+	/* enable_pe_plus; */
+	/* enable_pe_2; */
+	/* enable_pe_3; */
+	/* enable_pe_4; */
+	enable_type_c;
+	power_path_support;
+	enable_dynamic_mivr;
+	disable_pd_dual;
+	bootmode = <&chosen>;
+
+	/* common */
+	battery_cv = <4430000>;
+	max_charger_voltage = <6500000>;
+	min_charger_voltage = <4600000>;
+
+	/* dynamic mivr */
+	min_charger_voltage_1 = <4400000>;
+	min_charger_voltage_2 = <4200000>;
+	max_dmivr_charger_current = <1400000>;
+
+	/* charging current */
+	usb_charger_current_suspend = <0>;
+	usb_charger_current_unconfigured = <70000>;
+	usb_charger_current_configured = <500000>;
+	usb_charger_current = <500000>;
+	ac_charger_current = <2000000>;
+	ac_charger_input_current = <2000000>;
+	non_std_ac_charger_current = <500000>;
+	float_ac_charger_current = <500000>;
+	charging_host_charger_current = <1500000>;
+	apple_1_0a_charger_current = <650000>;
+	apple_2_1a_charger_current = <800000>;
+	ta_ac_charger_current = <3000000>;
+
+	/* sw jeita */
+	jeita_temp_above_t4_cv = <4200000>;
+	jeita_temp_t3_to_t4_cv = <4200000>;
+	jeita_temp_t2_to_t3_cv = <4430000>;
+	jeita_temp_t1_to_t2_cv = <4430000>;
+	jeita_temp_t0_to_t1_cv = <4430000>;
+	jeita_temp_below_t0_cv = <4430000>;
+	jeita_temp_above_t4_cc = <0>;
+	jeita_temp_t3_to_t4_cc = <2500000>;
+	jeita_temp_t2_to_t3_cc = <3500000>;
+	jeita_temp_t1_to_t2_cc = <1000000>;
+	jeita_temp_t0_to_t1_cc = <0>;
+	jeita_temp_below_t0_cc = <0>;
+	temp_t4_thres = <50>;
+	temp_t4_thres_minus_x_degree = <48>;
+	temp_t3_thres = <45>;
+	temp_t3_thres_minus_x_degree = <44>;
+	temp_t2_thres = <15>;
+	temp_t2_thres_plus_x_degree = <16>;
+	temp_t2_thres_minus_x_degree = <14>;
+	temp_t1_thres = <0>;
+	temp_t1_thres_plus_x_degree = <2>;
+	temp_t0_thres = <0>;
+	temp_t0_thres_plus_x_degree = <0>;
+	temp_neg_10_thres = <0>;
+
+	/* battery temperature protection */
+	enable_min_charge_temp;
+	min_charge_temp = <0>;
+	min_charge_temp_plus_x_degree = <2>;
+	max_charge_temp = <50>;
+	max_charge_temp_minus_x_degree = <48>;
+};
+
+/* charger end */

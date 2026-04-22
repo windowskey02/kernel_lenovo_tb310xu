@@ -1,0 +1,10 @@
+!<thin>
+//                                              124       `
+common/connectivity_build_in_adapter.o/
+common/wmt_build_in_adapter.o/
+power_throttling/adapter.o/
+power_throttling/core.o/
+/0              0           0     0     644     651112    `
+/40             0           0     0     644     170264    `
+/71             0           0     0     644     169784    `
+/99             0           0     0     644     33600     `

@@ -1,0 +1,52 @@
+!<thin>
+//                                              428       `
+usbstring.o/
+config.o/
+epautoconf.o/
+composite.o/
+functions.o/
+configfs.o/
+u_f.o/
+meta.o/
+udc/core.o/
+udc/trace.o/
+function/f_acm.o/
+function/u_serial.o/
+function/f_serial.o/
+function/u_ether.o/
+function/f_rndis.o/
+function/rndis.o/
+function/f_mass_storage.o/
+function/storage_common.o/
+function/f_fs.o/
+function/f_midi.o/
+function/f_hid.o/
+function/f_accessory.o/
+function/f_audio_source.o/
+function/f_mtp.o/
+function/f_ptp.o/
+/0              0           0     0     644     7344      `
+/13             0           0     0     644     164640    `
+/23             0           0     0     644     146672    `
+/37             0           0     0     644     339992    `
+/50             0           0     0     644     160640    `
+/63             0           0     0     644     368728    `
+/75             0           0     0     644     13504     `
+/82             0           0     0     644     283488    `
+/90             0           0     0     644     412656    `
+/102            0           0     0     644     272656    `
+/115            0           0     0     644     195080    `
+/133            0           0     0     644     280840    `
+/154            0           0     0     644     168616    `
+/175            0           0     0     644     497048    `
+/195            0           0     0     644     347920    `
+/215            0           0     0     644     374064    `
+/233            0           0     0     644     492144    `
+/260            0           0     0     644     234816    `
+/287            0           0     0     644     546032    `
+/304            0           0     0     644     268120    `
+/323            0           0     0     644     267488    `
+/341            0           0     0     644     370472    `
+/365            0           0     0     644     250376    `
+/392            0           0     0     644     469664    `
+/410            0           0     0     644     148144    `

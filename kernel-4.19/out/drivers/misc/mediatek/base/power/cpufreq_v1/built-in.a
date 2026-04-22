@@ -1,0 +1,14 @@
+!<thin>
+//                                              182       `
+src/v2/mtk_cpufreq_main.o/
+src/v2/mtk_cpufreq_interface.o/
+src/v2/mtk_cpufreq_api.o/
+src/v2/mtk_cpufreq_debug.o/
+src/v2/mtk_cpufreq_hybrid.o/
+src/mach/mt6768/mtk_cpufreq_platform.o/
+/0              0           0     0     644     299192    `
+/27             0           0     0     644     252976    `
+/59             0           0     0     644     256808    `
+/85             0           0     0     644     176712    `
+/113            0           0     0     644     306336    `
+/142            0           0     0     644     228408    `

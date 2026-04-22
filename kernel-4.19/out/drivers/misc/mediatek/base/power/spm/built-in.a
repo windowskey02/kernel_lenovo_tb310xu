@@ -1,0 +1,71 @@
+!<thin>
+//                                              990       `
+common_v1/mtk_idle_fs/mtk_lp_kernfs.o/
+common_v1/mtk_idle_fs/mtk_lp_sysfs.o/
+common_v1/mtk_idle_fs/mtk_idle_sysfs.o/
+common_v1/mtk_idle_fs/mtk_lp_sysfs_procfs.o/
+common_v1/mtk_idle.o/
+common_v1/mtk_idle_select.o/
+common_v1/mtk_idle_internal.o/
+common_v1/mtk_idle_profile.o/
+common_v1/mtk_idle_twam.o/
+common_v1/mtk_spm_resource_req.o/
+common_v1/mtk_sleep.o/
+common_v1/mtk_sleep_init.o/
+common_v1/mtk_vcore_dvfs.o/
+common_v1/mtk_idle_module.o/
+common_v1/mtk_idle_export_legacy.o/
+mt6768/mtk_spm.o/
+mt6768/mtk_spm_twam.o/
+mt6768/mtk_spm_irq.o/
+mt6768/mtk_spm_dram.o/
+mt6768/mtk_spm_internal.o/
+mt6768/mtk_spm_suspend.o/
+mt6768/mtk_spm_suspend_process.o/
+mt6768/mtk_sspm.o/
+mt6768/mtk_spm_power.o/
+mt6768/mtk_spm_fs.o/
+mt6768/mtk_spm_utils.o/
+mt6768/mtk_idle_cond_check.o/
+mt6768/mtk_spm_idle.o/
+mt6768/mtk_spm_vcore_dvfs.o/
+mt6768/mtk_idle_module_plat.o/
+mt6768/mtk_spm_resource_req_console.o/
+mt6768/models/mtk_idle_dram.o/
+mt6768/models/mtk_idle_syspll.o/
+mt6768/models/mtk_idle_bus26m.o/
+
+/0              0           0     0     644     129160    `
+/39             0           0     0     644     13248     `
+/77             0           0     0     644     115696    `
+/117            0           0     0     644     118768    `
+/162            0           0     0     644     23096     `
+/184            0           0     0     644     10808     `
+/213            0           0     0     644     17368     `
+/244            0           0     0     644     25720     `
+/274            0           0     0     644     9608      `
+/301            0           0     0     644     160088    `
+/335            0           0     0     644     202848    `
+/358            0           0     0     644     5544      `
+/386            0           0     0     644     10864     `
+/414            0           0     0     644     72488     `
+/443            0           0     0     644     8168      `
+/479            0           0     0     644     215456    `
+/497            0           0     0     644     28168     `
+/520            0           0     0     644     158264    `
+/542            0           0     0     644     11256     `
+/565            0           0     0     644     37280     `
+/592            0           0     0     644     199704    `
+/618            0           0     0     644     16680     `
+/652            0           0     0     644     16896     `
+/671            0           0     0     644     11744     `
+/695            0           0     0     644     215168    `
+/716            0           0     0     644     167208    `
+/740            0           0     0     644     158040    `
+/770            0           0     0     644     189120    `
+/793            0           0     0     644     28864     `
+/822            0           0     0     644     134176    `
+/853            0           0     0     644     34192     `
+/892            0           0     0     644     21480     `
+/923            0           0     0     644     20424     `
+/956            0           0     0     644     21040     `

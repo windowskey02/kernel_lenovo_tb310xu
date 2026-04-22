@@ -1,0 +1,26 @@
+!<thin>
+//                                              318       `
+focaltech_core.o/
+focaltech_ex_fun.o/
+focaltech_ex_mode.o/
+focaltech_gesture.o/
+focaltech_esdcheck.o/
+focaltech_point_report_check.o/
+focaltech_proximity.o/
+focaltech_test/focaltech_test.o/
+focaltech_test/focaltech_test_ini.o/
+focaltech_test/supported_ic/focaltech_test_ft8201ab.o/
+focaltech_flash.o/
+focaltech_spi.o/
+/0              0           0     0     644     287320    `
+/18             0           0     0     644     267152    `
+/38             0           0     0     644     194720    `
+/59             0           0     0     644     194024    `
+/80             0           0     0     644     191728    `
+/102            0           0     0     644     174208    `
+/134            0           0     0     644     984       `
+/157            0           0     0     644     373888    `
+/190            0           0     0     644     364880    `
+/227            0           0     0     644     218392    `
+/282            0           0     0     644     410448    `
+/301            0           0     0     644     193536    `

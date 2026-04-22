@@ -1,0 +1,12 @@
+&i2c0 {
+	clock-frequency = <400000>;
+	status = "okay";
+
+	aw35615@22 {
+		compatible = "awinic,aw35615";
+		reg = <0x22>;
+		awinic,int_n = <&pio 41 0>;
+		status = "okay";
+		dev-conn = <&usb>;
+     };
+};

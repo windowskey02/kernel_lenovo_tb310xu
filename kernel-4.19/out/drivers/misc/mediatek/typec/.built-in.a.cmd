@@ -1,0 +1,1 @@
+cmd_drivers/misc/mediatek/typec/built-in.a :=  rm -f drivers/misc/mediatek/typec/built-in.a; llvm-ar rcSTPD drivers/misc/mediatek/typec/built-in.a drivers/misc/mediatek/typec/tcpc/built-in.a drivers/misc/mediatek/typec/switch/built-in.a

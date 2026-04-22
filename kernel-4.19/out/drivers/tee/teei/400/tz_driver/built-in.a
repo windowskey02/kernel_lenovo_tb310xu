@@ -1,0 +1,30 @@
+!<thin>
+//                                              226       `
+teei_client_main.o/
+fdrv.o/
+backward_driver.o/
+irq_register.o/
+notify_queue.o/
+teei_fp.o/
+teei_smc_call.o/
+tz_log.o/
+switch_queue.o/
+teei_keymaster.o/
+teei_cancel_cmd.o/
+teei_client_transfer_data.o/
+sysfs.o/
+teei_task_link.o/
+/0              0           0     0     644     259784    `
+/20             0           0     0     644     23656     `
+/28             0           0     0     644     32864     `
+/47             0           0     0     644     26896     `
+/63             0           0     0     644     25960     `
+/79             0           0     0     644     8848      `
+/90             0           0     0     644     12912     `
+/107            0           0     0     644     181600    `
+/117            0           0     0     644     167432    `
+/133            0           0     0     644     7616      `
+/151            0           0     0     644     7400      `
+/170            0           0     0     644     66064     `
+/199            0           0     0     644     202520    `
+/208            0           0     0     644     20104     `

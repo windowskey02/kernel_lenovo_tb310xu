@@ -1,0 +1,41 @@
+!<thin>
+//                                              378       `
+mtk_spm.o/
+mtk_spm_twam.o/
+mtk_spm_irq.o/
+mtk_spm_dram.o/
+mtk_spm_internal.o/
+mtk_spm_suspend.o/
+mtk_spm_suspend_process.o/
+mtk_sspm.o/
+mtk_spm_power.o/
+mtk_spm_fs.o/
+mtk_spm_utils.o/
+mtk_idle_cond_check.o/
+mtk_spm_idle.o/
+mtk_spm_vcore_dvfs.o/
+mtk_idle_module_plat.o/
+mtk_spm_resource_req_console.o/
+models/mtk_idle_dram.o/
+models/mtk_idle_syspll.o/
+models/mtk_idle_bus26m.o/
+
+/0              0           0     0     644     215456    `
+/11             0           0     0     644     28168     `
+/27             0           0     0     644     158264    `
+/42             0           0     0     644     11256     `
+/58             0           0     0     644     37280     `
+/78             0           0     0     644     199704    `
+/97             0           0     0     644     16680     `
+/124            0           0     0     644     16896     `
+/136            0           0     0     644     11744     `
+/153            0           0     0     644     215168    `
+/167            0           0     0     644     167208    `
+/184            0           0     0     644     158040    `
+/207            0           0     0     644     189120    `
+/223            0           0     0     644     28864     `
+/245            0           0     0     644     134176    `
+/269            0           0     0     644     34192     `
+/301            0           0     0     644     21480     `
+/325            0           0     0     644     20424     `
+/351            0           0     0     644     21040     `

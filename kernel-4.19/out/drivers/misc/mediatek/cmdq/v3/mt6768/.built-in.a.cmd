@@ -1,0 +1,1 @@
+cmd_drivers/misc/mediatek/cmdq/v3/mt6768/built-in.a :=  rm -f drivers/misc/mediatek/cmdq/v3/mt6768/built-in.a; llvm-ar rcSTPD drivers/misc/mediatek/cmdq/v3/mt6768/built-in.a drivers/misc/mediatek/cmdq/v3/mt6768/cmdq_mdp.o

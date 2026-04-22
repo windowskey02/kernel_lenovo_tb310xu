@@ -1,0 +1,17 @@
+!<thin>
+//                                              220       `
+devfreq.o/
+helio-dvfsrc-ipi.o/
+helio-dvfsrc-v2/helio-dvfsrc.o/
+helio-dvfsrc-v2/helio-dvfsrc-mt6768.o/
+helio-dvfsrc-v2/helio-dvfsrc-opp-mt6768.o/
+helio-dvfsrc-v2/helio-dvfsrc-opp.o/
+helio-dvfsrc-v2/helio-dvfsrc-sysfs.o/
+
+/0              0           0     0     644     235632    `
+/11             0           0     0     644     51800     `
+/31             0           0     0     644     235136    `
+/63             0           0     0     644     512312    `
+/102            0           0     0     644     124104    `
+/145            0           0     0     644     19864     `
+/181            0           0     0     644     108832    `

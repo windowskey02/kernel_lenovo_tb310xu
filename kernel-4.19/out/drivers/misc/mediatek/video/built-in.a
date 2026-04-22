@@ -1,0 +1,103 @@
+!<thin>
+//                                              1454      `
+mt6768/dispsys/ddp_ovl.o/
+mt6768/dispsys/ddp_rdma_ex.o/
+mt6768/dispsys/ddp_wdma_ex.o/
+mt6768/dispsys/ddp_dsi.o/
+mt6768/dispsys/ddp_clkmgr.o/
+mt6768/dispsys/ddp_rsz.o/
+mt6768/dispsys/ddp_drv.o/
+mt6768/dispsys/ddp_path.o/
+mt6768/dispsys/ddp_mutex.o/
+mt6768/dispsys/ddp_m4u.o/
+mt6768/dispsys/ddp_debug.o/
+mt6768/dispsys/ddp_dump.o/
+mt6768/dispsys/ddp_manager.o/
+mt6768/dispsys/ddp_irq.o/
+mt6768/dispsys/ddp_info.o/
+mt6768/dispsys/ddp_color_format.o/
+mt6768/dispsys/ddp_pwm_mux.o/
+mt6768/dispsys/ddp_disp_bdg.o/
+mt6768/dispsys/ddp_mmp.o/
+mt6768/dispsys/ddp_met.o/
+mt6768/dispsys/display_recorder.o/
+mt6768/videox/mtkfb_console.o/
+mt6768/videox/disp_assert_layer.o/
+mt6768/videox/mtkfb.o/
+mt6768/videox/mtkfb_fence.o/
+mt6768/videox/fbconfig_kdebug.o/
+mt6768/videox/mtkfb_vsync.o/
+mt6768/videox/disp_cust.o/
+mt6768/videox/debug.o/
+mt6768/videox/primary_display.o/
+mt6768/videox/disp_lowpower.o/
+mt6768/videox/disp_recovery.o/
+mt6768/videox/disp_lcm.o/
+mt6768/videox/disp_utils.o/
+mt6768/videox/mtk_disp_mgr.o/
+mt6768/videox/compat_mtk_disp_mgr.o/
+mt6768/videox/disp_helper.o/
+mt6768/videox/disp_dts_gpio.o/
+mt6768/videox/disp_rect.o/
+mt6768/videox/disp_arr.o/
+mt6768/videox/disp_partial.o/
+mt6768/videox/mtk_ovl.o/
+mt6768/videox/layering_rule.o/
+mt6768/videox/frame_queue.o/
+common/pwm10/ddp_pwm.o/
+common/corr10/ddp_dither.o/
+common/corr10/ddp_gamma.o/
+common/color20/ddp_color.o/
+common/aal30/ddp_aal.o/
+common/layering_rule_base/v1.1/layering_rule_base.o/
+
+/0              0           0     0     644     1125696   `
+/26             0           0     0     644     729976    `
+/56             0           0     0     644     737984    `
+/86             0           0     0     644     2841320   `
+/112            0           0     0     644     265368    `
+/141            0           0     0     644     354200    `
+/167            0           0     0     644     258512    `
+/193            0           0     0     644     356528    `
+/220            0           0     0     644     317672    `
+/248            0           0     0     644     240864    `
+/274            0           0     0     644     269752    `
+/302            0           0     0     644     525960    `
+/329            0           0     0     644     437032    `
+/359            0           0     0     644     268560    `
+/385            0           0     0     644     82464     `
+/412            0           0     0     644     23160     `
+/447            0           0     0     644     197888    `
+/477            0           0     0     644     1000888   `
+/508            0           0     0     644     63200     `
+/534            0           0     0     644     9496      `
+/560            0           0     0     644     314256    `
+/595            0           0     0     644     45728     `
+/626            0           0     0     644     60952     `
+/661            0           0     0     644     604936    `
+/684            0           0     0     644     330880    `
+/713            0           0     0     644     1405112   `
+/746            0           0     0     644     234760    `
+/775            0           0     0     644     11216     `
+/802            0           0     0     644     446488    `
+/825            0           0     0     644     1442776   `
+/858            0           0     0     644     444824    `
+/889            0           0     0     644     396656    `
+/920            0           0     0     644     132752    `
+/946            0           0     0     644     8408      `
+/974            0           0     0     644     444192    `
+/1004           0           0     0     644     3553888   `
+/1041           0           0     0     644     29456     `
+/1070           0           0     0     644     185240    `
+/1101           0           0     0     644     16896     `
+/1128           0           0     0     644     236520    `
+/1154           0           0     0     644     248728    `
+/1184           0           0     0     644     431624    `
+/1209           0           0     0     644     56312     `
+/1240           0           0     0     644     220360    `
+/1269           0           0     0     644     340848    `
+/1293           0           0     0     644     439928    `
+/1321           0           0     0     644     447200    `
+/1348           0           0     0     644     431224    `
+/1376           0           0     0     644     521192    `
+/1400           0           0     0     644     351816    `

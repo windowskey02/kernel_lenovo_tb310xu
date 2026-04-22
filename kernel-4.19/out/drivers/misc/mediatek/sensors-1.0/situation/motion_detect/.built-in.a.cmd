@@ -1,0 +1,1 @@
+cmd_drivers/misc/mediatek/sensors-1.0/situation/motion_detect/built-in.a :=  rm -f drivers/misc/mediatek/sensors-1.0/situation/motion_detect/built-in.a; llvm-ar rcSTPD drivers/misc/mediatek/sensors-1.0/situation/motion_detect/built-in.a drivers/misc/mediatek/sensors-1.0/situation/motion_detect/motion_detect.o

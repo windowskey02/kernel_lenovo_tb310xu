@@ -1,0 +1,10 @@
+!<thin>
+//                                              74        `
+mtk_lp_kernfs.o/
+mtk_lp_sysfs.o/
+mtk_idle_sysfs.o/
+mtk_lp_sysfs_procfs.o/
+/0              0           0     0     644     129160    `
+/17             0           0     0     644     13248     `
+/33             0           0     0     644     115696    `
+/51             0           0     0     644     118768    `

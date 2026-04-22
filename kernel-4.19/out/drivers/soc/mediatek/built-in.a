@@ -1,0 +1,20 @@
+!<thin>
+//                                              168       `
+mtk-pm-qos.o/
+mtk-cmdq-helper.o/
+mtk-infracfg.o/
+mtk-scpsys-ext.o/
+mtk-pmic-wrap_v1.o/
+mtk-scpsys.o/
+devapc/devapc-mtk-common.o/
+devapc/devapc-mt6768.o/
+mtk-socinfo.o/
+/0              0           0     0     644     320016    `
+/14             0           0     0     644     436848    `
+/33             0           0     0     644     9520      `
+/49             0           0     0     644     19048     `
+/67             0           0     0     644     986304    `
+/87             0           0     0     644     247512    `
+/101            0           0     0     644     238048    `
+/129            0           0     0     644     174192    `
+/153            0           0     0     644     50088     `

@@ -1,0 +1,1 @@
+cmd_drivers/gpu/mediatek/gpufreq/mt6768/built-in.a :=  rm -f drivers/gpu/mediatek/gpufreq/mt6768/built-in.a; llvm-ar rcSTPD drivers/gpu/mediatek/gpufreq/mt6768/built-in.a drivers/gpu/mediatek/gpufreq/mt6768/mtk_picachu.o drivers/gpu/mediatek/gpufreq/mt6768/mtk_gpufreq_core.o drivers/gpu/mediatek/gpufreq/mt6768/mtk_gpu_log.o drivers/gpu/mediatek/gpufreq/mt6768/mtk_gpu_bw.o

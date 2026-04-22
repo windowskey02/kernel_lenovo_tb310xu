@@ -1,0 +1,25 @@
+!<thin>
+//                                              156       `
+exfat.o/
+exfat_api.o/
+exfat_blkdev.o/
+exfat_cache.o/
+exfat_xattr.o/
+exfat_data.o/
+exfat_global.o/
+exfat_nls.o/
+exfat_oal.o/
+exfat_upcase.o/
+exfat_super.o/
+
+/0              0           0     0     644     581616    `
+/9              0           0     0     644     234568    `
+/22             0           0     0     644     214768    `
+/38             0           0     0     644     210056    `
+/53             0           0     0     644     94704     `
+/68             0           0     0     644     160056    `
+/82             0           0     0     644     11072     `
+/98             0           0     0     644     189120    `
+/111            0           0     0     644     9480      `
+/124            0           0     0     644     8280      `
+/140            0           0     0     644     519096    `

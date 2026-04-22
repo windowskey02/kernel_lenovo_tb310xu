@@ -1,0 +1,1 @@
+cmd_drivers/../tinno/common_features/lcm/ft8201ab_hd720_dsi_vdo_inx/built-in.a :=  rm -f drivers/../tinno/common_features/lcm/ft8201ab_hd720_dsi_vdo_inx/built-in.a; llvm-ar rcSTPD drivers/../tinno/common_features/lcm/ft8201ab_hd720_dsi_vdo_inx/built-in.a drivers/../tinno/common_features/lcm/ft8201ab_hd720_dsi_vdo_inx/ft8201ab_hd720_dsi_vdo_inx.o

@@ -1,0 +1,2932 @@
+!<thin>
+//                                              61060     `
+irqchip/irqchip.o/
+irqchip/irq-gic.o/
+irqchip/irq-gic-common.o/
+irqchip/irq-gic-v3.o/
+irqchip/irq-gic-v3-mbi.o/
+irqchip/irq-gic-v3-its.o/
+irqchip/irq-gic-v3-its-platform-msi.o/
+irqchip/irq-gic-v4.o/
+irqchip/irq-partition-percpu.o/
+irqchip/irq-mtk-sysirq.o/
+irqchip/irq-mtk-cirq.o/
+phy/phy-core.o/
+phy/mediatek/phy-mtk-tphy.o/
+pinctrl/core.o/
+pinctrl/pinctrl-utils.o/
+pinctrl/pinmux.o/
+pinctrl/pinconf.o/
+pinctrl/devicetree.o/
+pinctrl/pinconf-generic.o/
+pinctrl/mediatek/mtk-eint.o/
+pinctrl/mediatek/pinctrl-mtk-common-v2.o/
+pinctrl/mediatek/pinctrl-paris.o/
+pinctrl/mediatek/pinctrl-mtk-common-v2_debug.o/
+pinctrl/mediatek/pinctrl-mt6768.o/
+gpio/devres.o/
+gpio/gpiolib.o/
+gpio/gpiolib-legacy.o/
+gpio/gpiolib-devprop.o/
+gpio/gpiolib-of.o/
+video/logo/logo.o/
+video/logo/logo_linux_mono.o/
+video/logo/logo_linux_vga16.o/
+video/logo/logo_linux_clut224.o/
+video/fbdev/core/fb_cmdline.o/
+video/fbdev/core/fb_notify.o/
+video/fbdev/core/fbmem.o/
+video/fbdev/core/fbmon.o/
+video/fbdev/core/fbcmap.o/
+video/fbdev/core/fbsysfs.o/
+video/fbdev/core/modedb.o/
+video/fbdev/core/fbcvt.o/
+video/fbdev/core/cfbfillrect.o/
+video/fbdev/core/cfbcopyarea.o/
+video/fbdev/core/cfbimgblt.o/
+amba/bus.o/
+clk/clk-devres.o/
+clk/clk-bulk.o/
+clk/clkdev.o/
+clk/clk.o/
+clk/clk-divider.o/
+clk/clk-fixed-factor.o/
+clk/clk-fixed-rate.o/
+clk/clk-gate.o/
+clk/clk-multiplier.o/
+clk/clk-mux.o/
+clk/clk-composite.o/
+clk/clk-fractional-divider.o/
+clk/clk-gpio.o/
+clk/clk-conf.o/
+clk/clk-xgene.o/
+clk/mediatek/clk-fixup-div.o/
+clk/mediatek/clk-mtk.o/
+clk/mediatek/clk-pll.o/
+clk/mediatek/clk-gate.o/
+clk/mediatek/clk-apmixed.o/
+clk/mediatek/clk-cpumux.o/
+clk/mediatek/reset.o/
+clk/mediatek/clk-mux.o/
+clk/mediatek/clkchk.o/
+clk/mediatek/clk-mt6768.o/
+clk/mediatek/clk-mtk-v1.o/
+clk/mediatek/clk-mt6768-pg.o/
+clk/mediatek/clkdbg.o/
+dma/dmaengine.o/
+dma/virt-dma.o/
+dma/of-dma.o/
+dma/mediatek/mtk-uart-apdma.o/
+soc/mediatek/mtk-pm-qos.o/
+soc/mediatek/mtk-cmdq-helper.o/
+soc/mediatek/mtk-infracfg.o/
+soc/mediatek/mtk-scpsys-ext.o/
+soc/mediatek/mtk-pmic-wrap_v1.o/
+soc/mediatek/mtk-scpsys.o/
+soc/mediatek/devapc/devapc-mtk-common.o/
+soc/mediatek/devapc/devapc-mt6768.o/
+soc/mediatek/mtk-socinfo.o/
+virtio/virtio.o/
+virtio/virtio_ring.o/
+regulator/core.o/
+regulator/dummy.o/
+regulator/fixed-helper.o/
+regulator/helpers.o/
+regulator/devres.o/
+regulator/of_regulator.o/
+regulator/mt6358-regulator.o/
+reset/core.o/
+tty/tty_io.o/
+tty/n_tty.o/
+tty/tty_ioctl.o/
+tty/tty_ldisc.o/
+tty/tty_buffer.o/
+tty/tty_port.o/
+tty/tty_mutex.o/
+tty/tty_ldsem.o/
+tty/tty_baudrate.o/
+tty/tty_jobctrl.o/
+tty/n_null.o/
+tty/pty.o/
+tty/tty_audit.o/
+tty/sysrq.o/
+tty/serial/serial_core.o/
+tty/serial/earlycon.o/
+tty/serial/8250/8250_core.o/
+tty/serial/8250/8250_port.o/
+tty/serial/8250/8250_dma.o/
+tty/serial/8250/8250_early.o/
+tty/serial/8250/8250_fsl.o/
+tty/serial/8250/8250_mtk.o/
+char/mem.o/
+char/random.o/
+char/misc.o/
+char/hw_random/core.o/
+char/hw_random/mtk-rng.o/
+char/hw_random/mt67xx-rng.o/
+iommu/iommu.o/
+iommu/iommu-traces.o/
+iommu/iommu-sysfs.o/
+iommu/dma-iommu.o/
+iommu/iova.o/
+iommu/of_iommu.o/
+gpu/mediatek/hal/mtk_gpu_utility.o/
+gpu/mediatek/gpufreq/mt6768/mtk_picachu.o/
+gpu/mediatek/gpufreq/mt6768/mtk_gpufreq_core.o/
+gpu/mediatek/gpufreq/mt6768/mtk_gpu_log.o/
+gpu/mediatek/gpufreq/mt6768/mtk_gpu_bw.o/
+gpu/mediatek/ged/src/ged.o/
+gpu/mediatek/ged/src/ged_base.o/
+gpu/mediatek/ged/src/ged_main.o/
+gpu/mediatek/ged/src/ged_sysfs.o/
+gpu/mediatek/ged/src/ged_hal.o/
+gpu/mediatek/ged/src/ged_log.o/
+gpu/mediatek/ged/src/ged_bridge.o/
+gpu/mediatek/ged/src/ged_monitor_3D_fence.o/
+gpu/mediatek/ged/src/ged_notify_sw_vsync.o/
+gpu/mediatek/ged/src/ged_hashtable.o/
+gpu/mediatek/ged/src/ged_thread.o/
+gpu/mediatek/ged/src/ged_ge.o/
+gpu/mediatek/ged/src/ged_dvfs.o/
+gpu/mediatek/ged/src/ged_gpu_tuner.o/
+gpu/mediatek/ged/src/ged_kpi.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/platform/mtk_platform_common/mtk_platform_common.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/platform/mtk_platform_common/mtk_gpu_dvfs.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/platform/mtk_platform_common/mtk_mfg_counter.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/platform/mtk_platform_common/mtk_gpu_power_sspm_ipi.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_cache_policy.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_ccswe.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_mem.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_mem_pool_group.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_native_mgm.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_ctx_sched.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_gpuprops.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_pm.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_config.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_vinstr.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_hwcnt.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_hwcnt_gpu.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_hwcnt_legacy.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_hwcnt_types.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_hwcnt_virtualizer.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_softjobs.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_hw.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_debug.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_gpu_memory_debugfs.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_mem_linux.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_core_linux.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_mem_profile_debugfs.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_disjoint_events.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_gator_api.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_debug_mem_view.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_smc.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_mem_pool.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_mem_pool_debugfs.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_debugfs_helper.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_strings.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_as_fault_debugfs.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_regs_history_debugfs.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_dvfs_debugfs.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mali_power_gpu_frequency_trace.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_trace_gpu_mem.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_fence_ops.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_sync_file.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_sync_common.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_jm.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_hwcnt_backend_jm.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_dummy_job_wa.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_debug_job_fault.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_event.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_jd.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_jd_debugfs.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_js.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_js_ctx_attr.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_kinstr_jm.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_fence.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/context/mali_kbase_context.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/context/backend/mali_kbase_context_jm.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/debug/mali_kbase_debug_ktrace.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/debug/backend/mali_kbase_debug_ktrace_jm.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/device/mali_kbase_device.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/device/mali_kbase_device_hw.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/device/backend/mali_kbase_device_jm.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/device/backend/mali_kbase_device_hw_jm.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/backend/gpu/mali_kbase_cache_policy_backend.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/backend/gpu/mali_kbase_gpuprops_backend.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/backend/gpu/mali_kbase_irq_linux.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/backend/gpu/mali_kbase_js_backend.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/backend/gpu/mali_kbase_pm_backend.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/backend/gpu/mali_kbase_pm_driver.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/backend/gpu/mali_kbase_pm_metrics.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/backend/gpu/mali_kbase_pm_ca.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/backend/gpu/mali_kbase_pm_always_on.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/backend/gpu/mali_kbase_pm_coarse_demand.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/backend/gpu/mali_kbase_pm_policy.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/backend/gpu/mali_kbase_time.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/backend/gpu/mali_kbase_l2_mmu_config.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/backend/gpu/mali_kbase_clk_rate_trace_mgr.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/backend/gpu/mali_kbase_instr_backend.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/backend/gpu/mali_kbase_jm_as.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/backend/gpu/mali_kbase_debug_job_fault_backend.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/backend/gpu/mali_kbase_jm_hw.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/backend/gpu/mali_kbase_jm_rb.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mmu/mali_kbase_mmu.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mmu/mali_kbase_mmu_hw_direct.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mmu/mali_kbase_mmu_mode_aarch64.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/mmu/backend/mali_kbase_mmu_jm.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/tl/mali_kbase_timeline.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/tl/mali_kbase_timeline_io.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/tl/mali_kbase_tlstream.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/tl/mali_kbase_tracepoints.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/tl/backend/mali_kbase_timeline_jm.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/gpu/mali_kbase_gpu.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/gpu/backend/mali_kbase_gpu_fault_jm.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/thirdparty/mali_kbase_mmap.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/platform/mt6768/mali_kbase_config_mt6768.o/
+gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/platform/mt6768/mali_kbase_cpu_mt6768.o/
+spi/spi.o/
+spi/spi-mt65xx.o/
+spi/spi-mt65xx-dev.o/
+memory/mtk-smi.o/
+base/component.o/
+base/core.o/
+base/bus.o/
+base/dd.o/
+base/syscore.o/
+base/driver.o/
+base/class.o/
+base/platform.o/
+base/cpu.o/
+base/firmware.o/
+base/init.o/
+base/map.o/
+base/devres.o/
+base/attribute_container.o/
+base/transport_class.o/
+base/topology.o/
+base/container.o/
+base/property.o/
+base/cacheinfo.o/
+base/devcon.o/
+base/power/sysfs.o/
+base/power/generic_ops.o/
+base/power/common.o/
+base/power/qos.o/
+base/power/runtime.o/
+base/power/wakeirq.o/
+base/power/main.o/
+base/power/wakeup.o/
+base/power/wakeup_stats.o/
+base/power/domain.o/
+base/power/domain_governor.o/
+base/power/clock_ops.o/
+base/firmware_loader/fallback_table.o/
+base/firmware_loader/main.o/
+base/firmware_loader/fallback.o/
+base/module.o/
+base/regmap/regmap.o/
+base/regmap/regcache.o/
+base/regmap/regcache-rbtree.o/
+base/regmap/regcache-flat.o/
+base/regmap/regmap-i2c.o/
+base/regmap/regmap-spi.o/
+base/regmap/regmap-mmio.o/
+base/soc.o/
+base/pinctrl.o/
+base/platform-msi.o/
+base/arch_topology.o/
+block/brd.o/
+block/loop.o/
+block/zram/zcomp.o/
+block/zram/zram_drv.o/
+misc/aw9610x/aw9610x_bin_parse.o/
+misc/aw9610x/aw9610x.o/
+misc/ant_det/ant_det.o/
+misc/uid_sys_stats.o/
+misc/mediatek/rtc/mtk_rtc_debug_v1.o/
+misc/mediatek/accdet/accdet_drv.o/
+misc/mediatek/accdet/mt6358/accdet.o/
+misc/mediatek/pmic/common/upmu.o/
+misc/mediatek/pmic/common/upmu_regulator.o/
+misc/mediatek/pmic/common/upmu_debugfs.o/
+misc/mediatek/pmic/common/upmu_initial_setting.o/
+misc/mediatek/pmic/common/upmu_lbat_service.o/
+misc/mediatek/pmic/mt6358/v1/pmic_ipi.o/
+misc/mediatek/pmic/mt6358/v1/mt6358_gauge.o/
+misc/mediatek/pmic/mt6358/v1/pmic.o/
+misc/mediatek/pmic/mt6358/v1/pmic_common.o/
+misc/mediatek/pmic/mt6358/v1/pmic_debugfs.o/
+misc/mediatek/pmic/mt6358/v1/pmic_irq.o/
+misc/mediatek/pmic/mt6358/v1/pmic_initial_setting.o/
+misc/mediatek/pmic/mt6358/v1/pmic_api.o/
+misc/mediatek/pmic/mt6358/v1/pmic_auxadc.o/
+misc/mediatek/pmic/mt6358/v1/regulator_codegen.o/
+misc/mediatek/pmic/mt6358/v1/pmic_lp_api.o/
+misc/mediatek/pmic/mt6358/v1/pmic_efuse.o/
+misc/mediatek/pmic/mt6358/v1/pmic_throttling_dlpt.o/
+misc/mediatek/pmic/mtk_battery_adc_intf.o/
+misc/mediatek/pmic_wrap/mtk_pmic_wrap.o/
+misc/mediatek/pmic_wrap/mt6768/pwrap_hal.o/
+misc/mediatek/devinfo/devinfo.o/
+misc/mediatek/base/power/spm/common_v1/mtk_idle_fs/mtk_lp_kernfs.o/
+misc/mediatek/base/power/spm/common_v1/mtk_idle_fs/mtk_lp_sysfs.o/
+misc/mediatek/base/power/spm/common_v1/mtk_idle_fs/mtk_idle_sysfs.o/
+misc/mediatek/base/power/spm/common_v1/mtk_idle_fs/mtk_lp_sysfs_procfs.o/
+misc/mediatek/base/power/spm/common_v1/mtk_idle.o/
+misc/mediatek/base/power/spm/common_v1/mtk_idle_select.o/
+misc/mediatek/base/power/spm/common_v1/mtk_idle_internal.o/
+misc/mediatek/base/power/spm/common_v1/mtk_idle_profile.o/
+misc/mediatek/base/power/spm/common_v1/mtk_idle_twam.o/
+misc/mediatek/base/power/spm/common_v1/mtk_spm_resource_req.o/
+misc/mediatek/base/power/spm/common_v1/mtk_sleep.o/
+misc/mediatek/base/power/spm/common_v1/mtk_sleep_init.o/
+misc/mediatek/base/power/spm/common_v1/mtk_vcore_dvfs.o/
+misc/mediatek/base/power/spm/common_v1/mtk_idle_module.o/
+misc/mediatek/base/power/spm/common_v1/mtk_idle_export_legacy.o/
+misc/mediatek/base/power/spm/mt6768/mtk_spm.o/
+misc/mediatek/base/power/spm/mt6768/mtk_spm_twam.o/
+misc/mediatek/base/power/spm/mt6768/mtk_spm_irq.o/
+misc/mediatek/base/power/spm/mt6768/mtk_spm_dram.o/
+misc/mediatek/base/power/spm/mt6768/mtk_spm_internal.o/
+misc/mediatek/base/power/spm/mt6768/mtk_spm_suspend.o/
+misc/mediatek/base/power/spm/mt6768/mtk_spm_suspend_process.o/
+misc/mediatek/base/power/spm/mt6768/mtk_sspm.o/
+misc/mediatek/base/power/spm/mt6768/mtk_spm_power.o/
+misc/mediatek/base/power/spm/mt6768/mtk_spm_fs.o/
+misc/mediatek/base/power/spm/mt6768/mtk_spm_utils.o/
+misc/mediatek/base/power/spm/mt6768/mtk_idle_cond_check.o/
+misc/mediatek/base/power/spm/mt6768/mtk_spm_idle.o/
+misc/mediatek/base/power/spm/mt6768/mtk_spm_vcore_dvfs.o/
+misc/mediatek/base/power/spm/mt6768/mtk_idle_module_plat.o/
+misc/mediatek/base/power/spm/mt6768/mtk_spm_resource_req_console.o/
+misc/mediatek/base/power/spm/mt6768/models/mtk_idle_dram.o/
+misc/mediatek/base/power/spm/mt6768/models/mtk_idle_syspll.o/
+misc/mediatek/base/power/spm/mt6768/models/mtk_idle_bus26m.o/
+misc/mediatek/base/power/upower_v2/mtk_unified_power.o/
+misc/mediatek/base/power/upower_v2/mtk_unified_power_internal.o/
+misc/mediatek/base/power/upower_v2/mtk_unified_power_api.o/
+misc/mediatek/base/power/upower_v2/mtk_unified_power_mt6768.o/
+misc/mediatek/base/power/mcdi/mtk_mcdi_governor.o/
+misc/mediatek/base/power/mcdi/mtk_mcdi_governor_lib.o/
+misc/mediatek/base/power/mcdi/mtk_mcdi_governor_hint.o/
+misc/mediatek/base/power/mcdi/mtk_mcdi_api.o/
+misc/mediatek/base/power/mcdi/mt6768/mtk_mcdi_plat.o/
+misc/mediatek/base/power/mcdi/mt6768/mtk_mcdi_state.o/
+misc/mediatek/base/power/mcdi/mcdi_v1/mtk_mcdi_main.o/
+misc/mediatek/base/power/mcdi/mcdi_v1/mtk_mcdi_util.o/
+misc/mediatek/base/power/mcdi/mcdi_v1/mtk_mcdi_profile.o/
+misc/mediatek/base/power/mcdi/mcdi_v1/mtk_mcdi_cpc.o/
+misc/mediatek/base/power/mcdi/mcdi_v1/mtk_mcdi_mcupm.o/
+misc/mediatek/base/power/cpuidle_v3/mtk_cpuidle.o/
+misc/mediatek/base/power/leakage_table_v2/mtk_static_power.o/
+misc/mediatek/base/power/leakage_table_v2/mtk_static_power_mt6768.o/
+misc/mediatek/base/power/cpufreq_v1/src/v2/mtk_cpufreq_main.o/
+misc/mediatek/base/power/cpufreq_v1/src/v2/mtk_cpufreq_interface.o/
+misc/mediatek/base/power/cpufreq_v1/src/v2/mtk_cpufreq_api.o/
+misc/mediatek/base/power/cpufreq_v1/src/v2/mtk_cpufreq_debug.o/
+misc/mediatek/base/power/cpufreq_v1/src/v2/mtk_cpufreq_hybrid.o/
+misc/mediatek/base/power/cpufreq_v1/src/mach/mt6768/mtk_cpufreq_platform.o/
+misc/mediatek/base/power/eem_v2/mt6768/mtk_eem.o/
+misc/mediatek/base/power/eem_v2/mt6768/mtk_eem_platform.o/
+misc/mediatek/base/power/eem_v2/mt6768/mtk_eem_internal.o/
+misc/mediatek/base/power/eem_v2/mt6768/mtk_eem_api.o/
+misc/mediatek/base/power/ppm_v3/src/mtk_ppm_main.o/
+misc/mediatek/base/power/ppm_v3/src/mtk_ppm_interface.o/
+misc/mediatek/base/power/ppm_v3/src/mtk_ppm_api.o/
+misc/mediatek/base/power/ppm_v3/src/mtk_ppm_profile.o/
+misc/mediatek/base/power/ppm_v3/src/mtk_ppm_ipi.o/
+misc/mediatek/base/power/ppm_v3/src/mtk_ppm_cpi.o/
+misc/mediatek/base/power/ppm_v3/src/mtk_ppm_policy_dlpt.o/
+misc/mediatek/base/power/ppm_v3/src/mtk_ppm_policy_sys_boost.o/
+misc/mediatek/base/power/ppm_v3/src/mtk_ppm_policy_ptpod.o/
+misc/mediatek/base/power/ppm_v3/src/mtk_ppm_policy_pwr_thro.o/
+misc/mediatek/base/power/ppm_v3/src/mtk_ppm_policy_thermal.o/
+misc/mediatek/base/power/ppm_v3/src/mtk_ppm_policy_lcm_off.o/
+misc/mediatek/base/power/ppm_v3/src/mtk_ppm_policy_hard_user_limit.o/
+misc/mediatek/base/power/ppm_v3/src/mtk_ppm_policy_user_limit.o/
+misc/mediatek/base/power/ppm_v3/src/mtk_ppm_policy_force_limit.o/
+misc/mediatek/base/power/ppm_v3/src/mtk_ppm_policy_ut.o/
+misc/mediatek/base/power/ppm_v3/src/mach/mt6768/mtk_ppm_platform.o/
+misc/mediatek/base/power/ppm_v3/src/mach/mt6768/mtk_ppm_power_data.o/
+misc/mediatek/base/power/ppm_v3/src/mach/mt6768/mtk_ppm_cobra_algo.o/
+misc/mediatek/base/power/dcm_v1/mt6768/mtk_dcm_autogen.o/
+misc/mediatek/base/power/dcm_v1/mt6768/mtk_dcm_internal.o/
+misc/mediatek/base/power/dcm_v1/mtk_dcm.o/
+misc/mediatek/base/power/clkbuf_v1/mtk_clkbuf_ctl.o/
+misc/mediatek/base/power/clkbuf_v1/mt6768/mtk_clkbuf_hw.o/
+misc/mediatek/base/power/pbm_v4/mtk_pbm.o/
+misc/mediatek/base/power/mdpm_v1/mtk_mdpm_common.o/
+misc/mediatek/base/power/mdpm_v1/mt6768/mtk_mdpm_platform.o/
+misc/mediatek/base/power/cpuhotplug/mtk_cpuhp_core.o/
+misc/mediatek/base/power/cpuhotplug/mtk_cpuhp_ppm.o/
+misc/mediatek/base/power/cpuhotplug/mtk_cpuhp_platform.o/
+misc/mediatek/base/power/power_gs_v1/mt6768/mtk_power_gs_6358_array.o/
+misc/mediatek/base/power/power_gs_v1/mt6768/mtk_cg_array.o/
+misc/mediatek/base/power/power_gs_v1/mt6768/mtk_dcm_array.o/
+misc/mediatek/base/power/power_gs_v1/mt6768/mtk_power_gs_sp.o/
+misc/mediatek/base/power/power_gs_v1/mt6768/mtk_power_gs_compare.o/
+misc/mediatek/base/power/power_gs_v1/mt6768/mtk_power_gs_dump_pmic.o/
+misc/mediatek/base/power/power_gs_v1/mtk_power_gs.o/
+misc/mediatek/base/power/power_gs_v1/mtk_power_gs_api.o/
+misc/mediatek/base/power/udi_v2/mtk_udi.o/
+misc/mediatek/base/power/cm_mgr_v1/mtk_cm_mgr.o/
+misc/mediatek/base/power/cm_mgr_v1/mt6768/mtk_cm_mgr_platform.o/
+misc/mediatek/pwm/mt6768/mtk_pwm_hal.o/
+misc/mediatek/pwm/mtk_pwm.o/
+misc/mediatek/scp/cm4/scp_feature_table.o/
+misc/mediatek/scp/cm4/scp_awake.o/
+misc/mediatek/scp/cm4/scp_dvfs.o/
+misc/mediatek/scp/cm4/v01/scp_helper.o/
+misc/mediatek/scp/cm4/v01/scp_excep.o/
+misc/mediatek/scp/cm4/v01/scp_ipi.o/
+misc/mediatek/scp/cm4/v01/scp_irq.o/
+misc/mediatek/scp/cm4/v01/scp_logger.o/
+misc/mediatek/scp/cm4/v01/scp_l1c.o/
+misc/mediatek/scp/cm4/v01/scp_scpctl.o/
+misc/mediatek/sensors-1.0/sensorHub/nanohub/main.o/
+misc/mediatek/sensors-1.0/sensorHub/nanohub/bl.o/
+misc/mediatek/sensors-1.0/sensorHub/nanohub/comms.o/
+misc/mediatek/sensors-1.0/sensorHub/nanohub/nanohub-mtk.o/
+misc/mediatek/sensors-1.0/sensorHub/SCP_nanoHub/SCP_nanoHub.o/
+misc/mediatek/sensors-1.0/sensorHub/SCP_power_monitor/SCP_power_monitor.o/
+misc/mediatek/sensors-1.0/hwmon/hwmsen/hwmsen_helper.o/
+misc/mediatek/sensors-1.0/hwmon/sensor_dts/sensor_dts.o/
+misc/mediatek/sensors-1.0/hwmon/sensor_attributes/sensor_attr.o/
+misc/mediatek/sensors-1.0/hwmon/sensor_event/sensor_event.o/
+misc/mediatek/sensors-1.0/hwmon/sensor_performance/sensor_performance.o/
+misc/mediatek/sensors-1.0/hwmon/sensor_list/sensor_list.o/
+misc/mediatek/sensors-1.0/alsps/alsps.o/
+misc/mediatek/sensors-1.0/alsps/alsps_factory.o/
+misc/mediatek/sensors-1.0/alsps/aal_control.o/
+misc/mediatek/sensors-1.0/alsps/alspshub/alspshub.o/
+misc/mediatek/sensors-1.0/accelerometer/accel.o/
+misc/mediatek/sensors-1.0/accelerometer/accel_factory.o/
+misc/mediatek/sensors-1.0/accelerometer/accelhub/accelhub.o/
+misc/mediatek/sensors-1.0/step_counter/step_counter.o/
+misc/mediatek/sensors-1.0/step_counter/stepsignhub/stepsignhub.o/
+misc/mediatek/sensors-1.0/situation/situation.o/
+misc/mediatek/sensors-1.0/situation/stationary/stationary.o/
+misc/mediatek/sensors-1.0/situation/wake_gesture/wake_gesture.o/
+misc/mediatek/sensors-1.0/situation/glance_gesture/glance_gesture.o/
+misc/mediatek/sensors-1.0/situation/pickup_gesture/pickup_gesture.o/
+misc/mediatek/sensors-1.0/situation/device_orientation/device_orientation.o/
+misc/mediatek/sensors-1.0/situation/motion_detect/motion_detect.o/
+misc/mediatek/sensors-1.0/situation/tilt_detector/tiltdetecthub.o/
+misc/mediatek/sensors-1.0/sensorfusion/fusion.o/
+misc/mediatek/ccci_util/ccci_util_lib_fo.o/
+misc/mediatek/ccci_util/ccci_util_lib_load_img.o/
+misc/mediatek/ccci_util/ccci_util_lib_sys.o/
+misc/mediatek/ccci_util/ccci_private_log.o/
+misc/mediatek/ccci_util/ccci_util_lib_time.o/
+misc/mediatek/ccci_util/ccci_util_lib_main.o/
+misc/mediatek/ccci_util/ccci_util_ld_md_errno.o/
+misc/mediatek/ccci_util/ccci_util_broadcast.o/
+misc/mediatek/ccci_util/ccci_util_pin_broadcast.o/
+misc/mediatek/ccci_util/ccci_util_sib.o/
+misc/mediatek/ccci_util/ccci_util_md_rat.o/
+misc/mediatek/ccci_util/ccci_util_dummy.o/
+misc/mediatek/ccmni/ccmni.o/
+misc/mediatek/dramc/dramc.o/
+misc/mediatek/dramc/mtk_lastdramc.o/
+misc/mediatek/dramc/mtk_memtest.o/
+misc/mediatek/dramc/mtk_rshmoo.o/
+misc/mediatek/dramc/mt6768/mtk_dramc.o/
+misc/mediatek/eccci/ccci_core.o/
+misc/mediatek/eccci/ccci_bm.o/
+misc/mediatek/eccci/ccci_modem.o/
+misc/mediatek/eccci/ccci_rtc.o/
+misc/mediatek/eccci/modem_sys1.o/
+misc/mediatek/eccci/ccci_md_clk.o/
+misc/mediatek/eccci/ccci_auxadc.o/
+misc/mediatek/eccci/fsm/ccci_fsm.o/
+misc/mediatek/eccci/fsm/ccci_fsm_ioctl.o/
+misc/mediatek/eccci/fsm/ccci_fsm_monitor.o/
+misc/mediatek/eccci/fsm/ccci_fsm_poller.o/
+misc/mediatek/eccci/fsm/ccci_fsm_scp.o/
+misc/mediatek/eccci/fsm/ccci_fsm_ee.o/
+misc/mediatek/eccci/fsm/ccci_fsm_sys.o/
+misc/mediatek/eccci/fsm/mdee_dumper_v1.o/
+misc/mediatek/eccci/fsm/mdee_dumper_v2.o/
+misc/mediatek/eccci/fsm/mdee_dumper_v3.o/
+misc/mediatek/eccci/fsm/mdee_dumper_v5.o/
+misc/mediatek/eccci/hif/ccci_hif.o/
+misc/mediatek/eccci/hif/ccci_cldma_plat.o/
+misc/mediatek/eccci/hif/ccci_hif_cldma.o/
+misc/mediatek/eccci/hif/ccci_hif_dpmaif.o/
+misc/mediatek/eccci/hif/dpmaif_drv.o/
+misc/mediatek/eccci/hif/ccci_debug_info.o/
+misc/mediatek/eccci/hif/net_speed_monitor.o/
+misc/mediatek/eccci/hif/ccci_ringbuf.o/
+misc/mediatek/eccci/hif/ccci_hif_ccif.o/
+misc/mediatek/eccci/port/port_cfg.o/
+misc/mediatek/eccci/port/port_char.o/
+misc/mediatek/eccci/port/port_ctlmsg.o/
+misc/mediatek/eccci/port/port_udc.o/
+misc/mediatek/eccci/port/port_misc.o/
+misc/mediatek/eccci/port/port_ipc.o/
+misc/mediatek/eccci/port/port_net.o/
+misc/mediatek/eccci/port/port_poller.o/
+misc/mediatek/eccci/port/port_proxy.o/
+misc/mediatek/eccci/port/port_rpc.o/
+misc/mediatek/eccci/port/port_smem.o/
+misc/mediatek/eccci/port/port_sysmsg.o/
+misc/mediatek/eccci/port/ccci_swtp.o/
+misc/mediatek/eccci/udc/udc.o/
+misc/mediatek/eccci/mt6768/ccci_platform.o/
+misc/mediatek/eccci/mt6768/md_sys1_platform.o/
+misc/mediatek/emi/mt6768/bwl_platform.o/
+misc/mediatek/emi/mt6768/mpu_platform.o/
+misc/mediatek/emi/mt6768/plat_debug_api.o/
+misc/mediatek/emi/emi_ctrl_v1.o/
+misc/mediatek/emi/submodule/bwl_v1.o/
+misc/mediatek/emi/submodule/mpu_v1.o/
+misc/mediatek/emi/submodule/elm_v2.o/
+misc/mediatek/emi/submodule/pasr_api_v1.o/
+misc/mediatek/mmp/src/mmprofile.o/
+misc/mediatek/trusted_mem/ssmr/memory_ssmr.o/
+misc/mediatek/trusted_mem/dev_mgr.o/
+misc/mediatek/trusted_mem/entry.o/
+misc/mediatek/trusted_mem/region_mgr.o/
+misc/mediatek/trusted_mem/ssmr_mgr.o/
+misc/mediatek/trusted_mem/peer_mgr.o/
+misc/mediatek/trusted_mem/proc.o/
+misc/mediatek/trusted_mem/alloc_api.o/
+misc/mediatek/trusted_mem/mpu_vio_checker.o/
+misc/mediatek/trusted_mem/tee_devices.o/
+misc/mediatek/trusted_mem/tee_impl/tee_invoke.o/
+misc/mediatek/trusted_mem/tee_impl/tee_ops.o/
+misc/mediatek/trusted_mem/mtee_impl/mtee_ops.o/
+misc/mediatek/trusted_mem/mtee_impl/mtee_invoke.o/
+misc/mediatek/geniezone/gz_main.o/
+misc/mediatek/geniezone/mtee_ut/gz_ut.o/
+misc/mediatek/geniezone/mtee_ut/gz_chmem_ut.o/
+misc/mediatek/geniezone/mtee_ut/gz_shmem_ut.o/
+misc/mediatek/geniezone/mtee_ut/gz_vreg_ut.o/
+misc/mediatek/geniezone/mtee-kree/tz_mmap.o/
+misc/mediatek/geniezone/mtee-kree/tz_system.o/
+misc/mediatek/geniezone/mtee-kree/kree_mem.o/
+misc/mediatek/geniezone/gz-trusty/trusty.o/
+misc/mediatek/geniezone/gz-trusty/smcnr-table.o/
+misc/mediatek/geniezone/gz-trusty/trusty-irq.o/
+misc/mediatek/geniezone/gz-trusty/trusty-virtio.o/
+misc/mediatek/geniezone/gz-trusty/trusty-mem.o/
+misc/mediatek/geniezone/gz-trusty/trusty-ipc.o/
+misc/mediatek/geniezone/gz-trusty/gz-log.o/
+misc/mediatek/tee_sanity/tee_sanity.o/
+misc/mediatek/cmdq/v3/cmdq_sec.o/
+misc/mediatek/cmdq/v3/cmdq_sec_gp.o/
+misc/mediatek/cmdq/v3/cmdq_record.o/
+misc/mediatek/cmdq/v3/cmdq_virtual.o/
+misc/mediatek/cmdq/v3/cmdq_device.o/
+misc/mediatek/cmdq/v3/cmdq_driver.o/
+misc/mediatek/cmdq/v3/cmdq_mdp_common.o/
+misc/mediatek/cmdq/v3/cmdq_test.o/
+misc/mediatek/cmdq/v3/cmdq_event_common.o/
+misc/mediatek/cmdq/v3/cmdq_subsys_common.o/
+misc/mediatek/cmdq/v3/cmdq_helper_ext.o/
+misc/mediatek/cmdq/v3/cmdq_mmp.o/
+misc/mediatek/cmdq/v3/mt6768/cmdq_mdp.o/
+misc/mediatek/cmdq/mdp_sync/mdp_fence.o/
+misc/mediatek/mdp/mdp_ioctl_ex.o/
+misc/mediatek/mdp/mdp_m4u.o/
+misc/mediatek/lcm/mt65xx_lcm_list.o/
+misc/mediatek/lcm/lcm_common.o/
+misc/mediatek/lcm/lcm_gpio.o/
+misc/mediatek/lcm/lcm_i2c.o/
+misc/mediatek/lcm/lcm_pmic.o/
+misc/mediatek/lcm/lcm_util.o/
+misc/mediatek/ext_disp/mt6768/external_display.o/
+misc/mediatek/ext_disp/mt6768/mtk_extd_mgr.o/
+misc/mediatek/ext_disp/mt6768/extd_debug.o/
+misc/mediatek/ext_disp/mt6768/extd_utils.o/
+misc/mediatek/ext_disp/mt6768/extd_hdmi.o/
+misc/mediatek/ext_disp/mt6768/extd_epd.o/
+misc/mediatek/ext_disp/mt6768/extd_lcm.o/
+misc/mediatek/ext_disp/mt6768/extd_multi_control.o/
+misc/mediatek/ext_disp/mt6768/extd_factory.o/
+misc/mediatek/spi_slave_drv/spi_slave.o/
+misc/mediatek/video/mt6768/dispsys/ddp_ovl.o/
+misc/mediatek/video/mt6768/dispsys/ddp_rdma_ex.o/
+misc/mediatek/video/mt6768/dispsys/ddp_wdma_ex.o/
+misc/mediatek/video/mt6768/dispsys/ddp_dsi.o/
+misc/mediatek/video/mt6768/dispsys/ddp_clkmgr.o/
+misc/mediatek/video/mt6768/dispsys/ddp_rsz.o/
+misc/mediatek/video/mt6768/dispsys/ddp_drv.o/
+misc/mediatek/video/mt6768/dispsys/ddp_path.o/
+misc/mediatek/video/mt6768/dispsys/ddp_mutex.o/
+misc/mediatek/video/mt6768/dispsys/ddp_m4u.o/
+misc/mediatek/video/mt6768/dispsys/ddp_debug.o/
+misc/mediatek/video/mt6768/dispsys/ddp_dump.o/
+misc/mediatek/video/mt6768/dispsys/ddp_manager.o/
+misc/mediatek/video/mt6768/dispsys/ddp_irq.o/
+misc/mediatek/video/mt6768/dispsys/ddp_info.o/
+misc/mediatek/video/mt6768/dispsys/ddp_color_format.o/
+misc/mediatek/video/mt6768/dispsys/ddp_pwm_mux.o/
+misc/mediatek/video/mt6768/dispsys/ddp_disp_bdg.o/
+misc/mediatek/video/mt6768/dispsys/ddp_mmp.o/
+misc/mediatek/video/mt6768/dispsys/ddp_met.o/
+misc/mediatek/video/mt6768/dispsys/display_recorder.o/
+misc/mediatek/video/mt6768/videox/mtkfb_console.o/
+misc/mediatek/video/mt6768/videox/disp_assert_layer.o/
+misc/mediatek/video/mt6768/videox/mtkfb.o/
+misc/mediatek/video/mt6768/videox/mtkfb_fence.o/
+misc/mediatek/video/mt6768/videox/fbconfig_kdebug.o/
+misc/mediatek/video/mt6768/videox/mtkfb_vsync.o/
+misc/mediatek/video/mt6768/videox/disp_cust.o/
+misc/mediatek/video/mt6768/videox/debug.o/
+misc/mediatek/video/mt6768/videox/primary_display.o/
+misc/mediatek/video/mt6768/videox/disp_lowpower.o/
+misc/mediatek/video/mt6768/videox/disp_recovery.o/
+misc/mediatek/video/mt6768/videox/disp_lcm.o/
+misc/mediatek/video/mt6768/videox/disp_utils.o/
+misc/mediatek/video/mt6768/videox/mtk_disp_mgr.o/
+misc/mediatek/video/mt6768/videox/compat_mtk_disp_mgr.o/
+misc/mediatek/video/mt6768/videox/disp_helper.o/
+misc/mediatek/video/mt6768/videox/disp_dts_gpio.o/
+misc/mediatek/video/mt6768/videox/disp_rect.o/
+misc/mediatek/video/mt6768/videox/disp_arr.o/
+misc/mediatek/video/mt6768/videox/disp_partial.o/
+misc/mediatek/video/mt6768/videox/mtk_ovl.o/
+misc/mediatek/video/mt6768/videox/layering_rule.o/
+misc/mediatek/video/mt6768/videox/frame_queue.o/
+misc/mediatek/video/common/pwm10/ddp_pwm.o/
+misc/mediatek/video/common/corr10/ddp_dither.o/
+misc/mediatek/video/common/corr10/ddp_gamma.o/
+misc/mediatek/video/common/color20/ddp_color.o/
+misc/mediatek/video/common/aal30/ddp_aal.o/
+misc/mediatek/video/common/layering_rule_base/v1.1/layering_rule_base.o/
+misc/mediatek/sync/mtk_sync.o/
+misc/mediatek/atf/atf_logger.o/
+misc/mediatek/memory-amms/memory-amms.o/
+misc/mediatek/mtprof/bootprof.o/
+misc/mediatek/ice_debug/ice_debug.o/
+misc/mediatek/sspm/v1/sspm_emi_mpu.o/
+misc/mediatek/sspm/v1/sspm_ipi_timeout_cb.o/
+misc/mediatek/sspm/v1/sspm_helper.o/
+misc/mediatek/sspm/v1/sspm_irq.o/
+misc/mediatek/sspm/v1/sspm_sysfs.o/
+misc/mediatek/sspm/v1/sspm_reservedmem.o/
+misc/mediatek/sspm/v1/sspm_plt.o/
+misc/mediatek/sspm/v1/sspm_mbox.o/
+misc/mediatek/sspm/v1/sspm_ipi_mbox.o/
+misc/mediatek/sspm/v1/sspm_logger_impl.o/
+misc/mediatek/sspm/v1/sspm_timesync.o/
+misc/mediatek/aee/aed/aed-main.o/
+misc/mediatek/aee/aed/aee-common.o/
+misc/mediatek/aee/aed/reboot-reason.o/
+misc/mediatek/aee/mrdump/mboot_params.o/
+misc/mediatek/aee/mrdump/mrdump_control.o/
+misc/mediatek/aee/mrdump/mrdump_hw.o/
+misc/mediatek/aee/mrdump/mrdump_full.o/
+misc/mediatek/aee/mrdump/mrdump_mini.o/
+misc/mediatek/aee/mrdump/mrdump_panic.o/
+misc/mediatek/aee/mrdump/mrdump_helper.o/
+misc/mediatek/aee/mrdump/mrdump_arm64.o/
+misc/mediatek/aee/hangdet/aee_hangdet.o/
+misc/mediatek/cqdma/cqdma.o/
+misc/mediatek/connectivity/common/connectivity_build_in_adapter.o/
+misc/mediatek/connectivity/common/wmt_build_in_adapter.o/
+misc/mediatek/connectivity/power_throttling/adapter.o/
+misc/mediatek/connectivity/power_throttling/core.o/
+misc/mediatek/btif/common/mtk_btif.o/
+misc/mediatek/btif/common/mtk_btif_exp.o/
+misc/mediatek/btif/common/btif_dma_plat.o/
+misc/mediatek/btif/common/btif_plat.o/
+misc/mediatek/conn_md/conn_md.o/
+misc/mediatek/conn_md/conn_md_exp.o/
+misc/mediatek/conn_md/conn_md_log.o/
+misc/mediatek/conn_md/conn_md_dump.o/
+misc/mediatek/conn_md/conn_md_dbg.o/
+misc/mediatek/conn_md/conn_md_test.o/
+misc/mediatek/smi/smi_drv.o/
+misc/mediatek/performance/perfmgr_main.o/
+misc/mediatek/performance/base/utility.o/
+misc/mediatek/performance/observer/pob_main.o/
+misc/mediatek/performance/observer/fpsgo_notify.o/
+misc/mediatek/performance/observer/qos_notify.o/
+misc/mediatek/performance/observer/nn_notify.o/
+misc/mediatek/performance/observer/xpu_notify.o/
+misc/mediatek/performance/observer/eara_thrm_notify.o/
+misc/mediatek/performance/observer/platform/mt6768/qos_pfm.o/
+misc/mediatek/performance/observer/platform/mt6768/obpfm_qos_bound.o/
+misc/mediatek/performance/resym/rs_trace.o/
+misc/mediatek/performance/resym/rs_base.o/
+misc/mediatek/performance/resym/rs_main.o/
+misc/mediatek/performance/resym/rs_usage.o/
+misc/mediatek/performance/resym/rs_state.o/
+misc/mediatek/performance/resym/rs_index.o/
+misc/mediatek/performance/resym/platform/mt6768/rs_vpu_pfm.o/
+misc/mediatek/performance/resym/platform/mt6768/rs_mdla_pfm.o/
+misc/mediatek/performance/syslimiter/syslimiter.o/
+misc/mediatek/performance/boost_ctrl/boostctrl_main.o/
+misc/mediatek/performance/boost_ctrl/dram_ctrl/dram_ctrl.o/
+misc/mediatek/performance/boost_ctrl/cpu_ctrl/cpu_ctrl.o/
+misc/mediatek/performance/boost_ctrl/cpu_ctrl/cpu_ctrl_cfp.o/
+misc/mediatek/performance/boost_ctrl/eas_ctrl/eas_ctrl.o/
+misc/mediatek/performance/boost_ctrl/eas_ctrl/uclamp_ctrl.o/
+misc/mediatek/performance/boost_ctrl/topo_ctrl/topo_ctrl.o/
+misc/mediatek/performance/tchbst/tchbst_main.o/
+misc/mediatek/performance/tchbst/user/utch.o/
+misc/mediatek/performance/perf_ioctl/perf_ioctl.o/
+misc/mediatek/performance/fpsgo_v3_topology/fpsgo_main.o/
+misc/mediatek/performance/fpsgo_v3_topology/base/src/fpsgo_base.o/
+misc/mediatek/performance/fpsgo_v3_topology/base/src/fpsgo_sysfs.o/
+misc/mediatek/performance/fpsgo_v3_topology/composer/src/fps_composer.o/
+misc/mediatek/performance/fpsgo_v3_topology/fbt/platform/mt6768/fbt_cpu_platform.o/
+misc/mediatek/performance/fpsgo_v3_topology/fbt/src/fbt_cpu.o/
+misc/mediatek/performance/fpsgo_v3_topology/fbt/src/xgf.o/
+misc/mediatek/performance/fpsgo_v3_topology/fbt/src/mini_top.o/
+misc/mediatek/performance/fpsgo_v3_topology/fbt/src/uboost.o/
+misc/mediatek/performance/fpsgo_v3_topology/fstb/fstb.o/
+misc/mediatek/performance/load_track/load_track.o/
+misc/mediatek/performance/uload_ind/uload_ind.o/
+misc/mediatek/mmdvfs/swpm_me.o/
+misc/mediatek/mmdvfs/mmdvfs_pmqos.o/
+misc/mediatek/mmdvfs/mmdvfs_plat_default.o/
+misc/mediatek/perf_common/perf_common.o/
+misc/mediatek/perf_common/perf_tracker.o/
+misc/mediatek/systracker/systracker_interface_v2.o/
+misc/mediatek/monitor_hang/monitor_hang.o/
+misc/mediatek/power/mt6768/mtk_battery_intf.o/
+misc/mediatek/thermal/mtk_thermal_monitor.o/
+misc/mediatek/thermal/mtk_cooler_shutdown.o/
+misc/mediatek/thermal/mtk_cooler_backlight.o/
+misc/mediatek/thermal/mtk_cooler_kshutdown.o/
+misc/mediatek/thermal/mtk_cooler_cam.o/
+misc/mediatek/thermal/common/mtk_thermal_platform.o/
+misc/mediatek/thermal/common/ap_thermal_limit.o/
+misc/mediatek/thermal/common/thermal_zones/mtk_ts_battery.o/
+misc/mediatek/thermal/common/thermal_zones/mtk_ts_bts.o/
+misc/mediatek/thermal/common/thermal_zones/mtk_ts_cam.o/
+misc/mediatek/thermal/common/thermal_zones/mtk_ts_usb.o/
+misc/mediatek/thermal/common/thermal_zones/mtk_ts_btsmdpa.o/
+misc/mediatek/thermal/common/thermal_zones/mtk_ts_cpu_noBank.o/
+misc/mediatek/thermal/common/thermal_zones/mtk_ts_pa.o/
+misc/mediatek/thermal/common/thermal_zones/mtk_ts_pa_thput.o/
+misc/mediatek/thermal/common/thermal_zones/mtk_ts_charger.o/
+misc/mediatek/thermal/common/thermal_zones/mtk_ts_wmt.o/
+misc/mediatek/thermal/common/thermal_zones/mtk_tsAll.o/
+misc/mediatek/thermal/common/thermal_zones/mtk_ts_imgsensor.o/
+misc/mediatek/thermal/common/thermal_zones/mtk_ts_dctm.o/
+misc/mediatek/thermal/common/thermal_zones/mtk_ts_pmic.o/
+misc/mediatek/thermal/common/coolers/mtk_ta.o/
+misc/mediatek/thermal/common/coolers/mtk_cooler_mutt.o/
+misc/mediatek/thermal/common/coolers/mtk_cooler_bcct_v2.o/
+misc/mediatek/thermal/common/coolers/mtk_cooler_atm.o/
+misc/mediatek/thermal/common/coolers/mtk_cooler_dtm.o/
+misc/mediatek/thermal/common/coolers/mtk_cooler_sysrst.o/
+misc/mediatek/thermal/common/coolers/mtk_cooler_VR_FPS.o/
+misc/mediatek/thermal/common/mtk_thermal_timer.o/
+misc/mediatek/thermal/mt6768/src/mtk_tc.o/
+misc/mediatek/thermal/mt6768/src/mtk_pmic_efuse.o/
+misc/mediatek/thermal/mt6768/src/mtk_ts_6358buck1.o/
+misc/mediatek/thermal/mt6768/src/mtk_ts_6358buck2.o/
+misc/mediatek/thermal/mt6768/src/mtk_ts_6358buck3.o/
+misc/mediatek/thermal/mt6768/src/mtk_thermal_ipi.o/
+misc/mediatek/debug_latch/plat_dbg_info/plat_dbg_info.o/
+misc/mediatek/debug_latch/plat_dbg_info/plat_sram_flag.o/
+misc/mediatek/debug_latch/lastbus/lastbus.o/
+misc/mediatek/debug_latch/lastbus/mt6768/plat_lastbus.o/
+misc/mediatek/cache/cache-mtk-aarch64.o/
+misc/mediatek/mtprintk/mtk_printk_ctrl.o/
+misc/mediatek/leds/mtk_leds_drv.o/
+misc/mediatek/leds/mt6768/mtk_leds.o/
+misc/mediatek/cameraisp/dip/cameradip_dummy.o/
+misc/mediatek/cameraisp/src/cameraisp_dummy.o/
+misc/mediatek/cameraisp/src/mt6768/camera_isp.o/
+misc/mediatek/cameraisp/rsc/engine_request.o/
+misc/mediatek/cameraisp/wpe/camerawpe_dummy.o/
+misc/mediatek/cameraisp/dpe/cameradpe_dummy.o/
+misc/mediatek/cameraisp/dpe/mt6768/camera_dpe.o/
+misc/mediatek/cameraisp/fdvt/fdvt_dummy.o/
+misc/mediatek/cameraisp/fdvt/4.0/camera_fdvt.o/
+misc/mediatek/imgsensor/src/common/v1/imgsensor.o/
+misc/mediatek/imgsensor/src/common/v1/imgsensor_hw.o/
+misc/mediatek/imgsensor/src/common/v1/imgsensor_i2c.o/
+misc/mediatek/imgsensor/src/common/v1/imgsensor_legacy.o/
+misc/mediatek/imgsensor/src/common/v1/imgsensor_proc.o/
+misc/mediatek/imgsensor/src/mt6768/camera_project/tb8786p1_64_k419/v1/imgsensor_sensor_list.o/
+misc/mediatek/imgsensor/src/mt6768/imgsensor_clk.o/
+misc/mediatek/imgsensor/src/mt6768/camera_project/tb8786p1_64_k419/v1/gc08a3_mipi_raw/gc08a3_mipi_raw_Sensor.o/
+misc/mediatek/imgsensor/src/mt6768/camera_project/tb8786p1_64_k419/v1/s5k4h7yx_mipi_raw/s5k4h7yx_mipi_raw_Sensor.o/
+misc/mediatek/imgsensor/src/mt6768/camera_project/tb8786p1_64_k419/v1/gc02m1_mipi_raw/gc02m1_mipi_raw_Sensor.o/
+misc/mediatek/imgsensor/src/mt6768/camera_project/tb8786p1_64_k419/v1/sc202cs_mipi_raw/sc202cs_mipi_raw_Sensor.o/
+misc/mediatek/imgsensor/src/mt6768/camera_project/tb8786p1_64_k419/camera_hw/regulator/regulator.o/
+misc/mediatek/imgsensor/src/mt6768/camera_project/tb8786p1_64_k419/camera_hw/gpio/gpio.o/
+misc/mediatek/imgsensor/src/mt6768/camera_project/tb8786p1_64_k419/camera_hw/mclk/mclk.o/
+misc/mediatek/imgsensor/src/mt6768/camera_project/tb8786p1_64_k419/camera_hw/imgsensor_cfg_table.o/
+misc/mediatek/lens/mtk/main/main_lens.o/
+misc/mediatek/lens/mtk/main/common/fp5510e2af/FP5510E2AF.o/
+misc/mediatek/lens/mtk/main/common/bu6424af/BU6424AF.o/
+misc/mediatek/lens/mtk/main/common/bu6429af/BU6429AF.o/
+misc/mediatek/lens/mtk/main/common/bu64748af/bu64748_function.o/
+misc/mediatek/lens/mtk/main/common/bu64748af/bu64748af.o/
+misc/mediatek/lens/mtk/main/common/dw9714af/DW9714AF.o/
+misc/mediatek/lens/mtk/main/common/dw9800waf/DW9800WAF.o/
+misc/mediatek/lens/mtk/main/common/dw9814af/DW9814AF.o/
+misc/mediatek/lens/mtk/main/common/dw9718af/DW9718AF.o/
+misc/mediatek/lens/mtk/main/common/dw9718paf/DW9718PAF.o/
+misc/mediatek/lens/mtk/main/common/dw9718saf/DW9718SAF.o/
+misc/mediatek/lens/mtk/main/common/dw9718taf/DW9718TAF.o/
+misc/mediatek/lens/mtk/main/common/dw9719taf/DW9719TAF.o/
+misc/mediatek/lens/mtk/main/common/dw9763af/DW9763AF.o/
+misc/mediatek/lens/mtk/main/common/dw9839af/DW9839AF.o/
+misc/mediatek/lens/mtk/main/common/gt9764af/GT9764AF.o/
+misc/mediatek/lens/mtk/main/common/lc898212af/LC898212AF.o/
+misc/mediatek/lens/mtk/main/common/lc898212xdaf/LC898212XDAF.o/
+misc/mediatek/lens/mtk/main/common/lc898212xdaf/AfInter.o/
+misc/mediatek/lens/mtk/main/common/lc898212xdaf/AfInit.o/
+misc/mediatek/lens/mtk/main/common/lc898212xdaf/AfSTMV.o/
+misc/mediatek/lens/mtk/main/common/lc898214af/LC898214AF.o/
+misc/mediatek/lens/mtk/main/common/lc898217af/LC898217AF.o/
+misc/mediatek/lens/mtk/main/common/lc898217afa/LC898217AFA.o/
+misc/mediatek/lens/mtk/main/common/lc898217afb/LC898217AFB.o/
+misc/mediatek/lens/mtk/main/common/lc898217afc/LC898217AFC.o/
+misc/mediatek/lens/mtk/main/common/lc898229af/LC898229AF.o/
+misc/mediatek/lens/mtk/main/common/lc898122af/LC898122AF.o/
+misc/mediatek/lens/mtk/main/common/lc898122af/OisCmd.o/
+misc/mediatek/lens/mtk/main/common/lc898122af/OisIni.o/
+misc/mediatek/lens/mtk/main/common/wv511aaf/WV511AAF.o/
+misc/mediatek/lens/mtk/main/common/ak7371af/AK7371AF.o/
+misc/mediatek/lens/mtk/main/common/bu63169af/BU63169AF.o/
+misc/mediatek/lens/mtk/main/common/bu63169af/OIS_func.o/
+misc/mediatek/lens/mtk/main/common/bu63169af/OIS_main.o/
+misc/mediatek/lens/mtk/main/common/bu63169af/OIS_user.o/
+misc/mediatek/lens/mtk/main/common/bu64253gwzaf/BU64253GWZAF.o/
+misc/mediatek/lens/mtk/main/common/gt9768af/GT9768AF.o/
+misc/mediatek/lens/mtk/main/common/gt9772af/GT9772AF.o/
+misc/mediatek/cam_cal/src/common/v1/eeprom_driver.o/
+misc/mediatek/cam_cal/src/common/v1/eeprom_i2c_common_driver.o/
+misc/mediatek/cam_cal/src/mt6768/eeprom_i2c_custom_driver.o/
+misc/mediatek/cam_cal/src/mt6768/cam_cal_list.o/
+misc/mediatek/cam_cal/src/mt6768/eeprom_i2c_dev.o/
+misc/mediatek/m4u/mt6768/m4u_hw.o/
+misc/mediatek/m4u/2.0/m4u.o/
+misc/mediatek/m4u/2.0/m4u_mva.o/
+misc/mediatek/m4u/2.0/m4u_pgtable.o/
+misc/mediatek/m4u/2.0/m4u_debug.o/
+misc/mediatek/m4u/2.0/m4u_sec_gp.o/
+misc/mediatek/rt-regmap/rt-regmap.o/
+misc/mediatek/usb_boost/usb_boost.o/
+misc/mediatek/usb_boost/v1/usb_boost_plat.o/
+misc/mediatek/usb20/musb_core.o/
+misc/mediatek/usb20/musb_virthub.o/
+misc/mediatek/usb20/musb_host.o/
+misc/mediatek/usb20/musb_gadget_ep0.o/
+misc/mediatek/usb20/musb_gadget.o/
+misc/mediatek/usb20/musb_debugfs.o/
+misc/mediatek/usb20/musb_dr.o/
+misc/mediatek/usb20/mtk_qmu.o/
+misc/mediatek/usb20/musb_qmu.o/
+misc/mediatek/usb20/musbhsdma.o/
+misc/mediatek/usb20/mt6768/usb20.o/
+misc/mediatek/usb20/mt6768/usb20_host.o/
+misc/mediatek/extcon/extcon-mtk-usb.o/
+misc/mediatek/log_store/log_store.o/
+misc/mediatek/c2k_usb/f_rawbulk.o/
+misc/mediatek/c2k_usb/rawbulk.o/
+misc/mediatek/c2k_usb/rawbulk_transfer.o/
+misc/mediatek/typec/tcpc/aw35615/aw35615_driver.o/
+misc/mediatek/typec/tcpc/aw35615/aw35615_global.o/
+misc/mediatek/typec/tcpc/aw35615/platform.o/
+misc/mediatek/typec/tcpc/aw35615/platform_helpers.o/
+misc/mediatek/typec/tcpc/aw35615/dfs.o/
+misc/mediatek/typec/tcpc/aw35615/core.o/
+misc/mediatek/typec/tcpc/aw35615/PDPolicy.o/
+misc/mediatek/typec/tcpc/aw35615/timer.o/
+misc/mediatek/typec/tcpc/aw35615/PDProtocol.o/
+misc/mediatek/typec/tcpc/aw35615/TypeC.o/
+misc/mediatek/typec/tcpc/aw35615/Log.o/
+misc/mediatek/typec/tcpc/aw35615/Port.o/
+misc/mediatek/typec/tcpc/aw35615/vendor_info.o/
+misc/mediatek/typec/tcpc/aw35615/modules/dpm.o/
+misc/mediatek/typec/tcpc/aw35615/modules/HostComm.o/
+misc/mediatek/typec/tcpc/aw35615/modules/observer.o/
+misc/mediatek/typec/tcpc/aw35615/vdm/bitfield_translators.o/
+misc/mediatek/typec/tcpc/aw35615/vdm/vdm.o/
+misc/mediatek/typec/tcpc/aw35615/vdm/vdm_callbacks.o/
+misc/mediatek/typec/tcpc/aw35615/vdm/DisplayPort/dp.o/
+misc/mediatek/typec/tcpc/tcpc_rt1711h.o/
+misc/mediatek/typec/tcpc/tcpci_core.o/
+misc/mediatek/typec/tcpc/tcpci_typec.o/
+misc/mediatek/typec/tcpc/tcpci_timer.o/
+misc/mediatek/typec/tcpc/tcpm.o/
+misc/mediatek/typec/tcpc/tcpci.o/
+misc/mediatek/typec/tcpc/pd_dbg_info.o/
+misc/mediatek/typec/tcpc/tcpci_alert.o/
+misc/mediatek/typec/tcpc/rt_pd_manager.o/
+misc/mediatek/typec/tcpc/tcpci_event.o/
+misc/mediatek/typec/tcpc/pd_core.o/
+misc/mediatek/typec/tcpc/pd_policy_engine.o/
+misc/mediatek/typec/tcpc/pd_process_evt.o/
+misc/mediatek/typec/tcpc/pd_dpm_core.o/
+misc/mediatek/typec/tcpc/pd_dpm_uvdm.o/
+misc/mediatek/typec/tcpc/pd_dpm_alt_mode_dp.o/
+misc/mediatek/typec/tcpc/pd_dpm_pdo_select.o/
+misc/mediatek/typec/tcpc/pd_dpm_reaction.o/
+misc/mediatek/typec/tcpc/pd_process_evt_snk.o/
+misc/mediatek/typec/tcpc/pd_process_evt_src.o/
+misc/mediatek/typec/tcpc/pd_process_evt_vdm.o/
+misc/mediatek/typec/tcpc/pd_process_evt_drs.o/
+misc/mediatek/typec/tcpc/pd_process_evt_prs.o/
+misc/mediatek/typec/tcpc/pd_process_evt_vcs.o/
+misc/mediatek/typec/tcpc/pd_process_evt_dbg.o/
+misc/mediatek/typec/tcpc/pd_process_evt_tcp.o/
+misc/mediatek/typec/tcpc/pd_process_evt_com.o/
+misc/mediatek/typec/tcpc/pd_policy_engine_src.o/
+misc/mediatek/typec/tcpc/pd_policy_engine_snk.o/
+misc/mediatek/typec/tcpc/pd_policy_engine_ufp.o/
+misc/mediatek/typec/tcpc/pd_policy_engine_vcs.o/
+misc/mediatek/typec/tcpc/pd_policy_engine_dfp.o/
+misc/mediatek/typec/tcpc/pd_policy_engine_dr.o/
+misc/mediatek/typec/tcpc/pd_policy_engine_drs.o/
+misc/mediatek/typec/tcpc/pd_policy_engine_prs.o/
+misc/mediatek/typec/tcpc/pd_policy_engine_dbg.o/
+misc/mediatek/typec/tcpc/pd_policy_engine_com.o/
+misc/mediatek/typec/tcpc/pd_dpm_alt_mode_dc.o/
+misc/mediatek/typec/switch/mux_switch.o/
+misc/mediatek/typec/switch/fusb304.o/
+misc/mediatek/typec/switch/ptn36241g.o/
+misc/mediatek/typec/switch/ps5169.o/
+misc/mediatek/ccu/src/mt6768/ccu_hw.o/
+misc/mediatek/ccu/src/mt6768/ccu_reg.o/
+misc/mediatek/ccu/src/mt6768/ccu_kd_mailbox.o/
+misc/mediatek/ccu/src/mt6768/ccu_i2c_hw.o/
+misc/mediatek/ccu/src/mt6768/ccu_sw_ver.o/
+misc/mediatek/ccu/src/1.2/ccu_drv.o/
+misc/mediatek/ccu/src/1.2/ccu_n3d_a.o/
+misc/mediatek/ccu/src/1.2/ccu_i2c.o/
+misc/mediatek/blocktag/blocktag-core.o/
+misc/mediatek/blocktag/blocktag-index.o/
+misc/mediatek/vibrator/vibrator_drv.o/
+misc/mediatek/vibrator/mt6768/vibrator.o/
+misc/mediatek/pidmap/pidmap.o/
+misc/mediatek/jpeg/v2/jpeg_drv_enc.o/
+misc/mediatek/jpeg/v2/jpeg_drv_dec.o/
+misc/mediatek/jpeg/v2/jpeg_drv.o/
+misc/mediatek/jpeg/v2/jpeg_ion.o/
+misc/mediatek/timer/timesync/archcounter_timesync.o/
+misc/mediatek/dbgtop/dbgtop.o/
+misc/mediatek/dfd/dfd.o/
+misc/mediatek/ext_gic/mtk-gic-v3-extend.o/
+misc/mediatek/ext_gic/mt6768/plat_sw_mode.o/
+misc/mediatek/cirq/mtk_sys_cirq.o/
+misc/mediatek/masp/asfv2/core/sec_boot_core.o/
+misc/mediatek/masp/asfv2/core/sec_mod_core.o/
+misc/mediatek/masp/asfv2/core/sec_osal.o/
+misc/mediatek/masp/asfv2/core/sec_legacy.o/
+misc/mediatek/masp/asfv2/module/sec_mod.o/
+misc/mediatek/masp/asfv2/module/sec_clk.o/
+misc/mediatek/masp/asfv2/mach/hacc_lib.o/
+misc/mediatek/masp/asfv2/mach/hacc_export.o/
+misc/mediatek/masp/asfv2/mach/hacc_hk.o/
+misc/mediatek/masp/asfv2/mach/hacc_sk.o/
+misc/mediatek/masp/asfv2/mach/sec_lib.o/
+misc/mediatek/masp/asfv2/mach/mt6768/security_ao.o/
+misc/mediatek/rps/rps_perf.o/
+misc/mediatek/freqhopping/mtk_freqhopping_drv.o/
+misc/mediatek/freqhopping/mt6768/mtk_freqhopping_sspm.o/
+mfd/mfd-core.o/
+mfd/syscon.o/
+mfd/mt6358-core.o/
+mfd/mt635x-ot-debug.o/
+mfd/mt6358-misc.o/
+dma-buf/dma-buf.o/
+dma-buf/dma-fence.o/
+dma-buf/dma-fence-array.o/
+dma-buf/reservation.o/
+dma-buf/seqno-fence.o/
+dma-buf/sync_file.o/
+scsi/scsi.o/
+scsi/hosts.o/
+scsi/scsi_ioctl.o/
+scsi/scsicam.o/
+scsi/scsi_error.o/
+scsi/scsi_lib.o/
+scsi/scsi_lib_dma.o/
+scsi/scsi_scan.o/
+scsi/scsi_sysfs.o/
+scsi/scsi_devinfo.o/
+scsi/scsi_sysctl.o/
+scsi/scsi_proc.o/
+scsi/scsi_trace.o/
+scsi/scsi_logging.o/
+scsi/scsi_pm.o/
+scsi/scsi_common.o/
+scsi/sd.o/
+net/dummy.o/
+net/ifb.o/
+net/mii.o/
+net/Space.o/
+net/loopback.o/
+net/phy/mdio-boardinfo.o/
+net/phy/phy.o/
+net/phy/phy-c45.o/
+net/phy/phy-core.o/
+net/phy/phy_device.o/
+net/phy/mdio_bus.o/
+net/phy/mdio_device.o/
+net/phy/swphy.o/
+net/phy/fixed_phy.o/
+net/tun.o/
+net/veth.o/
+net/ppp/ppp_generic.o/
+net/ppp/ppp_async.o/
+net/ppp/bsd_comp.o/
+net/ppp/ppp_deflate.o/
+net/ppp/ppp_mppe.o/
+net/ppp/ppp_synctty.o/
+net/ppp/pppox.o/
+net/ppp/pppoe.o/
+net/ppp/pptp.o/
+net/slip/slhc.o/
+net/usb/rtl8150.o/
+net/usb/r8152.o/
+net/usb/asix_devices.o/
+net/usb/asix_common.o/
+net/usb/ax88172a.o/
+net/usb/ax88179_178a.o/
+net/usb/cdc_ether.o/
+net/usb/net1080.o/
+net/usb/cdc_subset.o/
+net/usb/zaurus.o/
+net/usb/usbnet.o/
+net/usb/cdc_ncm.o/
+usb/core/usb.o/
+usb/core/hub.o/
+usb/core/hcd.o/
+usb/core/urb.o/
+usb/core/message.o/
+usb/core/driver.o/
+usb/core/config.o/
+usb/core/file.o/
+usb/core/buffer.o/
+usb/core/sysfs.o/
+usb/core/endpoint.o/
+usb/core/devio.o/
+usb/core/notify.o/
+usb/core/generic.o/
+usb/core/quirks.o/
+usb/core/devices.o/
+usb/core/phy.o/
+usb/core/port.o/
+usb/core/of.o/
+usb/phy/phy.o/
+usb/phy/of.o/
+usb/phy/phy-generic.o/
+usb/storage/scsiglue.o/
+usb/storage/protocol.o/
+usb/storage/transport.o/
+usb/storage/usb.o/
+usb/storage/initializers.o/
+usb/storage/sierra_ms.o/
+usb/storage/option_ms.o/
+usb/storage/usual-tables.o/
+usb/storage/alauda.o/
+usb/storage/cypress_atacb.o/
+usb/storage/datafab.o/
+usb/storage/freecom.o/
+usb/storage/isd200.o/
+usb/storage/jumpshot.o/
+usb/storage/karma.o/
+usb/storage/onetouch.o/
+usb/storage/sddr09.o/
+usb/storage/sddr55.o/
+usb/storage/shuttle_usbat.o/
+usb/misc/trancevibrator.o/
+usb/gadget/usbstring.o/
+usb/gadget/config.o/
+usb/gadget/epautoconf.o/
+usb/gadget/composite.o/
+usb/gadget/functions.o/
+usb/gadget/configfs.o/
+usb/gadget/u_f.o/
+usb/gadget/meta.o/
+usb/gadget/udc/core.o/
+usb/gadget/udc/trace.o/
+usb/gadget/function/f_acm.o/
+usb/gadget/function/u_serial.o/
+usb/gadget/function/f_serial.o/
+usb/gadget/function/u_ether.o/
+usb/gadget/function/f_rndis.o/
+usb/gadget/function/rndis.o/
+usb/gadget/function/f_mass_storage.o/
+usb/gadget/function/storage_common.o/
+usb/gadget/function/f_fs.o/
+usb/gadget/function/f_midi.o/
+usb/gadget/function/f_hid.o/
+usb/gadget/function/f_accessory.o/
+usb/gadget/function/f_audio_source.o/
+usb/gadget/function/f_mtp.o/
+usb/gadget/function/f_ptp.o/
+usb/common/common.o/
+usb/typec/class.o/
+usb/typec/mux.o/
+usb/typec/bus.o/
+usb/roles/class.o/
+input/input.o/
+input/input-compat.o/
+input/input-mt.o/
+input/ff-core.o/
+input/input-leds.o/
+input/evdev.o/
+input/keyboard/mediatek/kpd.o/
+input/keyboard/mediatek/mt6768/hal_kpd.o/
+input/joystick/xpad.o/
+input/misc/uinput.o/
+input/misc/och4002.o/
+rtc/rtc-lib.o/
+rtc/hctosys.o/
+rtc/class.o/
+rtc/interface.o/
+rtc/nvmem.o/
+rtc/rtc-dev.o/
+rtc/rtc-proc.o/
+rtc/rtc-sysfs.o/
+rtc/rtc-mt6358.o/
+i2c/i2c-boardinfo.o/
+i2c/i2c-core-base.o/
+i2c/i2c-core-smbus.o/
+i2c/i2c-core-of.o/
+i2c/i2c-mux.o/
+i2c/busses/i2c-mtk.o/
+i2c/busses/i2c-mtk_debug.o/
+media/media-device.o/
+media/media-devnode.o/
+media/media-entity.o/
+media/media-request.o/
+media/v4l2-core/v4l2-dev.o/
+media/v4l2-core/v4l2-ioctl.o/
+media/v4l2-core/v4l2-device.o/
+media/v4l2-core/v4l2-fh.o/
+media/v4l2-core/v4l2-event.o/
+media/v4l2-core/v4l2-ctrls.o/
+media/v4l2-core/v4l2-subdev.o/
+media/v4l2-core/v4l2-clk.o/
+media/v4l2-core/v4l2-async.o/
+media/v4l2-core/v4l2-compat-ioctl32.o/
+media/v4l2-core/v4l2-trace.o/
+media/v4l2-core/v4l2-mc.o/
+media/v4l2-core/v4l2-common.o/
+media/v4l2-core/v4l2-dv-timings.o/
+media/v4l2-core/v4l2-mem2mem.o/
+media/common/videobuf2/videobuf2-core.o/
+media/common/videobuf2/vb2-trace.o/
+media/common/videobuf2/videobuf2-v4l2.o/
+media/common/videobuf2/videobuf2-memops.o/
+media/common/videobuf2/videobuf2-dma-contig.o/
+media/platform/mtk-vcu/mtk_vcu.o/
+media/platform/mtk-vcu/mtk_vcodec_mem.o/
+media/platform/mtk-vcodec/mtk_vcodec_dec_drv.o/
+media/platform/mtk-vcodec/vdec_drv_if.o/
+media/platform/mtk-vcodec/mtk_vcodec_dec.o/
+media/platform/mtk-vcodec/mt6768/mtk_vcodec_dec_pm.o/
+media/platform/mtk-vcodec/vdec/vdec_common_if.o/
+media/platform/mtk-vcodec/vdec/vdec_log_if.o/
+media/platform/mtk-vcodec/vdec_vcu_if.o/
+media/platform/mtk-vcodec/mtk_vcodec_enc.o/
+media/platform/mtk-vcodec/mtk_vcodec_enc_drv.o/
+media/platform/mtk-vcodec/mt6768/mtk_vcodec_enc_pm.o/
+media/platform/mtk-vcodec/venc_drv_if.o/
+media/platform/mtk-vcodec/venc/venc_common_if.o/
+media/platform/mtk-vcodec/venc/venc_log_if.o/
+media/platform/mtk-vcodec/venc_vcu_if.o/
+media/platform/mtk-vcodec/mt6768/mtk_vcodec_intr.o/
+media/platform/mtk-vcodec/mtk_vcodec_util.o/
+media/platform/mtk-vcodec/mt6768/vcodec_dvfs.o/
+media/platform/mtk-vcodec/mt6768/vcodec_bw.o/
+power/reset/reboot-mode.o/
+power/reset/syscon-reboot-mode.o/
+power/supply/mediatek/battery/mtk_battery.o/
+power/supply/mediatek/battery/mtk_power_misc.o/
+power/supply/mediatek/battery/mtk_gauge_coulomb_service.o/
+power/supply/mediatek/battery/mtk_gauge_class.o/
+power/supply/mediatek/battery/mtk_battery_recovery.o/
+power/supply/mediatek/battery/mtk_battery_core.o/
+power/supply/mediatek/charger/charger_class.o/
+power/supply/mediatek/charger/mtk_charger.o/
+power/supply/mediatek/charger/mtk_switch_charging.o/
+power/supply/mediatek/charger/mtk_pdc_intf.o/
+power/supply/mediatek/charger/mtk_chg_type_det.o/
+power/supply/mediatek/charger/mtk_pe40_intf.o/
+power/supply/mediatek/charger/mtk_linear_charging.o/
+power/supply/mediatek/charger/adapter_class.o/
+power/supply/mediatek/charger/mtk_pd_adapter.o/
+power/supply/mediatek/charger/mtk_switch_charging2.o/
+power/supply/mediatek/charger/mtk_intf.o/
+power/supply/mediatek/charger/mtk_pe40.o/
+power/supply/mediatek/charger/mtk_pdc.o/
+power/supply/mediatek/charger/sgm41543d.o/
+power/supply/mediatek/charger/sc89890h.o/
+power/supply/mediatek/misc/mtk_gauge_time_service.o/
+power/supply/power_supply_core.o/
+power/supply/power_supply_sysfs.o/
+power/supply/power_supply_leds.o/
+thermal/thermal_core.o/
+thermal/thermal_sysfs.o/
+thermal/thermal_helpers.o/
+thermal/of-thermal.o/
+thermal/backward_compatible.o/
+thermal/mtk_thermal.o/
+watchdog/watchdog_core.o/
+watchdog/watchdog_dev.o/
+watchdog/mtk_wdt.o/
+md/dm-uevent.o/
+md/dm.o/
+md/dm-table.o/
+md/dm-target.o/
+md/dm-linear.o/
+md/dm-stripe.o/
+md/dm-ioctl.o/
+md/dm-io.o/
+md/dm-kcopyd.o/
+md/dm-sysfs.o/
+md/dm-stats.o/
+md/dm-rq.o/
+md/dm-builtin.o/
+md/dm-bufio.o/
+md/dm-crypt.o/
+md/dm-default-key.o/
+md/dm-snap.o/
+md/dm-exception-store.o/
+md/dm-snap-transient.o/
+md/dm-snap-persistent.o/
+md/dm-verity-avb.o/
+md/dm-verity-fec.o/
+md/dm-verity-target.o/
+md/dm-bow.o/
+md/dm-user.o/
+opp/core.o/
+opp/cpu.o/
+opp/of.o/
+cpufreq/cpufreq.o/
+cpufreq/freq_table.o/
+cpufreq/cpufreq_stats.o/
+cpufreq/cpufreq_times.o/
+cpufreq/cpufreq_performance.o/
+cpufreq/cpufreq_powersave.o/
+cpufreq/cpufreq_userspace.o/
+cpufreq/cpufreq_ondemand.o/
+cpufreq/cpufreq_governor.o/
+cpufreq/cpufreq_governor_attr_set.o/
+cpuidle/cpuidle.o/
+cpuidle/driver.o/
+cpuidle/governor.o/
+cpuidle/sysfs.o/
+cpuidle/governors/menu.o/
+cpuidle/governors/mtk_menu.o/
+cpuidle/dt_idle_states.o/
+cpuidle/cpuidle-mtk_acao.o/
+mmc/core/core.o/
+mmc/core/bus.o/
+mmc/core/host.o/
+mmc/core/mmc.o/
+mmc/core/mmc_ops.o/
+mmc/core/sd.o/
+mmc/core/sd_ops.o/
+mmc/core/sdio.o/
+mmc/core/sdio_ops.o/
+mmc/core/sdio_bus.o/
+mmc/core/sdio_cis.o/
+mmc/core/sdio_io.o/
+mmc/core/sdio_irq.o/
+mmc/core/slot-gpio.o/
+mmc/core/pwrseq.o/
+mmc/core/pwrseq_simple.o/
+mmc/core/pwrseq_emmc.o/
+mmc/core/block.o/
+mmc/core/queue.o/
+mmc/core/mmc_crypto.o/
+mmc/core/crypto.o/
+mmc/core/mtk_mmc_block.o/
+mmc/host/mtk-sd.o/
+mmc/host/mtk-sd-dbg.o/
+mmc/host/cqhci.o/
+mmc/host/cqhci-crypto.o/
+leds/led-core.o/
+leds/led-class.o/
+leds/led-triggers.o/
+leds/trigger/ledtrig-timer.o/
+firmware/psci.o/
+clocksource/timer-of.o/
+clocksource/timer-probe.o/
+clocksource/mmio.o/
+clocksource/timer-mediatek.o/
+clocksource/arm_arch_timer.o/
+clocksource/dummy_timer.o/
+hid/hid-core.o/
+hid/hid-input.o/
+hid/hid-quirks.o/
+hid/hidraw.o/
+hid/uhid.o/
+hid/hid-generic.o/
+hid/hid-a4tech.o/
+hid/hid-apple.o/
+hid/hid-belkin.o/
+hid/hid-cherry.o/
+hid/hid-chicony.o/
+hid/hid-cypress.o/
+hid/hid-dr.o/
+hid/hid-ezkey.o/
+hid/hid-gyration.o/
+hid/hid-kensington.o/
+hid/hid-kye.o/
+hid/hid-lg.o/
+hid/hid-magicmouse.o/
+hid/hid-microsoft.o/
+hid/hid-monterey.o/
+hid/hid-nintendo.o/
+hid/hid-pl.o/
+hid/hid-petalynx.o/
+hid/hid-samsung.o/
+hid/hid-sjoy.o/
+hid/hid-sony.o/
+hid/hid-sunplus.o/
+hid/hid-gaff.o/
+hid/hid-tmff.o/
+hid/hid-topseed.o/
+hid/hid-twinhan.o/
+hid/hid-zpff.o/
+hid/usbhid/hid-core.o/
+of/base.o/
+of/device.o/
+of/platform.o/
+of/property.o/
+of/kobj.o/
+of/fdt.o/
+of/fdt_address.o/
+of/address.o/
+of/irq.o/
+of/of_net.o/
+of/of_mdio.o/
+of/of_reserved_mem.o/
+staging/android/ashmem.o/
+staging/android/alarm-dev.o/
+staging/android/debug_kinfo.o/
+staging/android/mtk_ion/ion.o/
+staging/android/mtk_ion/ion-ioctl.o/
+staging/android/mtk_ion/ion_heap.o/
+staging/android/mtk_ion/ion_page_pool.o/
+staging/android/mtk_ion/ion_system_heap.o/
+staging/android/mtk_ion/ion_carveout_heap.o/
+staging/android/mtk_ion/ion_chunk_heap.o/
+staging/android/mtk_ion/ion_cma_heap.o/
+staging/android/mtk_ion/compat_ion.o/
+staging/android/mtk_ion/mtk/ion_drv.o/
+staging/android/mtk_ion/mtk/ion_mm_heap.o/
+staging/android/mtk_ion/mtk/ion_fb_heap.o/
+staging/android/mtk_ion/mtk/ion_sec_heap.o/
+staging/android/mtk_ion/mtk/ion_profile.o/
+staging/android/mtk_ion/mtk/ion_history.o/
+staging/android/mtk_ion/mtk/ion_comm.o/
+mailbox/mailbox.o/
+mailbox/mtk-cmdq-mailbox.o/
+devfreq/devfreq.o/
+devfreq/helio-dvfsrc-ipi.o/
+devfreq/helio-dvfsrc-v2/helio-dvfsrc.o/
+devfreq/helio-dvfsrc-v2/helio-dvfsrc-mt6768.o/
+devfreq/helio-dvfsrc-v2/helio-dvfsrc-opp-mt6768.o/
+devfreq/helio-dvfsrc-v2/helio-dvfsrc-opp.o/
+devfreq/helio-dvfsrc-v2/helio-dvfsrc-sysfs.o/
+extcon/extcon.o/
+extcon/devres.o/
+iio/industrialio-core.o/
+iio/industrialio-event.o/
+iio/inkern.o/
+iio/adc/mt635x-auxadc_v1.o/
+iio/adc/mt6577_auxadc.o/
+perf/arm_dsu_pmu.o/
+perf/arm_pmu.o/
+perf/arm_pmu_platform.o/
+android/binderfs.o/
+android/binder.o/
+android/binder_alloc.o/
+nvmem/core.o/
+nvmem/nvmem-sysfs.o/
+nvmem/mtk-devinfo.o/
+tee/tee_core.o/
+tee/tee_shm.o/
+tee/tee_shm_pool.o/
+tee/teei/400/tee/tee_core.o/
+tee/teei/400/tee/tee_shm.o/
+tee/teei/400/tee/tee_shm_pool.o/
+tee/teei/400/tee/tee_client_api.o/
+tee/teei/400/tee/soter/core.o/
+tee/teei/400/tee/soter/call.o/
+tee/teei/400/tz_driver/teei_client_main.o/
+tee/teei/400/tz_driver/fdrv.o/
+tee/teei/400/tz_driver/backward_driver.o/
+tee/teei/400/tz_driver/irq_register.o/
+tee/teei/400/tz_driver/notify_queue.o/
+tee/teei/400/tz_driver/teei_fp.o/
+tee/teei/400/tz_driver/teei_smc_call.o/
+tee/teei/400/tz_driver/tz_log.o/
+tee/teei/400/tz_driver/switch_queue.o/
+tee/teei/400/tz_driver/teei_keymaster.o/
+tee/teei/400/tz_driver/teei_cancel_cmd.o/
+tee/teei/400/tz_driver/teei_client_transfer_data.o/
+tee/teei/400/tz_driver/sysfs.o/
+tee/teei/400/tz_driver/teei_task_link.o/
+tee/teei/400/tz_vfs/vfsFun.o/
+tee/teei/400/tz_vfs/fp_vendor.o/
+tee/teei/400/teei_fp/fp_func.o/
+tee/teei/400/ut_keymaster/ut_keymaster.o/
+tee/teei/400/tz_dcih/tz_dcih.o/
+tee/teei/400/tz_dcih/tz_dcih_test.o/
+../tinno/common_features/touch/focaltech_touch/focaltech_core.o/
+../tinno/common_features/touch/focaltech_touch/focaltech_ex_fun.o/
+../tinno/common_features/touch/focaltech_touch/focaltech_ex_mode.o/
+../tinno/common_features/touch/focaltech_touch/focaltech_gesture.o/
+../tinno/common_features/touch/focaltech_touch/focaltech_esdcheck.o/
+../tinno/common_features/touch/focaltech_touch/focaltech_point_report_check.o/
+../tinno/common_features/touch/focaltech_touch/focaltech_proximity.o/
+../tinno/common_features/touch/focaltech_touch/focaltech_test/focaltech_test.o/
+../tinno/common_features/touch/focaltech_touch/focaltech_test/focaltech_test_ini.o/
+../tinno/common_features/touch/focaltech_touch/focaltech_test/supported_ic/focaltech_test_ft8201ab.o/
+../tinno/common_features/touch/focaltech_touch/focaltech_flash.o/
+../tinno/common_features/touch/focaltech_touch/focaltech_spi.o/
+../tinno/common_features/touch/mtk_tpd.o/
+../tinno/common_features/touch/tpd_button.o/
+../tinno/common_features/touch/tpd_calibrate.o/
+../tinno/common_features/touch/tpd_debug.o/
+../tinno/common_features/touch/tpd_default.o/
+../tinno/common_features/touch/tpd_misc.o/
+../tinno/common_features/touch/tpd_setting.o/
+../tinno/common_features/smartpa/aw883xx/aw883xx.o/
+../tinno/common_features/smartpa/aw883xx/aw883xx_monitor.o/
+../tinno/common_features/smartpa/aw883xx/aw883xx_bin_parse.o/
+../tinno/common_features/smartpa/aw883xx/aw883xx_device.o/
+../tinno/common_features/smartpa/aw883xx/aw883xx_init.o/
+../tinno/common_features/smartpa/aw883xx/aw883xx_calib.o/
+../tinno/common_features/smartpa/aw883xx/aw883xx_spin.o/
+../tinno/common_features/lcm/ft8201ab_hd720_dsi_vdo_tianma/ft8201ab_hd720_dsi_vdo_tianma.o/
+../tinno/common_features/lcm/ft8201ab_hd720_dsi_vdo_inx/ft8201ab_hd720_dsi_vdo_inx.o/
+../tinno/common_features/lcm/sgm37604a.o/
+../tinno/common_features/lcm/ocp2138.o/
+../tinno/common_features/dev_info/dev_info.o/
+../tinno/common_features/dev_info/external.o/
+/0              0           0     0     644     3928      `
+/19             0           0     0     644     264488    `
+/38             0           0     0     644     18040     `
+/64             0           0     0     644     320768    `
+/86             0           0     0     644     180344    `
+/112            0           0     0     644     591136    `
+/138            0           0     0     644     102176    `
+/177            0           0     0     644     86648     `
+/199            0           0     0     644     163000    `
+/231            0           0     0     644     111864    `
+/257            0           0     0     644     120008    `
+/281            0           0     0     644     177304    `
+/297            0           0     0     644     449424    `
+/326            0           0     0     644     325224    `
+/342            0           0     0     644     136872    `
+/367            0           0     0     644     159576    `
+/385            0           0     0     644     138832    `
+/404            0           0     0     644     159896    `
+/426            0           0     0     644     158984    `
+/453            0           0     0     644     191472    `
+/482            0           0     0     644     250864    `
+/524            0           0     0     644     222496    `
+/558            0           0     0     644     194792    `
+/606            0           0     0     644     232464    `
+/641            0           0     0     644     185416    `
+/656            0           0     0     644     760224    `
+/672            0           0     0     644     154304    `
+/695            0           0     0     644     142352    `
+/719            0           0     0     644     183808    `
+/738            0           0     0     644     29696     `
+/757            0           0     0     644     4080      `
+/787            0           0     0     644     6488      `
+/818            0           0     0     644     10464     `
+/851            0           0     0     644     11824     `
+/882            0           0     0     644     136856    `
+/912            0           0     0     644     581192    `
+/938            0           0     0     644     222600    `
+/964            0           0     0     644     205664    `
+/991            0           0     0     644     198624    `
+/1019           0           0     0     644     215696    `
+/1046           0           0     0     644     23832     `
+/1072           0           0     0     644     185416    `
+/1104           0           0     0     644     194992    `
+/1136           0           0     0     644     167936    `
+/1166           0           0     0     644     211368    `
+/1178           0           0     0     644     49712     `
+/1196           0           0     0     644     46168     `
+/1212           0           0     0     644     143064    `
+/1226           0           0     0     644     1001240   `
+/1237           0           0     0     644     83920     `
+/1256           0           0     0     644     127256    `
+/1280           0           0     0     644     132320    `
+/1302           0           0     0     644     32176     `
+/1318           0           0     0     644     21968     `
+/1340           0           0     0     644     43784     `
+/1355           0           0     0     644     35040     `
+/1376           0           0     0     644     107368    `
+/1406           0           0     0     644     117536    `
+/1422           0           0     0     644     83336     `
+/1438           0           0     0     644     143064    `
+/1455           0           0     0     644     93264     `
+/1485           0           0     0     644     129272    `
+/1509           0           0     0     644     135096    `
+/1533           0           0     0     644     117808    `
+/1558           0           0     0     644     87808     `
+/1586           0           0     0     644     85520     `
+/1613           0           0     0     644     89032     `
+/1635           0           0     0     644     115568    `
+/1659           0           0     0     644     48424     `
+/1682           0           0     0     644     294472    `
+/1709           0           0     0     644     4536      `
+/1736           0           0     0     644     463384    `
+/1766           0           0     0     644     339416    `
+/1789           0           0     0     644     310336    `
+/1806           0           0     0     644     168040    `
+/1822           0           0     0     644     168528    `
+/1836           0           0     0     644     302560    `
+/1867           0           0     0     644     320016    `
+/1894           0           0     0     644     436848    `
+/1926           0           0     0     644     9520      `
+/1955           0           0     0     644     19048     `
+/1986           0           0     0     644     986304    `
+/2019           0           0     0     644     247512    `
+/2046           0           0     0     644     238048    `
+/2087           0           0     0     644     174192    `
+/2124           0           0     0     644     50088     `
+/2152           0           0     0     644     190112    `
+/2169           0           0     0     644     280672    `
+/2191           0           0     0     644     757624    `
+/2209           0           0     0     644     170728    `
+/2228           0           0     0     644     157888    `
+/2254           0           0     0     644     118232    `
+/2275           0           0     0     644     220560    `
+/2295           0           0     0     644     223152    `
+/2321           0           0     0     644     243144    `
+/2351           0           0     0     644     122680    `
+/2365           0           0     0     644     605432    `
+/2379           0           0     0     644     461936    `
+/2392           0           0     0     644     341200    `
+/2409           0           0     0     644     248760    `
+/2426           0           0     0     644     190712    `
+/2444           0           0     0     644     237032    `
+/2460           0           0     0     644     147216    `
+/2477           0           0     0     644     160312    `
+/2494           0           0     0     644     135296    `
+/2514           0           0     0     644     217592    `
+/2533           0           0     0     644     138648    `
+/2547           0           0     0     644     287208    `
+/2558           0           0     0     644     158200    `
+/2575           0           0     0     644     329288    `
+/2588           0           0     0     644     550688    `
+/2614           0           0     0     644     156464    `
+/2637           0           0     0     644     259248    `
+/2666           0           0     0     644     460816    `
+/2695           0           0     0     644     200760    `
+/2723           0           0     0     644     158472    `
+/2753           0           0     0     644     160040    `
+/2781           0           0     0     644     266656    `
+/2809           0           0     0     644     220400    `
+/2821           0           0     0     644     656832    `
+/2836           0           0     0     644     157152    `
+/2849           0           0     0     644     210896    `
+/2872           0           0     0     644     110928    `
+/2898           0           0     0     644     55648     `
+/2927           0           0     0     644     406576    `
+/2942           0           0     0     644     340360    `
+/2964           0           0     0     644     149256    `
+/2985           0           0     0     644     252624    `
+/3004           0           0     0     644     137080    `
+/3018           0           0     0     644     139032    `
+/3036           0           0     0     644     174984    `
+/3072           0           0     0     644     170496    `
+/3115           0           0     0     644     456096    `
+/3163           0           0     0     644     3216      `
+/3206           0           0     0     644     76808     `
+/3248           0           0     0     644     9528      `
+/3276           0           0     0     644     59504     `
+/3309           0           0     0     644     166848    `
+/3342           0           0     0     644     21872     `
+/3376           0           0     0     644     207968    `
+/3408           0           0     0     644     254752    `
+/3440           0           0     0     644     122376    `
+/3475           0           0     0     644     45392     `
+/3520           0           0     0     644     43584     `
+/3564           0           0     0     644     32808     `
+/3602           0           0     0     644     39584     `
+/3637           0           0     0     644     129792    `
+/3668           0           0     0     644     191032    `
+/3701           0           0     0     644     74096     `
+/3739           0           0     0     644     194888    `
+/3771           0           0     0     644     207984    `
+/3893           0           0     0     644     196248    `
+/4008           0           0     0     644     98384     `
+/4126           0           0     0     644     208256    `
+/4251           0           0     0     644     196872    `
+/4348           0           0     0     644     13176     `
+/4438           0           0     0     644     577576    `
+/4526           0           0     0     644     203640    `
+/4625           0           0     0     644     146312    `
+/4720           0           0     0     644     233528    `
+/4814           0           0     0     644     226984    `
+/4907           0           0     0     644     212288    `
+/4994           0           0     0     644     192872    `
+/5085           0           0     0     644     223752    `
+/5176           0           0     0     644     61632     `
+/5266           0           0     0     644     67320     `
+/5360           0           0     0     644     61512     `
+/5457           0           0     0     644     58456     `
+/5553           0           0     0     644     54832     `
+/5655           0           0     0     644     391424    `
+/5748           0           0     0     644     217184    `
+/5835           0           0     0     644     6024      `
+/5925           0           0     0     644     189648    `
+/6028           0           0     0     644     458864    `
+/6122           0           0     0     644     986416    `
+/6217           0           0     0     644     190352    `
+/6321           0           0     0     644     198864    `
+/6421           0           0     0     644     256368    `
+/6515           0           0     0     644     984       `
+/6614           0           0     0     644     6112      `
+/6702           0           0     0     644     362784    `
+/6795           0           0     0     644     202552    `
+/6896           0           0     0     644     118736    `
+/6995           0           0     0     644     2704      `
+/7087           0           0     0     644     189640    `
+/7188           0           0     0     644     191168    `
+/7293           0           0     0     644     189632    `
+/7390           0           0     0     644     194664    `
+/7494           0           0     0     644     204240    `
+/7592           0           0     0     644     8856      `
+/7686           0           0     0     644     265504    `
+/7780           0           0     0     644     231408    `
+/7876           0           0     0     644     202200    `
+/7963           0           0     0     644     235904    `
+/8064           0           0     0     644     222224    `
+/8161           0           0     0     644     190168    `
+/8261           0           0     0     644     234560    `
+/8351           0           0     0     644     350552    `
+/8438           0           0     0     644     984       `
+/8533           0           0     0     644     552504    `
+/8620           0           0     0     644     205480    `
+/8716           0           0     0     644     268552    `
+/8810           0           0     0     644     206280    `
+/8900           0           0     0     644     228480    `
+/9000           0           0     0     644     221872    `
+/9111           0           0     0     644     190512    `
+/9214           0           0     0     644     984       `
+/9328           0           0     0     644     239328    `
+/9426           0           0     0     644     212944    `
+/9527           0           0     0     644     209992    `
+/9636           0           0     0     644     195392    `
+/9748           0           0     0     644     192672    `
+/9865           0           0     0     644     204640    `
+/9978           0           0     0     644     210024    `
+/10084          0           0     0     644     209792    `
+/10191          0           0     0     644     236232    `
+/10298          0           0     0     644     357456    `
+/10404          0           0     0     644     216200    `
+/10511          0           0     0     644     192632    `
+/10613          0           0     0     644     193264    `
+/10722          0           0     0     644     193704    `
+/10835          0           0     0     644     209144    `
+/10941          0           0     0     644     197408    `
+/11042          0           0     0     644     192736    `
+/11152          0           0     0     644     210296    `
+/11267          0           0     0     644     221256    `
+/11377          0           0     0     644     210672    `
+/11479          0           0     0     644     992       `
+/11599          0           0     0     644     319544    `
+/11701          0           0     0     644     293688    `
+/11803          0           0     0     644     335720    `
+/11895          0           0     0     644     207144    `
+/11997          0           0     0     644     197448    `
+/12102          0           0     0     644     227160    `
+/12205          0           0     0     644     220872    `
+/12301          0           0     0     644     178432    `
+/12400          0           0     0     644     23824     `
+/12496          0           0     0     644     405576    `
+/12595          0           0     0     644     194504    `
+/12702          0           0     0     644     3856      `
+/12794          0           0     0     644     7288      `
+/12903          0           0     0     644     207216    `
+/13003          0           0     0     644     223440    `
+/13117          0           0     0     644     23528     `
+/13228          0           0     0     644     750760    `
+/13239          0           0     0     644     309632    `
+/13257          0           0     0     644     171400    `
+/13279          0           0     0     644     140648    `
+/13297          0           0     0     644     177520    `
+/13315          0           0     0     644     682520    `
+/13328          0           0     0     644     240120    `
+/13340          0           0     0     644     288056    `
+/13351          0           0     0     644     228800    `
+/13367          0           0     0     644     92784     `
+/13382          0           0     0     644     198576    `
+/13396          0           0     0     644     274776    `
+/13413          0           0     0     644     137456    `
+/13425          0           0     0     644     17872     `
+/13442          0           0     0     644     3992      `
+/13455          0           0     0     644     35416     `
+/13467          0           0     0     644     205880    `
+/13482          0           0     0     644     109856    `
+/13510          0           0     0     644     56360     `
+/13534          0           0     0     644     142920    `
+/13551          0           0     0     644     65600     `
+/13569          0           0     0     644     413136    `
+/13586          0           0     0     644     129616    `
+/13604          0           0     0     644     48304     `
+/13619          0           0     0     644     127776    `
+/13639          0           0     0     644     67456     `
+/13665          0           0     0     644     92208     `
+/13686          0           0     0     644     263448    `
+/13704          0           0     0     644     271184    `
+/13726          0           0     0     644     105344    `
+/13748          0           0     0     644     502480    `
+/13767          0           0     0     644     334200    `
+/13788          0           0     0     644     100304    `
+/13815          0           0     0     644     390976    `
+/13836          0           0     0     644     88752     `
+/13866          0           0     0     644     130016    `
+/13890          0           0     0     644     9368      `
+/13929          0           0     0     644     248208    `
+/13958          0           0     0     644     192544    `
+/13991          0           0     0     644     76088     `
+/14006          0           0     0     644     680960    `
+/14028          0           0     0     644     208200    `
+/14052          0           0     0     644     154760    `
+/14083          0           0     0     644     128376    `
+/14112          0           0     0     644     161904    `
+/14138          0           0     0     644     164320    `
+/14164          0           0     0     644     158832    `
+/14191          0           0     0     644     54280     `
+/14203          0           0     0     644     121872    `
+/14219          0           0     0     644     119840    `
+/14240          0           0     0     644     177584    `
+/14262          0           0     0     644     254976    `
+/14275          0           0     0     644     463568    `
+/14289          0           0     0     644     82416     `
+/14309          0           0     0     644     414656    `
+/14332          0           0     0     644     26408     `
+/14366          0           0     0     644     392424    `
+/14390          0           0     0     644     191224    `
+/14414          0           0     0     644     184984    `
+/14436          0           0     0     644     139904    `
+/14474          0           0     0     644     134800    `
+/14509          0           0     0     644     450856    `
+/14547          0           0     0     644     560008    `
+/14581          0           0     0     644     247160    `
+/14625          0           0     0     644     177640    `
+/14667          0           0     0     644     309640    `
+/14717          0           0     0     644     479232    `
+/14764          0           0     0     644     12808     `
+/14805          0           0     0     644     888376    `
+/14850          0           0     0     644     503456    `
+/14887          0           0     0     644     372568    `
+/14931          0           0     0     644     472648    `
+/14976          0           0     0     644     503208    `
+/15017          0           0     0     644     481072    `
+/15070          0           0     0     644     3672392   `
+/15111          0           0     0     644     668392    `
+/15155          0           0     0     644     852288    `
+/15205          0           0     0     644     38120     `
+/15249          0           0     0     644     312000    `
+/15292          0           0     0     644     785352    `
+/15345          0           0     0     644     321432    `
+/15388          0           0     0     644     141128    `
+/15429          0           0     0     644     10776     `
+/15473          0           0     0     644     181312    `
+/15506          0           0     0     644     129160    `
+/15574          0           0     0     644     13248     `
+/15641          0           0     0     644     115696    `
+/15710          0           0     0     644     118768    `
+/15784          0           0     0     644     23096     `
+/15835          0           0     0     644     10808     `
+/15893          0           0     0     644     17368     `
+/15953          0           0     0     644     25720     `
+/16012          0           0     0     644     9608      `
+/16068          0           0     0     644     160088    `
+/16131          0           0     0     644     202848    `
+/16183          0           0     0     644     5544      `
+/16240          0           0     0     644     10864     `
+/16297          0           0     0     644     72488     `
+/16355          0           0     0     644     8168      `
+/16420          0           0     0     644     215456    `
+/16467          0           0     0     644     28168     `
+/16519          0           0     0     644     158264    `
+/16570          0           0     0     644     11256     `
+/16622          0           0     0     644     37280     `
+/16678          0           0     0     644     199704    `
+/16733          0           0     0     644     16680     `
+/16796          0           0     0     644     16896     `
+/16844          0           0     0     644     11744     `
+/16897          0           0     0     644     215168    `
+/16947          0           0     0     644     167208    `
+/17000          0           0     0     644     158040    `
+/17059          0           0     0     644     189120    `
+/17111          0           0     0     644     28864     `
+/17169          0           0     0     644     134176    `
+/17229          0           0     0     644     34192     `
+/17297          0           0     0     644     21480     `
+/17357          0           0     0     644     20424     `
+/17419          0           0     0     644     21040     `
+/17481          0           0     0     644     154208    `
+/17537          0           0     0     644     3360      `
+/17602          0           0     0     644     20624     `
+/17662          0           0     0     644     52488     `
+/17725          0           0     0     644     213552    `
+/17776          0           0     0     644     12072     `
+/17831          0           0     0     644     8992      `
+/17887          0           0     0     644     5760      `
+/17933          0           0     0     644     120280    `
+/17987          0           0     0     644     21120     `
+/18042          0           0     0     644     564176    `
+/18097          0           0     0     644     13016     `
+/18152          0           0     0     644     187960    `
+/18210          0           0     0     644     145944    `
+/18264          0           0     0     644     3272      `
+/18320          0           0     0     644     141192    `
+/18371          0           0     0     644     198168    `
+/18433          0           0     0     644     5424      `
+/18502          0           0     0     644     299192    `
+/18565          0           0     0     644     252976    `
+/18633          0           0     0     644     256808    `
+/18695          0           0     0     644     176712    `
+/18759          0           0     0     644     306336    `
+/18824          0           0     0     644     228408    `
+/18900          0           0     0     644     508520    `
+/18950          0           0     0     644     27456     `
+/19009          0           0     0     644     120976    `
+/19068          0           0     0     644     976       `
+/19122          0           0     0     644     310240    `
+/19174          0           0     0     644     168824    `
+/19231          0           0     0     644     133488    `
+/19282          0           0     0     644     126640    `
+/19337          0           0     0     644     2936      `
+/19388          0           0     0     644     257112    `
+/19439          0           0     0     644     139024    `
+/19498          0           0     0     644     185472    `
+/19562          0           0     0     644     129104    `
+/19622          0           0     0     644     26136     `
+/19685          0           0     0     644     146592    `
+/19747          0           0     0     644     175256    `
+/19809          0           0     0     644     176032    `
+/19879          0           0     0     644     175656    `
+/19944          0           0     0     644     136376    `
+/20010          0           0     0     644     142984    `
+/20067          0           0     0     644     47792     `
+/20135          0           0     0     644     7760      `
+/20205          0           0     0     644     175776    `
+/20275          0           0     0     644     70624     `
+/20333          0           0     0     644     165752    `
+/20392          0           0     0     644     56880     `
+/20435          0           0     0     644     150984    `
+/20488          0           0     0     644     233512    `
+/20547          0           0     0     644     271968    `
+/20590          0           0     0     644     162792    `
+/20642          0           0     0     644     32272     `
+/20703          0           0     0     644     188400    `
+/20757          0           0     0     644     85608     `
+/20810          0           0     0     644     5504      `
+/20868          0           0     0     644     9104      `
+/20939          0           0     0     644     5632      `
+/20999          0           0     0     644     5760      `
+/21060          0           0     0     644     2616      `
+/21123          0           0     0     644     14152     `
+/21191          0           0     0     644     135416    `
+/21261          0           0     0     644     27280     `
+/21314          0           0     0     644     42128     `
+/21371          0           0     0     644     178176    `
+/21414          0           0     0     644     307160    `
+/21463          0           0     0     644     307904    `
+/21528          0           0     0     644     222848    `
+/21568          0           0     0     644     321712    `
+/21597          0           0     0     644     4064      `
+/21640          0           0     0     644     26264     `
+/21675          0           0     0     644     607224    `
+/21709          0           0     0     644     408680    `
+/21749          0           0     0     644     168800    `
+/21788          0           0     0     644     79488     `
+/21825          0           0     0     644     11680     `
+/21862          0           0     0     644     174400    `
+/21902          0           0     0     644     4752      `
+/21939          0           0     0     644     37352     `
+/21979          0           0     0     644     255576    `
+/22031          0           0     0     644     169568    `
+/22081          0           0     0     644     188848    `
+/22134          0           0     0     644     196552    `
+/22193          0           0     0     644     409336    `
+/22256          0           0     0     644     19056     `
+/22331          0           0     0     644     225344    `
+/22387          0           0     0     644     124920    `
+/22444          0           0     0     644     136200    `
+/22509          0           0     0     644     130392    `
+/22570          0           0     0     644     976       `
+/22643          0           0     0     644     147504    `
+/22702          0           0     0     644     274616    `
+/22743          0           0     0     644     191920    `
+/22792          0           0     0     644     154936    `
+/22839          0           0     0     644     282208    `
+/22892          0           0     0     644     235560    `
+/22941          0           0     0     644     173352    `
+/22998          0           0     0     644     238128    `
+/23059          0           0     0     644     266592    `
+/23114          0           0     0     644     174552    `
+/23180          0           0     0     644     192072    `
+/23229          0           0     0     644     22408     `
+/23290          0           0     0     644     22560     `
+/23355          0           0     0     644     21896     `
+/23424          0           0     0     644     21912     `
+/23493          0           0     0     644     23064     `
+/23570          0           0     0     644     22720     `
+/23637          0           0     0     644     22056     `
+/23704          0           0     0     644     228408    `
+/23753          0           0     0     644     320720    `
+/23797          0           0     0     644     257584    `
+/23847          0           0     0     644     155488    `
+/23892          0           0     0     644     247256    `
+/23936          0           0     0     644     14000     `
+/23982          0           0     0     644     4696      `
+/24028          0           0     0     644     7328      `
+/24077          0           0     0     644     208416    `
+/24124          0           0     0     644     158592    `
+/24175          0           0     0     644     145976    `
+/24216          0           0     0     644     32520     `
+/24260          0           0     0     644     26496     `
+/24303          0           0     0     644     494896    `
+/24332          0           0     0     644     13048     `
+/24361          0           0     0     644     976       `
+/24398          0           0     0     644     976       `
+/24433          0           0     0     644     968       `
+/24467          0           0     0     644     210464    `
+/24507          0           0     0     644     264056    `
+/24540          0           0     0     644     303896    `
+/24571          0           0     0     644     439280    `
+/24605          0           0     0     644     253448    `
+/24637          0           0     0     644     442440    `
+/24671          0           0     0     644     249888    `
+/24706          0           0     0     644     264264    `
+/24741          0           0     0     644     412144    `
+/24777          0           0     0     644     498968    `
+/24819          0           0     0     644     286408    `
+/24863          0           0     0     644     275368    `
+/24906          0           0     0     644     297312    `
+/24946          0           0     0     644     313432    `
+/24985          0           0     0     644     251392    `
+/25025          0           0     0     644     79920     `
+/25067          0           0     0     644     109632    `
+/25109          0           0     0     644     328016    `
+/25151          0           0     0     644     89056     `
+/25193          0           0     0     644     293136    `
+/25229          0           0     0     644     51656     `
+/25272          0           0     0     644     891256    `
+/25314          0           0     0     644     793864    `
+/25357          0           0     0     644     111144    `
+/25395          0           0     0     644     14584     `
+/25438          0           0     0     644     283800    `
+/25483          0           0     0     644     67136     `
+/25523          0           0     0     644     733016    `
+/25564          0           0     0     644     300144    `
+/25601          0           0     0     644     275128    `
+/25639          0           0     0     644     247944    `
+/25679          0           0     0     644     377024    `
+/25716          0           0     0     644     287824    `
+/25754          0           0     0     644     314840    `
+/25791          0           0     0     644     365872    `
+/25828          0           0     0     644     255512    `
+/25868          0           0     0     644     585296    `
+/25907          0           0     0     644     372144    `
+/25944          0           0     0     644     425312    `
+/25982          0           0     0     644     280896    `
+/26022          0           0     0     644     178648    `
+/26060          0           0     0     644     40848     `
+/26091          0           0     0     644     282080    `
+/26135          0           0     0     644     588744    `
+/26182          0           0     0     644     19584     `
+/26223          0           0     0     644     8760      `
+/26264          0           0     0     644     94776     `
+/26307          0           0     0     644     177312    `
+/26340          0           0     0     644     152056    `
+/26378          0           0     0     644     235184    `
+/26416          0           0     0     644     157344    `
+/26454          0           0     0     644     7040      `
+/26497          0           0     0     644     675808    `
+/26532          0           0     0     644     204880    `
+/26578          0           0     0     644     25176     `
+/26615          0           0     0     644     53584     `
+/26650          0           0     0     644     40264     `
+/26690          0           0     0     644     12768     `
+/26728          0           0     0     644     31424     `
+/26766          0           0     0     644     178616    `
+/26800          0           0     0     644     16944     `
+/26839          0           0     0     644     3592      `
+/26884          0           0     0     644     22672     `
+/26925          0           0     0     644     8336      `
+/26974          0           0     0     644     140216    `
+/27020          0           0     0     644     35976     `
+/27068          0           0     0     644     18464     `
+/27119          0           0     0     644     272096    `
+/27154          0           0     0     644     28640     `
+/27195          0           0     0     644     42464     `
+/27242          0           0     0     644     48000     `
+/27289          0           0     0     644     6640      `
+/27335          0           0     0     644     115544    `
+/27380          0           0     0     644     260920    `
+/27427          0           0     0     644     100296    `
+/27473          0           0     0     644     283808    `
+/27517          0           0     0     644     137776    `
+/27566          0           0     0     644     241232    `
+/27614          0           0     0     644     267784    `
+/27665          0           0     0     644     128552    `
+/27713          0           0     0     644     435568    `
+/27761          0           0     0     644     211152    `
+/27805          0           0     0     644     275784    `
+/27844          0           0     0     644     464984    `
+/27878          0           0     0     644     209776    `
+/27915          0           0     0     644     586680    `
+/27952          0           0     0     644     269192    `
+/27990          0           0     0     644     310984    `
+/28027          0           0     0     644     415608    `
+/28064          0           0     0     644     721904    `
+/28105          0           0     0     644     1095712   `
+/28140          0           0     0     644     64088     `
+/28183          0           0     0     644     7424      `
+/28227          0           0     0     644     1053992   `
+/28268          0           0     0     644     4480      `
+/28302          0           0     0     644     312392    `
+/28343          0           0     0     644     179992    `
+/28384          0           0     0     644     400544    `
+/28418          0           0     0     644     186560    `
+/28447          0           0     0     644     33496     `
+/28484          0           0     0     644     968       `
+/28516          0           0     0     644     968       `
+/28546          0           0     0     644     2320      `
+/28575          0           0     0     644     8448      `
+/28605          0           0     0     644     968       `
+/28635          0           0     0     644     721544    `
+/28685          0           0     0     644     240280    `
+/28731          0           0     0     644     968       `
+/28775          0           0     0     644     18536     `
+/28819          0           0     0     644     4688      `
+/28862          0           0     0     644     4680      `
+/28904          0           0     0     644     4672      `
+/28946          0           0     0     644     238328    `
+/28998          0           0     0     644     5296      `
+/29044          0           0     0     644     208384    `
+/29085          0           0     0     644     1125696   `
+/29131          0           0     0     644     729976    `
+/29181          0           0     0     644     737984    `
+/29231          0           0     0     644     2841320   `
+/29277          0           0     0     644     265368    `
+/29326          0           0     0     644     354200    `
+/29372          0           0     0     644     258512    `
+/29418          0           0     0     644     356528    `
+/29465          0           0     0     644     317672    `
+/29513          0           0     0     644     240864    `
+/29559          0           0     0     644     269752    `
+/29607          0           0     0     644     525960    `
+/29654          0           0     0     644     437032    `
+/29704          0           0     0     644     268560    `
+/29750          0           0     0     644     82464     `
+/29797          0           0     0     644     23160     `
+/29852          0           0     0     644     197888    `
+/29902          0           0     0     644     1000888   `
+/29953          0           0     0     644     63200     `
+/29999          0           0     0     644     9496      `
+/30045          0           0     0     644     314256    `
+/30100          0           0     0     644     45728     `
+/30151          0           0     0     644     60952     `
+/30206          0           0     0     644     604936    `
+/30249          0           0     0     644     330880    `
+/30298          0           0     0     644     1405112   `
+/30351          0           0     0     644     234760    `
+/30400          0           0     0     644     11216     `
+/30447          0           0     0     644     446488    `
+/30490          0           0     0     644     1442776   `
+/30543          0           0     0     644     444824    `
+/30594          0           0     0     644     396656    `
+/30645          0           0     0     644     132752    `
+/30691          0           0     0     644     8408      `
+/30739          0           0     0     644     444192    `
+/30789          0           0     0     644     3553888   `
+/30846          0           0     0     644     29456     `
+/30895          0           0     0     644     185240    `
+/30946          0           0     0     644     16896     `
+/30993          0           0     0     644     236520    `
+/31039          0           0     0     644     248728    `
+/31089          0           0     0     644     431624    `
+/31134          0           0     0     644     56312     `
+/31185          0           0     0     644     220360    `
+/31234          0           0     0     644     340848    `
+/31278          0           0     0     644     439928    `
+/31326          0           0     0     644     447200    `
+/31373          0           0     0     644     431224    `
+/31421          0           0     0     644     521192    `
+/31465          0           0     0     644     351816    `
+/31538          0           0     0     644     132616    `
+/31569          0           0     0     644     207728    `
+/31601          0           0     0     644     301592    `
+/31642          0           0     0     644     338584    `
+/31675          0           0     0     644     87728     `
+/31712          0           0     0     644     5904      `
+/31750          0           0     0     644     3584      `
+/31795          0           0     0     644     218824    `
+/31832          0           0     0     644     2648      `
+/31866          0           0     0     644     147312    `
+/31902          0           0     0     644     208760    `
+/31944          0           0     0     644     190960    `
+/31978          0           0     0     644     162720    `
+/32013          0           0     0     644     197352    `
+/32052          0           0     0     644     193224    `
+/32094          0           0     0     644     195688    `
+/32133          0           0     0     644     403216    `
+/32167          0           0     0     644     44856     `
+/32203          0           0     0     644     138936    `
+/32242          0           0     0     644     495288    `
+/32283          0           0     0     644     132440    `
+/32326          0           0     0     644     5928      `
+/32364          0           0     0     644     131648    `
+/32404          0           0     0     644     354120    `
+/32444          0           0     0     644     151720    `
+/32485          0           0     0     644     296336    `
+/32527          0           0     0     644     4048      `
+/32568          0           0     0     644     396872    `
+/32609          0           0     0     644     229624    `
+/32638          0           0     0     644     651112    `
+/32705          0           0     0     644     170264    `
+/32763          0           0     0     644     169784    `
+/32818          0           0     0     644     33600     `
+/32870          0           0     0     644     404960    `
+/32908          0           0     0     644     238872    `
+/32950          0           0     0     644     285904    `
+/32993          0           0     0     644     217624    `
+/33032          0           0     0     644     194696    `
+/33065          0           0     0     644     12056     `
+/33102          0           0     0     644     6152      `
+/33139          0           0     0     644     18744     `
+/33177          0           0     0     644     143064    `
+/33214          0           0     0     644     12608     `
+/33252          0           0     0     644     331928    `
+/33281          0           0     0     644     168776    `
+/33323          0           0     0     644     201240    `
+/33365          0           0     0     644     213144    `
+/33412          0           0     0     644     10064     `
+/33463          0           0     0     644     254056    `
+/33512          0           0     0     644     8616      `
+/33560          0           0     0     644     12952     `
+/33609          0           0     0     644     8584      `
+/33664          0           0     0     644     45616     `
+/33726          0           0     0     644     203536    `
+/33796          0           0     0     644     185968    `
+/33840          0           0     0     644     106096    `
+/33883          0           0     0     644     19464     `
+/33926          0           0     0     644     362648    `
+/33970          0           0     0     644     23784     `
+/34014          0           0     0     644     229392    `
+/34058          0           0     0     644     4416      `
+/34120          0           0     0     644     4432      `
+/34183          0           0     0     644     222096    `
+/34234          0           0     0     644     6256      `
+/34289          0           0     0     644     196440    `
+/34349          0           0     0     644     262496    `
+/34407          0           0     0     644     260368    `
+/34469          0           0     0     644     281640    `
+/34527          0           0     0     644     333096    `
+/34588          0           0     0     644     314448    `
+/34648          0           0     0     644     5696      `
+/34696          0           0     0     644     217504    `
+/34742          0           0     0     644     225440    `
+/34793          0           0     0     644     297688    `
+/34851          0           0     0     644     346040    `
+/34918          0           0     0     644     24648     `
+/34986          0           0     0     644     197856    `
+/35059          0           0     0     644     29224     `
+/35143          0           0     0     644     807200    `
+/35206          0           0     0     644     665176    `
+/35265          0           0     0     644     436552    `
+/35329          0           0     0     644     309576    `
+/35391          0           0     0     644     423056    `
+/35448          0           0     0     644     95848     `
+/35499          0           0     0     644     203728    `
+/35548          0           0     0     644     4328      `
+/35580          0           0     0     644     528952    `
+/35617          0           0     0     644     7296      `
+/35661          0           0     0     644     287504    `
+/35702          0           0     0     644     373320    `
+/35744          0           0     0     644     233240    `
+/35796          0           0     0     644     304800    `
+/35839          0           0     0     644     343616    `
+/35886          0           0     0     644     369120    `
+/35931          0           0     0     644     184096    `
+/35976          0           0     0     644     61808     `
+/36022          0           0     0     644     62312     `
+/36068          0           0     0     644     209488    `
+/36108          0           0     0     644     220464    `
+/36161          0           0     0     644     31672     `
+/36210          0           0     0     644     259712    `
+/36271          0           0     0     644     263600    `
+/36328          0           0     0     644     265104    `
+/36385          0           0     0     644     264032    `
+/36442          0           0     0     644     258848    `
+/36503          0           0     0     644     332712    `
+/36567          0           0     0     644     337088    `
+/36623          0           0     0     644     255896    `
+/36685          0           0     0     644     221752    `
+/36746          0           0     0     644     464144    `
+/36803          0           0     0     644     496632    `
+/36859          0           0     0     644     557552    `
+/36922          0           0     0     644     318440    `
+/36980          0           0     0     644     228808    `
+/37038          0           0     0     644     354336    `
+/37085          0           0     0     644     297872    `
+/37141          0           0     0     644     352320    `
+/37200          0           0     0     644     451904    `
+/37255          0           0     0     644     174064    `
+/37310          0           0     0     644     159624    `
+/37368          0           0     0     644     161192    `
+/37426          0           0     0     644     19840     `
+/37476          0           0     0     644     270952    `
+/37519          0           0     0     644     339608    `
+/37570          0           0     0     644     205352    `
+/37623          0           0     0     644     205352    `
+/37676          0           0     0     644     205352    `
+/37729          0           0     0     644     976       `
+/37781          0           0     0     644     105624    `
+/37838          0           0     0     644     103792    `
+/37896          0           0     0     644     101600    `
+/37941          0           0     0     644     56008     `
+/37998          0           0     0     644     6176      `
+/38039          0           0     0     644     114232    `
+/38081          0           0     0     644     185560    `
+/38116          0           0     0     644     195160    `
+/38154          0           0     0     644     976       `
+/38201          0           0     0     644     976       `
+/38248          0           0     0     644     2665680   `
+/38297          0           0     0     644     81536     `
+/38343          0           0     0     644     976       `
+/38390          0           0     0     644     976       `
+/38437          0           0     0     644     1210712   `
+/38486          0           0     0     644     968       `
+/38529          0           0     0     644     507600    `
+/38577          0           0     0     644     1085480   `
+/38628          0           0     0     644     193584    `
+/38682          0           0     0     644     164472    `
+/38737          0           0     0     644     152328    `
+/38795          0           0     0     644     236840    `
+/38851          0           0     0     644     36456     `
+/38946          0           0     0     644     148784    `
+/38998          0           0     0     644     171720    `
+/39110          0           0     0     644     248576    `
+/39226          0           0     0     644     134376    `
+/39338          0           0     0     644     169312    `
+/39452          0           0     0     644     187968    `
+/39552          0           0     0     644     159904    `
+/39642          0           0     0     644     164376    `
+/39732          0           0     0     644     10056     `
+/39832          0           0     0     644     216560    `
+/39873          0           0     0     644     140288    `
+/39933          0           0     0     644     139232    `
+/39989          0           0     0     644     140864    `
+/40045          0           0     0     644     25048     `
+/40110          0           0     0     644     140448    `
+/40168          0           0     0     644     139688    `
+/40224          0           0     0     644     148656    `
+/40282          0           0     0     644     140952    `
+/40338          0           0     0     644     143536    `
+/40394          0           0     0     644     143568    `
+/40452          0           0     0     644     146952    `
+/40510          0           0     0     644     142408    `
+/40568          0           0     0     644     142064    `
+/40626          0           0     0     644     152504    `
+/40682          0           0     0     644     157080    `
+/40738          0           0     0     644     140224    `
+/40794          0           0     0     644     249584    `
+/40854          0           0     0     644     205472    `
+/40918          0           0     0     644     7184      `
+/40977          0           0     0     644     7416      `
+/41035          0           0     0     644     7696      `
+/41093          0           0     0     644     151040    `
+/41153          0           0     0     644     152720    `
+/41213          0           0     0     644     152520    `
+/41275          0           0     0     644     152768    `
+/41337          0           0     0     644     152688    `
+/41399          0           0     0     644     143512    `
+/41459          0           0     0     644     159416    `
+/41519          0           0     0     644     69184     `
+/41575          0           0     0     644     59216     `
+/41631          0           0     0     644     142144    `
+/41687          0           0     0     644     149640    `
+/41743          0           0     0     644     164272    `
+/41801          0           0     0     644     52808     `
+/41858          0           0     0     644     11248     `
+/41915          0           0     0     644     11352     `
+/41972          0           0     0     644     137048    `
+/42036          0           0     0     644     147208    `
+/42092          0           0     0     644     140160    `
+/42148          0           0     0     644     450992    `
+/42201          0           0     0     644     143992    `
+/42265          0           0     0     644     152336    `
+/42326          0           0     0     644     70440     `
+/42375          0           0     0     644     5064      `
+/42426          0           0     0     644     640744    `
+/42461          0           0     0     644     972864    `
+/42490          0           0     0     644     45536     `
+/42523          0           0     0     644     237360    `
+/42560          0           0     0     644     209712    `
+/42595          0           0     0     644     150440    `
+/42631          0           0     0     644     261408    `
+/42668          0           0     0     644     89072     `
+/42705          0           0     0     644     24456     `
+/42750          0           0     0     644     823768    `
+/42783          0           0     0     644     268456    `
+/42819          0           0     0     644     988576    `
+/42852          0           0     0     644     374592    `
+/42891          0           0     0     644     655720    `
+/42926          0           0     0     644     303488    `
+/42962          0           0     0     644     219536    `
+/42993          0           0     0     644     867816    `
+/43024          0           0     0     644     346728    `
+/43056          0           0     0     644     310432    `
+/43089          0           0     0     644     606128    `
+/43125          0           0     0     644     351752    `
+/43166          0           0     0     644     273120    `
+/43205          0           0     0     644     260744    `
+/43242          0           0     0     644     234960    `
+/43277          0           0     0     644     229280    `
+/43310          0           0     0     644     331912    `
+/43352          0           0     0     644     276440    `
+/43403          0           0     0     644     224960    `
+/43454          0           0     0     644     10312     `
+/43499          0           0     0     644     360616    `
+/43552          0           0     0     644     968       `
+/43592          0           0     0     644     58352     `
+/43633          0           0     0     644     177512    `
+/43678          0           0     0     644     7544      `
+/43720          0           0     0     644     71024     `
+/43767          0           0     0     644     145600    `
+/43809          0           0     0     644     968       `
+/43849          0           0     0     644     59688     `
+/43890          0           0     0     644     9120      `
+/43938          0           0     0     644     57032     `
+/43986          0           0     0     644     968       `
+/44039          0           0     0     644     6568      `
+/44092          0           0     0     644     18160     `
+/44153          0           0     0     644     98984     `
+/44197          0           0     0     644     55568     `
+/44251          0           0     0     644     67968     `
+/44306          0           0     0     644     477744    `
+/44347          0           0     0     644     266792    `
+/44386          0           0     0     644     303528    `
+/44426          0           0     0     644     299624    `
+/44466          0           0     0     644     355696    `
+/44499          0           0     0     644     287120    `
+/44533          0           0     0     644     58792     `
+/44573          0           0     0     644     221272    `
+/44613          0           0     0     644     228824    `
+/44655          0           0     0     644     305504    `
+/44695          0           0     0     644     304360    `
+/44731          0           0     0     644     231856    `
+/44776          0           0     0     644     221744    `
+/44819          0           0     0     644     343952    `
+/44859          0           0     0     644     976       `
+/44899          0           0     0     644     256728    `
+/44946          0           0     0     644     17224     `
+/44992          0           0     0     644     206416    `
+/45036          0           0     0     644     213648    `
+/45083          0           0     0     644     212552    `
+/45130          0           0     0     644     219664    `
+/45177          0           0     0     644     174136    `
+/45224          0           0     0     644     195848    `
+/45271          0           0     0     644     183848    `
+/45318          0           0     0     644     976       `
+/45365          0           0     0     644     203344    `
+/45412          0           0     0     644     213472    `
+/45459          0           0     0     644     199392    `
+/45508          0           0     0     644     205624    `
+/45557          0           0     0     644     176296    `
+/45606          0           0     0     644     182264    `
+/45655          0           0     0     644     189920    `
+/45704          0           0     0     644     178232    `
+/45752          0           0     0     644     179320    `
+/45801          0           0     0     644     186944    `
+/45850          0           0     0     644     984       `
+/45899          0           0     0     644     204536    `
+/45948          0           0     0     644     213416    `
+/45995          0           0     0     644     166440    `
+/46036          0           0     0     644     153880    `
+/46074          0           0     0     644     153800    `
+/46114          0           0     0     644     158584    `
+/46151          0           0     0     644     345128    `
+/46190          0           0     0     644     24472     `
+/46230          0           0     0     644     31448     `
+/46277          0           0     0     644     2984      `
+/46320          0           0     0     644     968       `
+/46363          0           0     0     644     396912    `
+/46400          0           0     0     644     5112      `
+/46439          0           0     0     644     209800    `
+/46476          0           0     0     644     423224    `
+/46516          0           0     0     644     241272    `
+/46557          0           0     0     644     120640    `
+/46596          0           0     0     644     371000    `
+/46638          0           0     0     644     137768    `
+/46669          0           0     0     644     208608    `
+/46707          0           0     0     644     976       `
+/46745          0           0     0     644     645328    `
+/46779          0           0     0     644     124392    `
+/46813          0           0     0     644     77504     `
+/46866          0           0     0     644     228680    `
+/46897          0           0     0     644     88888     `
+/46922          0           0     0     644     206920    `
+/46965          0           0     0     644     2640      `
+/47010          0           0     0     644     248616    `
+/47045          0           0     0     644     16096     `
+/47092          0           0     0     644     114104    `
+/47138          0           0     0     644     218208    `
+/47180          0           0     0     644     6496      `
+/47224          0           0     0     644     179064    `
+/47267          0           0     0     644     37728     `
+/47310          0           0     0     644     7912      `
+/47352          0           0     0     644     14816     `
+/47397          0           0     0     644     21320     `
+/47438          0           0     0     644     30408     `
+/47479          0           0     0     644     3880      `
+/47520          0           0     0     644     118104    `
+/47572          0           0     0     644     314128    `
+/47602          0           0     0     644     208248    `
+/47651          0           0     0     644     223472    `
+/47708          0           0     0     644     87720     `
+/47724          0           0     0     644     125096    `
+/47738          0           0     0     644     149720    `
+/47757          0           0     0     644     173736    `
+/47780          0           0     0     644     242960    `
+/47799          0           0     0     644     270680    `
+/47818          0           0     0     644     323056    `
+/47839          0           0     0     644     28232     `
+/47866          0           0     0     644     117472    `
+/47889          0           0     0     644     130072    `
+/47912          0           0     0     644     152512    `
+/47933          0           0     0     644     416384    `
+/47946          0           0     0     644     244224    `
+/47960          0           0     0     644     254688    `
+/47979          0           0     0     644     182008    `
+/47995          0           0     0     644     378152    `
+/48014          0           0     0     644     576424    `
+/48031          0           0     0     644     191624    `
+/48052          0           0     0     644     312176    `
+/48070          0           0     0     644     357192    `
+/48089          0           0     0     644     260464    `
+/48110          0           0     0     644     10944     `
+/48130          0           0     0     644     236816    `
+/48148          0           0     0     644     36768     `
+/48167          0           0     0     644     233024    `
+/48188          0           0     0     644     218384    `
+/48204          0           0     0     644     26336     `
+/48224          0           0     0     644     481776    `
+/48235          0           0     0     644     273208    `
+/48248          0           0     0     644     317936    `
+/48259          0           0     0     644     281176    `
+/48270          0           0     0     644     233312    `
+/48283          0           0     0     644     322328    `
+/48299          0           0     0     644     141528    `
+/48325          0           0     0     644     342864    `
+/48340          0           0     0     644     181000    `
+/48359          0           0     0     644     197496    `
+/48379          0           0     0     644     454408    `
+/48401          0           0     0     644     390592    `
+/48421          0           0     0     644     172216    `
+/48444          0           0     0     644     11320     `
+/48461          0           0     0     644     212784    `
+/48482          0           0     0     644     942752    `
+/48493          0           0     0     644     514608    `
+/48505          0           0     0     644     817952    `
+/48528          0           0     0     644     485016    `
+/48549          0           0     0     644     62888     `
+/48569          0           0     0     644     57160     `
+/48592          0           0     0     644     189296    `
+/48612          0           0     0     644     469168    `
+/48635          0           0     0     644     328600    `
+/48652          0           0     0     644     493944    `
+/48669          0           0     0     644     438128    `
+/48685          0           0     0     644     39624     `
+/48702          0           0     0     644     407912    `
+/48721          0           0     0     644     4578416   `
+/48738          0           0     0     644     365352    `
+/48762          0           0     0     644     368992    `
+/48785          0           0     0     644     297640    `
+/48805          0           0     0     644     652968    `
+/48829          0           0     0     644     320832    `
+/48850          0           0     0     644     302040    `
+/48869          0           0     0     644     267696    `
+/48891          0           0     0     644     283160    `
+/48909          0           0     0     644     638600    `
+/48927          0           0     0     644     474928    `
+/48946          0           0     0     644     252992    `
+/48962          0           0     0     644     606416    `
+/48978          0           0     0     644     414792    `
+/48994          0           0     0     644     240008    `
+/49010          0           0     0     644     314992    `
+/49030          0           0     0     644     276408    `
+/49049          0           0     0     644     198344    `
+/49068          0           0     0     644     145904    `
+/49085          0           0     0     644     170192    `
+/49104          0           0     0     644     238888    `
+/49122          0           0     0     644     143984    `
+/49143          0           0     0     644     1008648   `
+/49161          0           0     0     644     138120    `
+/49180          0           0     0     644     140896    `
+/49200          0           0     0     644     161536    `
+/49219          0           0     0     644     178472    `
+/49239          0           0     0     644     61472     `
+/49255          0           0     0     644     197240    `
+/49272          0           0     0     644     136520    `
+/49287          0           0     0     644     186112    `
+/49302          0           0     0     644     124728    `
+/49316          0           0     0     644     220136    `
+/49339          0           0     0     644     247336    `
+/49363          0           0     0     644     217208    `
+/49387          0           0     0     644     311536    `
+/49412          0           0     0     644     339920    `
+/49431          0           0     0     644     188488    `
+/49459          0           0     0     644     230920    `
+/49484          0           0     0     644     199528    `
+/49509          0           0     0     644     145760    `
+/49537          0           0     0     644     289208    `
+/49559          0           0     0     644     247424    `
+/49588          0           0     0     644     256184    `
+/49611          0           0     0     644     230536    `
+/49634          0           0     0     644     292648    `
+/49656          0           0     0     644     246784    `
+/49680          0           0     0     644     229216    `
+/49701          0           0     0     644     244256    `
+/49725          0           0     0     644     311000    `
+/49747          0           0     0     644     267840    `
+/49769          0           0     0     644     307704    `
+/49798          0           0     0     644     152904    `
+/49825          0           0     0     644     7344      `
+/49849          0           0     0     644     164640    `
+/49870          0           0     0     644     146672    `
+/49895          0           0     0     644     339992    `
+/49919          0           0     0     644     160640    `
+/49943          0           0     0     644     368728    `
+/49966          0           0     0     644     13504     `
+/49984          0           0     0     644     283488    `
+/50003          0           0     0     644     412656    `
+/50026          0           0     0     644     272656    `
+/50050          0           0     0     644     195080    `
+/50079          0           0     0     644     280840    `
+/50111          0           0     0     644     168616    `
+/50143          0           0     0     644     497048    `
+/50174          0           0     0     644     347920    `
+/50205          0           0     0     644     374064    `
+/50234          0           0     0     644     492144    `
+/50272          0           0     0     644     234816    `
+/50310          0           0     0     644     546032    `
+/50338          0           0     0     644     268120    `
+/50368          0           0     0     644     267488    `
+/50397          0           0     0     644     370472    `
+/50432          0           0     0     644     250376    `
+/50470          0           0     0     644     469664    `
+/50499          0           0     0     644     148144    `
+/50528          0           0     0     644     151072    `
+/50549          0           0     0     644     229936    `
+/50568          0           0     0     644     84488     `
+/50585          0           0     0     644     99232     `
+/50602          0           0     0     644     74408     `
+/50621          0           0     0     644     467480    `
+/50636          0           0     0     644     117536    `
+/50658          0           0     0     644     164136    `
+/50676          0           0     0     644     155376    `
+/50693          0           0     0     644     145888    `
+/50713          0           0     0     644     471248    `
+/50728          0           0     0     644     222640    `
+/50759          0           0     0     644     487328    `
+/50801          0           0     0     644     279520    `
+/50824          0           0     0     644     301816    `
+/50845          0           0     0     644     180936    `
+/50867          0           0     0     644     21624     `
+/50882          0           0     0     644     121680    `
+/50897          0           0     0     644     185704    `
+/50910          0           0     0     644     437752    `
+/50927          0           0     0     644     129608    `
+/50940          0           0     0     644     227624    `
+/50955          0           0     0     644     134920    `
+/50971          0           0     0     644     158704    `
+/50988          0           0     0     644     304912    `
+/51006          0           0     0     644     80104     `
+/51027          0           0     0     644     520872    `
+/51048          0           0     0     644     382312    `
+/51070          0           0     0     644     106760    `
+/51089          0           0     0     644     115336    `
+/51104          0           0     0     644     724048    `
+/51126          0           0     0     644     212224    `
+/51154          0           0     0     644     266872    `
+/51176          0           0     0     644     167056    `
+/51199          0           0     0     644     256336    `
+/51221          0           0     0     644     183856    `
+/51244          0           0     0     644     398128    `
+/51272          0           0     0     644     477560    `
+/51302          0           0     0     644     213472    `
+/51333          0           0     0     644     199936    `
+/51360          0           0     0     644     179240    `
+/51390          0           0     0     644     546240    `
+/51420          0           0     0     644     231808    `
+/51451          0           0     0     644     168504    `
+/51479          0           0     0     644     219552    `
+/51509          0           0     0     644     1804008   `
+/51548          0           0     0     644     278432    `
+/51578          0           0     0     644     193904    `
+/51605          0           0     0     644     226560    `
+/51636          0           0     0     644     80672     `
+/51671          0           0     0     644     325704    `
+/51703          0           0     0     644     357336    `
+/51744          0           0     0     644     227568    `
+/51780          0           0     0     644     285152    `
+/51821          0           0     0     644     139136    `
+/51864          0           0     0     644     205568    `
+/51911          0           0     0     644     757040    `
+/51945          0           0     0     644     242992    `
+/51986          0           0     0     644     327832    `
+/52034          0           0     0     644     249072    `
+/52075          0           0     0     644     418112    `
+/52119          0           0     0     644     266992    `
+/52173          0           0     0     644     273320    `
+/52222          0           0     0     644     227720    `
+/52268          0           0     0     644     294024    `
+/52309          0           0     0     644     429832    `
+/52353          0           0     0     644     325712    `
+/52401          0           0     0     644     252912    `
+/52455          0           0     0     644     257096    `
+/52496          0           0     0     644     265504    `
+/52545          0           0     0     644     230824    `
+/52591          0           0     0     644     272264    `
+/52632          0           0     0     644     258656    `
+/52684          0           0     0     644     288648    `
+/52729          0           0     0     644     31512     `
+/52777          0           0     0     644     7968      `
+/52823          0           0     0     644     64648     `
+/52850          0           0     0     644     56992     `
+/52884          0           0     0     644     732248    `
+/52929          0           0     0     644     357688    `
+/52977          0           0     0     644     360432    `
+/53036          0           0     0     644     398976    `
+/53085          0           0     0     644     229280    `
+/53139          0           0     0     644     1159952   `
+/53189          0           0     0     644     208704    `
+/53236          0           0     0     644     902480    `
+/53281          0           0     0     644     380960    `
+/53334          0           0     0     644     370136    `
+/53380          0           0     0     644     424680    `
+/53430          0           0     0     644     399848    `
+/53477          0           0     0     644     365608    `
+/53530          0           0     0     644     78912     `
+/53577          0           0     0     644     356288    `
+/53625          0           0     0     644     390384    `
+/53679          0           0     0     644     348896    `
+/53721          0           0     0     644     65280     `
+/53763          0           0     0     644     330456    `
+/53804          0           0     0     644     593688    `
+/53847          0           0     0     644     589912    `
+/53889          0           0     0     644     227520    `
+/53942          0           0     0     644     239400    `
+/53976          0           0     0     644     137408    `
+/54011          0           0     0     644     92464     `
+/54045          0           0     0     644     469512    `
+/54069          0           0     0     644     111720    `
+/54094          0           0     0     644     97248     `
+/54121          0           0     0     644     329456    `
+/54143          0           0     0     644     54352     `
+/54174          0           0     0     644     137120    `
+/54197          0           0     0     644     87576     `
+/54223          0           0     0     644     347880    `
+/54248          0           0     0     644     148544    `
+/54268          0           0     0     644     196776    `
+/54284          0           0     0     644     608720    `
+/54293          0           0     0     644     349552    `
+/54308          0           0     0     644     216496    `
+/54324          0           0     0     644     201216    `
+/54340          0           0     0     644     225560    `
+/54356          0           0     0     644     392152    `
+/54371          0           0     0     644     253984    `
+/54383          0           0     0     644     310296    `
+/54399          0           0     0     644     200744    `
+/54414          0           0     0     644     332232    `
+/54429          0           0     0     644     273600    `
+/54441          0           0     0     644     184656    `
+/54458          0           0     0     644     533976    `
+/54473          0           0     0     644     659896    `
+/54488          0           0     0     644     203752    `
+/54509          0           0     0     644     472840    `
+/54523          0           0     0     644     204856    `
+/54548          0           0     0     644     170048    `
+/54572          0           0     0     644     223136    `
+/54597          0           0     0     644     187288    `
+/54617          0           0     0     644     224040    `
+/54637          0           0     0     644     316248    `
+/54660          0           0     0     644     336456    `
+/54673          0           0     0     644     265560    `
+/54687          0           0     0     644     248240    `
+/54699          0           0     0     644     86680     `
+/54710          0           0     0     644     135648    `
+/54720          0           0     0     644     555144    `
+/54739          0           0     0     644     91240     `
+/54761          0           0     0     644     78616     `
+/54786          0           0     0     644     183880    `
+/54811          0           0     0     644     62416     `
+/54842          0           0     0     644     62000     `
+/54871          0           0     0     644     73656     `
+/54900          0           0     0     644     130008    `
+/54928          0           0     0     644     123568    `
+/54956          0           0     0     644     69128     `
+/54993          0           0     0     644     284536    `
+/55012          0           0     0     644     88976     `
+/55030          0           0     0     644     84128     `
+/55050          0           0     0     644     97848     `
+/55067          0           0     0     644     31408     `
+/55093          0           0     0     644     180680    `
+/55123          0           0     0     644     63736     `
+/55149          0           0     0     644     12160     `
+/55177          0           0     0     644     599712    `
+/55194          0           0     0     644     207728    `
+/55210          0           0     0     644     243080    `
+/55227          0           0     0     644     316448    `
+/55243          0           0     0     644     251656    `
+/55263          0           0     0     644     271056    `
+/55278          0           0     0     644     199216    `
+/55297          0           0     0     644     242984    `
+/55314          0           0     0     644     192240    `
+/55335          0           0     0     644     213672    `
+/55356          0           0     0     644     158760    `
+/55377          0           0     0     644     244600    `
+/55397          0           0     0     644     211344    `
+/55418          0           0     0     644     189464    `
+/55440          0           0     0     644     159448    `
+/55459          0           0     0     644     166552    `
+/55485          0           0     0     644     158232    `
+/55509          0           0     0     644     489456    `
+/55527          0           0     0     644     239672    `
+/55545          0           0     0     644     207352    `
+/55568          0           0     0     644     191560    `
+/55587          0           0     0     644     292624    `
+/55613          0           0     0     644     696752    `
+/55632          0           0     0     644     245152    `
+/55655          0           0     0     644     330456    `
+/55673          0           0     0     644     176696    `
+/55698          0           0     0     644     132048    `
+/55715          0           0     0     644     114400    `
+/55733          0           0     0     644     116432    `
+/55754          0           0     0     644     84776     `
+/55784          0           0     0     644     206632    `
+/55801          0           0     0     644     73608     `
+/55825          0           0     0     644     75776     `
+/55852          0           0     0     644     13816     `
+/55872          0           0     0     644     106944    `
+/55902          0           0     0     644     292472    `
+/55932          0           0     0     644     20400     `
+/55959          0           0     0     644     350592    `
+/55975          0           0     0     644     896056    `
+/55992          0           0     0     644     163048    `
+/56010          0           0     0     644     265272    `
+/56024          0           0     0     644     259736    `
+/56036          0           0     0     644     141280    `
+/56055          0           0     0     644     147992    `
+/56073          0           0     0     644     185016    `
+/56090          0           0     0     644     150760    `
+/56108          0           0     0     644     149144    `
+/56126          0           0     0     644     200600    `
+/56145          0           0     0     644     149208    `
+/56164          0           0     0     644     147352    `
+/56178          0           0     0     644     146648    `
+/56195          0           0     0     644     183672    `
+/56215          0           0     0     644     143480    `
+/56237          0           0     0     644     149528    `
+/56252          0           0     0     644     366504    `
+/56266          0           0     0     644     190816    `
+/56288          0           0     0     644     202744    `
+/56309          0           0     0     644     152320    `
+/56329          0           0     0     644     215136    `
+/56349          0           0     0     644     139240    `
+/56363          0           0     0     644     163576    `
+/56383          0           0     0     644     188464    `
+/56402          0           0     0     644     139336    `
+/56418          0           0     0     644     390288    `
+/56434          0           0     0     644     147416    `
+/56453          0           0     0     644     140312    `
+/56469          0           0     0     644     139960    `
+/56485          0           0     0     644     201272    `
+/56504          0           0     0     644     238552    `
+/56523          0           0     0     644     139184    `
+/56539          0           0     0     644     388624    `
+/56562          0           0     0     644     344872    `
+/56573          0           0     0     644     169600    `
+/56586          0           0     0     644     235816    `
+/56601          0           0     0     644     193960    `
+/56616          0           0     0     644     33456     `
+/56627          0           0     0     644     276584    `
+/56637          0           0     0     644     26096     `
+/56655          0           0     0     644     196928    `
+/56669          0           0     0     644     254616    `
+/56679          0           0     0     644     260696    `
+/56692          0           0     0     644     310976    `
+/56706          0           0     0     644     156496    `
+/56728          0           0     0     644     256312    `
+/56754          0           0     0     644     206584    `
+/56783          0           0     0     644     156144    `
+/56814          0           0     0     644     376808    `
+/56845          0           0     0     644     142736    `
+/56882          0           0     0     644     181304    `
+/56918          0           0     0     644     192464    `
+/56959          0           0     0     644     186352    `
+/57002          0           0     0     644     148240    `
+/57047          0           0     0     644     147952    `
+/57089          0           0     0     644     151968    `
+/57129          0           0     0     644     1463592   `
+/57167          0           0     0     644     260232    `
+/57206          0           0     0     644     304904    `
+/57249          0           0     0     644     162552    `
+/57292          0           0     0     644     210920    `
+/57336          0           0     0     644     8760      `
+/57379          0           0     0     644     195768    `
+/57422          0           0     0     644     151568    `
+/57462          0           0     0     644     131720    `
+/57481          0           0     0     644     611616    `
+/57509          0           0     0     644     235632    `
+/57528          0           0     0     644     51800     `
+/57556          0           0     0     644     235136    `
+/57596          0           0     0     644     512312    `
+/57643          0           0     0     644     124104    `
+/57694          0           0     0     644     19864     `
+/57738          0           0     0     644     108832    `
+/57784          0           0     0     644     258112    `
+/57801          0           0     0     644     88712     `
+/57818          0           0     0     644     305904    `
+/57843          0           0     0     644     182560    `
+/57869          0           0     0     644     149872    `
+/57883          0           0     0     644     98376     `
+/57911          0           0     0     644     195648    `
+/57936          0           0     0     644     295256    `
+/57956          0           0     0     644     300048    `
+/57972          0           0     0     644     204776    `
+/57997          0           0     0     644     222520    `
+/58017          0           0     0     644     1719384   `
+/58035          0           0     0     644     272360    `
+/58059          0           0     0     644     264368    `
+/58073          0           0     0     644     120520    `
+/58094          0           0     0     644     97552     `
+/58115          0           0     0     644     429648    `
+/58131          0           0     0     644     178600    `
+/58146          0           0     0     644     146416    `
+/58166          0           0     0     644     465688    `
+/58195          0           0     0     644     174568    `
+/58223          0           0     0     644     140424    `
+/58256          0           0     0     644     210544    `
+/58291          0           0     0     644     118328    `
+/58322          0           0     0     644     36984     `
+/58353          0           0     0     644     259784    `
+/58396          0           0     0     644     23656     `
+/58427          0           0     0     644     32864     `
+/58469          0           0     0     644     26896     `
+/58508          0           0     0     644     25960     `
+/58547          0           0     0     644     8848      `
+/58581          0           0     0     644     12912     `
+/58621          0           0     0     644     181600    `
+/58654          0           0     0     644     167432    `
+/58693          0           0     0     644     7616      `
+/58734          0           0     0     644     7400      `
+/58776          0           0     0     644     66064     `
+/58828          0           0     0     644     202520    `
+/58860          0           0     0     644     20104     `
+/58901          0           0     0     644     203944    `
+/58931          0           0     0     644     9232      `
+/58964          0           0     0     644     203232    `
+/58996          0           0     0     644     186736    `
+/59038          0           0     0     644     142672    `
+/59070          0           0     0     644     131056    `
+/59107          0           0     0     644     287320    `
+/59172          0           0     0     644     267152    `
+/59239          0           0     0     644     194720    `
+/59307          0           0     0     644     194024    `
+/59375          0           0     0     644     191728    `
+/59444          0           0     0     644     174208    `
+/59523          0           0     0     644     984       `
+/59593          0           0     0     644     373888    `
+/59673          0           0     0     644     364880    `
+/59757          0           0     0     644     218392    `
+/59859          0           0     0     644     410448    `
+/59925          0           0     0     644     193536    `
+/59989          0           0     0     644     279016    `
+/60031          0           0     0     644     152200    `
+/60076          0           0     0     644     6264      `
+/60124          0           0     0     644     268040    `
+/60168          0           0     0     644     3016      `
+/60214          0           0     0     644     115336    `
+/60257          0           0     0     644     120824    `
+/60303          0           0     0     644     608816    `
+/60355          0           0     0     644     343520    `
+/60415          0           0     0     644     273816    `
+/60477          0           0     0     644     416032    `
+/60536          0           0     0     644     315000    `
+/60593          0           0     0     644     480488    `
+/60651          0           0     0     644     332616    `
+/60708          0           0     0     644     51960     `
+/60800          0           0     0     644     51936     `
+/60886          0           0     0     644     154224    `
+/60928          0           0     0     644     153056    `
+/60968          0           0     0     644     159888    `
+/61014          0           0     0     644     136552    `

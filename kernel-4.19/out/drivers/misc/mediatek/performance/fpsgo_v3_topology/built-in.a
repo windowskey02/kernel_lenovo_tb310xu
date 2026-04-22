@@ -1,0 +1,23 @@
+!<thin>
+//                                              216       `
+fpsgo_main.o/
+base/src/fpsgo_base.o/
+base/src/fpsgo_sysfs.o/
+composer/src/fps_composer.o/
+fbt/platform/mt6768/fbt_cpu_platform.o/
+fbt/src/fbt_cpu.o/
+fbt/src/xgf.o/
+fbt/src/mini_top.o/
+fbt/src/uboost.o/
+fstb/fstb.o/
+
+/0              0           0     0     644     297688    `
+/14             0           0     0     644     346040    `
+/37             0           0     0     644     24648     `
+/61             0           0     0     644     197856    `
+/90             0           0     0     644     29224     `
+/130            0           0     0     644     807200    `
+/149            0           0     0     644     665176    `
+/164            0           0     0     644     436552    `
+/184            0           0     0     644     309576    `
+/202            0           0     0     644     423056    `

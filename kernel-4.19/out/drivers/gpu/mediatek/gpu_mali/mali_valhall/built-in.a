@@ -1,0 +1,191 @@
+!<thin>
+//                                              6168      `
+mali-r32p1/drivers/gpu/arm/midgard/platform/mtk_platform_common/mtk_platform_common.o/
+mali-r32p1/drivers/gpu/arm/midgard/platform/mtk_platform_common/mtk_gpu_dvfs.o/
+mali-r32p1/drivers/gpu/arm/midgard/platform/mtk_platform_common/mtk_mfg_counter.o/
+mali-r32p1/drivers/gpu/arm/midgard/platform/mtk_platform_common/mtk_gpu_power_sspm_ipi.o/
+mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_cache_policy.o/
+mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_ccswe.o/
+mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_mem.o/
+mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_mem_pool_group.o/
+mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_native_mgm.o/
+mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_ctx_sched.o/
+mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_gpuprops.o/
+mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_pm.o/
+mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_config.o/
+mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_vinstr.o/
+mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_hwcnt.o/
+mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_hwcnt_gpu.o/
+mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_hwcnt_legacy.o/
+mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_hwcnt_types.o/
+mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_hwcnt_virtualizer.o/
+mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_softjobs.o/
+mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_hw.o/
+mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_debug.o/
+mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_gpu_memory_debugfs.o/
+mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_mem_linux.o/
+mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_core_linux.o/
+mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_mem_profile_debugfs.o/
+mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_disjoint_events.o/
+mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_gator_api.o/
+mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_debug_mem_view.o/
+mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_smc.o/
+mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_mem_pool.o/
+mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_mem_pool_debugfs.o/
+mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_debugfs_helper.o/
+mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_strings.o/
+mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_as_fault_debugfs.o/
+mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_regs_history_debugfs.o/
+mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_dvfs_debugfs.o/
+mali-r32p1/drivers/gpu/arm/midgard/mali_power_gpu_frequency_trace.o/
+mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_trace_gpu_mem.o/
+mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_fence_ops.o/
+mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_sync_file.o/
+mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_sync_common.o/
+mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_jm.o/
+mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_hwcnt_backend_jm.o/
+mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_dummy_job_wa.o/
+mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_debug_job_fault.o/
+mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_event.o/
+mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_jd.o/
+mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_jd_debugfs.o/
+mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_js.o/
+mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_js_ctx_attr.o/
+mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_kinstr_jm.o/
+mali-r32p1/drivers/gpu/arm/midgard/mali_kbase_fence.o/
+mali-r32p1/drivers/gpu/arm/midgard/context/mali_kbase_context.o/
+mali-r32p1/drivers/gpu/arm/midgard/context/backend/mali_kbase_context_jm.o/
+mali-r32p1/drivers/gpu/arm/midgard/debug/mali_kbase_debug_ktrace.o/
+mali-r32p1/drivers/gpu/arm/midgard/debug/backend/mali_kbase_debug_ktrace_jm.o/
+mali-r32p1/drivers/gpu/arm/midgard/device/mali_kbase_device.o/
+mali-r32p1/drivers/gpu/arm/midgard/device/mali_kbase_device_hw.o/
+mali-r32p1/drivers/gpu/arm/midgard/device/backend/mali_kbase_device_jm.o/
+mali-r32p1/drivers/gpu/arm/midgard/device/backend/mali_kbase_device_hw_jm.o/
+mali-r32p1/drivers/gpu/arm/midgard/backend/gpu/mali_kbase_cache_policy_backend.o/
+mali-r32p1/drivers/gpu/arm/midgard/backend/gpu/mali_kbase_gpuprops_backend.o/
+mali-r32p1/drivers/gpu/arm/midgard/backend/gpu/mali_kbase_irq_linux.o/
+mali-r32p1/drivers/gpu/arm/midgard/backend/gpu/mali_kbase_js_backend.o/
+mali-r32p1/drivers/gpu/arm/midgard/backend/gpu/mali_kbase_pm_backend.o/
+mali-r32p1/drivers/gpu/arm/midgard/backend/gpu/mali_kbase_pm_driver.o/
+mali-r32p1/drivers/gpu/arm/midgard/backend/gpu/mali_kbase_pm_metrics.o/
+mali-r32p1/drivers/gpu/arm/midgard/backend/gpu/mali_kbase_pm_ca.o/
+mali-r32p1/drivers/gpu/arm/midgard/backend/gpu/mali_kbase_pm_always_on.o/
+mali-r32p1/drivers/gpu/arm/midgard/backend/gpu/mali_kbase_pm_coarse_demand.o/
+mali-r32p1/drivers/gpu/arm/midgard/backend/gpu/mali_kbase_pm_policy.o/
+mali-r32p1/drivers/gpu/arm/midgard/backend/gpu/mali_kbase_time.o/
+mali-r32p1/drivers/gpu/arm/midgard/backend/gpu/mali_kbase_l2_mmu_config.o/
+mali-r32p1/drivers/gpu/arm/midgard/backend/gpu/mali_kbase_clk_rate_trace_mgr.o/
+mali-r32p1/drivers/gpu/arm/midgard/backend/gpu/mali_kbase_instr_backend.o/
+mali-r32p1/drivers/gpu/arm/midgard/backend/gpu/mali_kbase_jm_as.o/
+mali-r32p1/drivers/gpu/arm/midgard/backend/gpu/mali_kbase_debug_job_fault_backend.o/
+mali-r32p1/drivers/gpu/arm/midgard/backend/gpu/mali_kbase_jm_hw.o/
+mali-r32p1/drivers/gpu/arm/midgard/backend/gpu/mali_kbase_jm_rb.o/
+mali-r32p1/drivers/gpu/arm/midgard/mmu/mali_kbase_mmu.o/
+mali-r32p1/drivers/gpu/arm/midgard/mmu/mali_kbase_mmu_hw_direct.o/
+mali-r32p1/drivers/gpu/arm/midgard/mmu/mali_kbase_mmu_mode_aarch64.o/
+mali-r32p1/drivers/gpu/arm/midgard/mmu/backend/mali_kbase_mmu_jm.o/
+mali-r32p1/drivers/gpu/arm/midgard/tl/mali_kbase_timeline.o/
+mali-r32p1/drivers/gpu/arm/midgard/tl/mali_kbase_timeline_io.o/
+mali-r32p1/drivers/gpu/arm/midgard/tl/mali_kbase_tlstream.o/
+mali-r32p1/drivers/gpu/arm/midgard/tl/mali_kbase_tracepoints.o/
+mali-r32p1/drivers/gpu/arm/midgard/tl/backend/mali_kbase_timeline_jm.o/
+mali-r32p1/drivers/gpu/arm/midgard/gpu/mali_kbase_gpu.o/
+mali-r32p1/drivers/gpu/arm/midgard/gpu/backend/mali_kbase_gpu_fault_jm.o/
+mali-r32p1/drivers/gpu/arm/midgard/thirdparty/mali_kbase_mmap.o/
+mali-r32p1/drivers/gpu/arm/midgard/platform/mt6768/mali_kbase_config_mt6768.o/
+mali-r32p1/drivers/gpu/arm/midgard/platform/mt6768/mali_kbase_cpu_mt6768.o/
+
+/0              0           0     0     644     207984    `
+/87             0           0     0     644     196248    `
+/167            0           0     0     644     98384     `
+/250            0           0     0     644     208256    `
+/340            0           0     0     644     196872    `
+/402            0           0     0     644     13176     `
+/457            0           0     0     644     577576    `
+/510            0           0     0     644     203640    `
+/574            0           0     0     644     146312    `
+/634            0           0     0     644     233528    `
+/693            0           0     0     644     226984    `
+/751            0           0     0     644     212288    `
+/803            0           0     0     644     192872    `
+/859            0           0     0     644     223752    `
+/915            0           0     0     644     61632     `
+/970            0           0     0     644     67320     `
+/1029           0           0     0     644     61512     `
+/1091           0           0     0     644     58456     `
+/1152           0           0     0     644     54832     `
+/1219           0           0     0     644     391424    `
+/1277           0           0     0     644     217184    `
+/1329           0           0     0     644     6024      `
+/1384           0           0     0     644     189648    `
+/1452           0           0     0     644     458864    `
+/1511           0           0     0     644     986416    `
+/1571           0           0     0     644     190352    `
+/1640           0           0     0     644     198864    `
+/1705           0           0     0     644     256368    `
+/1764           0           0     0     644     984       `
+/1828           0           0     0     644     6112      `
+/1881           0           0     0     644     362784    `
+/1939           0           0     0     644     202552    `
+/2005           0           0     0     644     118736    `
+/2069           0           0     0     644     2704      `
+/2126           0           0     0     644     189640    `
+/2192           0           0     0     644     191168    `
+/2262           0           0     0     644     189632    `
+/2324           0           0     0     644     194664    `
+/2393           0           0     0     644     204240    `
+/2456           0           0     0     644     8856      `
+/2515           0           0     0     644     265504    `
+/2574           0           0     0     644     231408    `
+/2635           0           0     0     644     202200    `
+/2687           0           0     0     644     235904    `
+/2753           0           0     0     644     222224    `
+/2815           0           0     0     644     190168    `
+/2880           0           0     0     644     234560    `
+/2935           0           0     0     644     350552    `
+/2987           0           0     0     644     984       `
+/3047           0           0     0     644     552504    `
+/3099           0           0     0     644     205480    `
+/3160           0           0     0     644     268552    `
+/3219           0           0     0     644     206280    `
+/3274           0           0     0     644     228480    `
+/3339           0           0     0     644     221872    `
+/3415           0           0     0     644     190512    `
+/3483           0           0     0     644     984       `
+/3562           0           0     0     644     239328    `
+/3625           0           0     0     644     212944    `
+/3691           0           0     0     644     209992    `
+/3765           0           0     0     644     195392    `
+/3842           0           0     0     644     192672    `
+/3924           0           0     0     644     204640    `
+/4002           0           0     0     644     210024    `
+/4073           0           0     0     644     209792    `
+/4145           0           0     0     644     236232    `
+/4217           0           0     0     644     357456    `
+/4288           0           0     0     644     216200    `
+/4360           0           0     0     644     192632    `
+/4427           0           0     0     644     193264    `
+/4501           0           0     0     644     193704    `
+/4579           0           0     0     644     209144    `
+/4650           0           0     0     644     197408    `
+/4716           0           0     0     644     192736    `
+/4791           0           0     0     644     210296    `
+/4871           0           0     0     644     221256    `
+/4946           0           0     0     644     210672    `
+/5013           0           0     0     644     992       `
+/5098           0           0     0     644     319544    `
+/5165           0           0     0     644     293688    `
+/5232           0           0     0     644     335720    `
+/5289           0           0     0     644     207144    `
+/5356           0           0     0     644     197448    `
+/5426           0           0     0     644     227160    `
+/5494           0           0     0     644     220872    `
+/5555           0           0     0     644     178432    `
+/5619           0           0     0     644     23824     `
+/5680           0           0     0     644     405576    `
+/5744           0           0     0     644     194504    `
+/5816           0           0     0     644     3856      `
+/5873           0           0     0     644     7288      `
+/5947           0           0     0     644     207216    `
+/6012           0           0     0     644     223440    `
+/6091           0           0     0     644     23528     `

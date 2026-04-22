@@ -1,0 +1,24 @@
+!<thin>
+//                                              180       `
+input.o/
+input-compat.o/
+input-mt.o/
+ff-core.o/
+input-leds.o/
+evdev.o/
+keyboard/mediatek/kpd.o/
+keyboard/mediatek/mt6768/hal_kpd.o/
+joystick/xpad.o/
+misc/uinput.o/
+misc/och4002.o/
+/0              0           0     0     644     467480    `
+/9              0           0     0     644     117536    `
+/25             0           0     0     644     164136    `
+/37             0           0     0     644     155376    `
+/48             0           0     0     644     145888    `
+/62             0           0     0     644     471248    `
+/71             0           0     0     644     222640    `
+/96             0           0     0     644     487328    `
+/132            0           0     0     644     279520    `
+/149            0           0     0     644     301816    `
+/164            0           0     0     644     180936    `

@@ -1,0 +1,1 @@
+cmd_sound/soc/codecs/built-in.a :=  rm -f sound/soc/codecs/built-in.a; llvm-ar rcSTPD sound/soc/codecs/built-in.a sound/soc/codecs/richtek_spm_cls.o sound/soc/codecs/mt6358.o sound/soc/codecs/mt6660.o

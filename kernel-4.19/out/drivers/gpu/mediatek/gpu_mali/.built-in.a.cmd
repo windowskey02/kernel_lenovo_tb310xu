@@ -1,0 +1,1 @@
+cmd_drivers/gpu/mediatek/gpu_mali/built-in.a :=  rm -f drivers/gpu/mediatek/gpu_mali/built-in.a; llvm-ar rcSTPD drivers/gpu/mediatek/gpu_mali/built-in.a drivers/gpu/mediatek/gpu_mali/mali_valhall/built-in.a

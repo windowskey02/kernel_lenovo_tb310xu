@@ -1,0 +1,43 @@
+!<thin>
+//                                              518       `
+common/mtk-mmap-ion.o/
+common/mtk-afe-platform-driver.o/
+common/mtk-afe-fe-dai.o/
+common/mtk-sram-manager.o/
+common/mtk-sp-pcm-ops.o/
+common/mtk-afe-debug.o/
+common/mtk-sp-spk-amp.o/
+common/mtk-usip.o/
+common/mtk-btcvsd.o/
+mt6768/mt6768-afe-pcm.o/
+mt6768/mt6768-afe-clk.o/
+mt6768/mt6768-afe-gpio.o/
+mt6768/mt6768-dai-adda.o/
+mt6768/mt6768-afe-control.o/
+mt6768/mt6768-dai-i2s.o/
+mt6768/mt6768-dai-hw-gain.o/
+mt6768/mt6768-dai-pcm.o/
+mt6768/mt6768-dai-hostless.o/
+mt6768/mt6768-misc-control.o/
+mt6768/mt6768-mt6358.o/
+
+/0              0           0     0     644     155928    `
+/23             0           0     0     644     240576    `
+/57             0           0     0     644     293256    `
+/82             0           0     0     644     162088    `
+/109            0           0     0     644     158216    `
+/134            0           0     0     644     219192    `
+/158            0           0     0     644     247712    `
+/183            0           0     0     644     163696    `
+/202            0           0     0     644     343704    `
+/223            0           0     0     644     384808    `
+/248            0           0     0     644     252520    `
+/273            0           0     0     644     218016    `
+/299            0           0     0     644     244312    `
+/325            0           0     0     644     221336    `
+/354            0           0     0     644     296120    `
+/379            0           0     0     644     210864    `
+/408            0           0     0     644     210720    `
+/433            0           0     0     644     208560    `
+/463            0           0     0     644     330800    `
+/493            0           0     0     644     249728    `

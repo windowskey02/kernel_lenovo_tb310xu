@@ -1,0 +1,32 @@
+!<thin>
+//                                              250       `
+charger_class.o/
+mtk_charger.o/
+mtk_switch_charging.o/
+mtk_pdc_intf.o/
+mtk_chg_type_det.o/
+mtk_pe40_intf.o/
+mtk_linear_charging.o/
+adapter_class.o/
+mtk_pd_adapter.o/
+mtk_switch_charging2.o/
+mtk_intf.o/
+mtk_pe40.o/
+mtk_pdc.o/
+sgm41543d.o/
+sc89890h.o/
+/0              0           0     0     644     208704    `
+/17             0           0     0     644     902480    `
+/32             0           0     0     644     380960    `
+/55             0           0     0     644     370136    `
+/71             0           0     0     644     424680    `
+/91             0           0     0     644     399848    `
+/108            0           0     0     644     365608    `
+/131            0           0     0     644     78912     `
+/148            0           0     0     644     356288    `
+/166            0           0     0     644     390384    `
+/190            0           0     0     644     348896    `
+/202            0           0     0     644     65280     `
+/214            0           0     0     644     330456    `
+/225            0           0     0     644     593688    `
+/238            0           0     0     644     589912    `

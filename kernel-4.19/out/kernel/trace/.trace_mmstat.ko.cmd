@@ -1,0 +1,1 @@
+cmd_kernel/trace/trace_mmstat.ko := ld.lld -r  -EL  -maarch64elf -T ../scripts/module-common.lds -T ../arch/arm64/kernel/module.lds  --build-id  -o kernel/trace/trace_mmstat.ko kernel/trace/trace_mmstat.o kernel/trace/trace_mmstat.mod.o ;  true

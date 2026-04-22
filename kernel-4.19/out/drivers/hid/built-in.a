@@ -1,0 +1,71 @@
+!<thin>
+//                                              468       `
+hid-core.o/
+hid-input.o/
+hid-quirks.o/
+hidraw.o/
+uhid.o/
+hid-generic.o/
+hid-a4tech.o/
+hid-apple.o/
+hid-belkin.o/
+hid-cherry.o/
+hid-chicony.o/
+hid-cypress.o/
+hid-dr.o/
+hid-ezkey.o/
+hid-gyration.o/
+hid-kensington.o/
+hid-kye.o/
+hid-lg.o/
+hid-magicmouse.o/
+hid-microsoft.o/
+hid-monterey.o/
+hid-nintendo.o/
+hid-pl.o/
+hid-petalynx.o/
+hid-samsung.o/
+hid-sjoy.o/
+hid-sony.o/
+hid-sunplus.o/
+hid-gaff.o/
+hid-tmff.o/
+hid-topseed.o/
+hid-twinhan.o/
+hid-zpff.o/
+usbhid/hid-core.o/
+
+/0              0           0     0     644     350592    `
+/12             0           0     0     644     896056    `
+/25             0           0     0     644     163048    `
+/39             0           0     0     644     265272    `
+/49             0           0     0     644     259736    `
+/57             0           0     0     644     141280    `
+/72             0           0     0     644     147992    `
+/86             0           0     0     644     185016    `
+/99             0           0     0     644     150760    `
+/113            0           0     0     644     149144    `
+/127            0           0     0     644     200600    `
+/142            0           0     0     644     149208    `
+/157            0           0     0     644     147352    `
+/167            0           0     0     644     146648    `
+/180            0           0     0     644     183672    `
+/196            0           0     0     644     143480    `
+/214            0           0     0     644     149528    `
+/225            0           0     0     644     366504    `
+/235            0           0     0     644     190816    `
+/253            0           0     0     644     202744    `
+/270            0           0     0     644     152320    `
+/286            0           0     0     644     215136    `
+/302            0           0     0     644     139240    `
+/312            0           0     0     644     163576    `
+/328            0           0     0     644     188464    `
+/343            0           0     0     644     139336    `
+/355            0           0     0     644     390288    `
+/367            0           0     0     644     147416    `
+/382            0           0     0     644     140312    `
+/394            0           0     0     644     139960    `
+/406            0           0     0     644     201272    `
+/421            0           0     0     644     238552    `
+/436            0           0     0     644     139184    `
+/448            0           0     0     644     388624    `

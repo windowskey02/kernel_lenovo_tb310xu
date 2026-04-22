@@ -1,0 +1,1 @@
+cmd_drivers/power/supply/mediatek/misc/built-in.a :=  rm -f drivers/power/supply/mediatek/misc/built-in.a; llvm-ar rcSTPD drivers/power/supply/mediatek/misc/built-in.a drivers/power/supply/mediatek/misc/mtk_gauge_time_service.o

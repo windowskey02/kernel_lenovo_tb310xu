@@ -1,0 +1,91 @@
+!<thin>
+//                                              962       `
+dispsys/ddp_ovl.o/
+dispsys/ddp_rdma_ex.o/
+dispsys/ddp_wdma_ex.o/
+dispsys/ddp_dsi.o/
+dispsys/ddp_clkmgr.o/
+dispsys/ddp_rsz.o/
+dispsys/ddp_drv.o/
+dispsys/ddp_path.o/
+dispsys/ddp_mutex.o/
+dispsys/ddp_m4u.o/
+dispsys/ddp_debug.o/
+dispsys/ddp_dump.o/
+dispsys/ddp_manager.o/
+dispsys/ddp_irq.o/
+dispsys/ddp_info.o/
+dispsys/ddp_color_format.o/
+dispsys/ddp_pwm_mux.o/
+dispsys/ddp_disp_bdg.o/
+dispsys/ddp_mmp.o/
+dispsys/ddp_met.o/
+dispsys/display_recorder.o/
+videox/mtkfb_console.o/
+videox/disp_assert_layer.o/
+videox/mtkfb.o/
+videox/mtkfb_fence.o/
+videox/fbconfig_kdebug.o/
+videox/mtkfb_vsync.o/
+videox/disp_cust.o/
+videox/debug.o/
+videox/primary_display.o/
+videox/disp_lowpower.o/
+videox/disp_recovery.o/
+videox/disp_lcm.o/
+videox/disp_utils.o/
+videox/mtk_disp_mgr.o/
+videox/compat_mtk_disp_mgr.o/
+videox/disp_helper.o/
+videox/disp_dts_gpio.o/
+videox/disp_rect.o/
+videox/disp_arr.o/
+videox/disp_partial.o/
+videox/mtk_ovl.o/
+videox/layering_rule.o/
+videox/frame_queue.o/
+
+/0              0           0     0     644     1125696   `
+/19             0           0     0     644     729976    `
+/42             0           0     0     644     737984    `
+/65             0           0     0     644     2841320   `
+/84             0           0     0     644     265368    `
+/106            0           0     0     644     354200    `
+/125            0           0     0     644     258512    `
+/144            0           0     0     644     356528    `
+/164            0           0     0     644     317672    `
+/185            0           0     0     644     240864    `
+/204            0           0     0     644     269752    `
+/225            0           0     0     644     525960    `
+/245            0           0     0     644     437032    `
+/268            0           0     0     644     268560    `
+/287            0           0     0     644     82464     `
+/307            0           0     0     644     23160     `
+/335            0           0     0     644     197888    `
+/358            0           0     0     644     1000888   `
+/382            0           0     0     644     63200     `
+/401            0           0     0     644     9496      `
+/420            0           0     0     644     314256    `
+/448            0           0     0     644     45728     `
+/472            0           0     0     644     60952     `
+/500            0           0     0     644     604936    `
+/516            0           0     0     644     330880    `
+/538            0           0     0     644     1405112   `
+/564            0           0     0     644     234760    `
+/586            0           0     0     644     11216     `
+/606            0           0     0     644     446488    `
+/622            0           0     0     644     1442776   `
+/648            0           0     0     644     444824    `
+/672            0           0     0     644     396656    `
+/696            0           0     0     644     132752    `
+/715            0           0     0     644     8408      `
+/736            0           0     0     644     444192    `
+/759            0           0     0     644     3553888   `
+/789            0           0     0     644     29456     `
+/811            0           0     0     644     185240    `
+/835            0           0     0     644     16896     `
+/855            0           0     0     644     236520    `
+/874            0           0     0     644     248728    `
+/897            0           0     0     644     431624    `
+/915            0           0     0     644     56312     `
+/939            0           0     0     644     220360    `

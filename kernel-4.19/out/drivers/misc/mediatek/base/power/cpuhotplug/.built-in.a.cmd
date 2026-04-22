@@ -1,0 +1,1 @@
+cmd_drivers/misc/mediatek/base/power/cpuhotplug/built-in.a :=  rm -f drivers/misc/mediatek/base/power/cpuhotplug/built-in.a; llvm-ar rcSTPD drivers/misc/mediatek/base/power/cpuhotplug/built-in.a drivers/misc/mediatek/base/power/cpuhotplug/mtk_cpuhp_core.o drivers/misc/mediatek/base/power/cpuhotplug/mtk_cpuhp_ppm.o drivers/misc/mediatek/base/power/cpuhotplug/mtk_cpuhp_platform.o

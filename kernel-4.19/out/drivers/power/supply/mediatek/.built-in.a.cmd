@@ -1,0 +1,1 @@
+cmd_drivers/power/supply/mediatek/built-in.a :=  rm -f drivers/power/supply/mediatek/built-in.a; llvm-ar rcSTPD drivers/power/supply/mediatek/built-in.a drivers/power/supply/mediatek/battery/built-in.a drivers/power/supply/mediatek/charger/built-in.a drivers/power/supply/mediatek/misc/built-in.a

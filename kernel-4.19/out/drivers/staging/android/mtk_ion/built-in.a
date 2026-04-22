@@ -1,0 +1,34 @@
+!<thin>
+//                                              264       `
+ion.o/
+ion-ioctl.o/
+ion_heap.o/
+ion_page_pool.o/
+ion_system_heap.o/
+ion_carveout_heap.o/
+ion_chunk_heap.o/
+ion_cma_heap.o/
+compat_ion.o/
+mtk/ion_drv.o/
+mtk/ion_mm_heap.o/
+mtk/ion_fb_heap.o/
+mtk/ion_sec_heap.o/
+mtk/ion_profile.o/
+mtk/ion_history.o/
+mtk/ion_comm.o/
+/0              0           0     0     644     376808    `
+/7              0           0     0     644     142736    `
+/20             0           0     0     644     181304    `
+/32             0           0     0     644     192464    `
+/49             0           0     0     644     186352    `
+/68             0           0     0     644     148240    `
+/89             0           0     0     644     147952    `
+/107            0           0     0     644     151968    `
+/123            0           0     0     644     1463592   `
+/137            0           0     0     644     260232    `
+/152            0           0     0     644     304904    `
+/171            0           0     0     644     162552    `
+/190            0           0     0     644     210920    `
+/210            0           0     0     644     8760      `
+/229            0           0     0     644     195768    `
+/248            0           0     0     644     151568    `

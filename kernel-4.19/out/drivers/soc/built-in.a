@@ -1,0 +1,21 @@
+!<thin>
+//                                              250       `
+mediatek/mtk-pm-qos.o/
+mediatek/mtk-cmdq-helper.o/
+mediatek/mtk-infracfg.o/
+mediatek/mtk-scpsys-ext.o/
+mediatek/mtk-pmic-wrap_v1.o/
+mediatek/mtk-scpsys.o/
+mediatek/devapc/devapc-mtk-common.o/
+mediatek/devapc/devapc-mt6768.o/
+mediatek/mtk-socinfo.o/
+
+/0              0           0     0     644     320016    `
+/23             0           0     0     644     436848    `
+/51             0           0     0     644     9520      `
+/76             0           0     0     644     19048     `
+/103            0           0     0     644     986304    `
+/132            0           0     0     644     247512    `
+/155            0           0     0     644     238048    `
+/192            0           0     0     644     174192    `
+/225            0           0     0     644     50088     `

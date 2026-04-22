@@ -1,0 +1,25 @@
+!<thin>
+//                                              180       `
+sspm_emi_mpu.o/
+sspm_ipi_timeout_cb.o/
+sspm_helper.o/
+sspm_irq.o/
+sspm_sysfs.o/
+sspm_reservedmem.o/
+sspm_plt.o/
+sspm_mbox.o/
+sspm_ipi_mbox.o/
+sspm_logger_impl.o/
+sspm_timesync.o/
+
+/0              0           0     0     644     5904      `
+/16             0           0     0     644     3584      `
+/39             0           0     0     644     218824    `
+/54             0           0     0     644     2648      `
+/66             0           0     0     644     147312    `
+/80             0           0     0     644     208760    `
+/100            0           0     0     644     190960    `
+/112            0           0     0     644     162720    `
+/125            0           0     0     644     197352    `
+/142            0           0     0     644     193224    `
+/162            0           0     0     644     195688    `

@@ -1,0 +1,21 @@
+!<thin>
+//                                              208       `
+dip/cameradip_dummy.o/
+src/cameraisp_dummy.o/
+src/mt6768/camera_isp.o/
+rsc/engine_request.o/
+wpe/camerawpe_dummy.o/
+dpe/cameradpe_dummy.o/
+dpe/mt6768/camera_dpe.o/
+fdvt/fdvt_dummy.o/
+fdvt/4.0/camera_fdvt.o/
+
+/0              0           0     0     644     976       `
+/23             0           0     0     644     976       `
+/46             0           0     0     644     2665680   `
+/71             0           0     0     644     81536     `
+/93             0           0     0     644     976       `
+/116            0           0     0     644     976       `
+/139            0           0     0     644     1210712   `
+/164            0           0     0     644     968       `
+/183            0           0     0     644     507600    `

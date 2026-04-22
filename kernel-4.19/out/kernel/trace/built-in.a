@@ -1,0 +1,45 @@
+!<thin>
+//                                              332       `
+trace_clock.o/
+ring_buffer.o/
+trace.o/
+trace_output.o/
+trace_seq.o/
+trace_stat.o/
+trace_printk.o/
+trace_sched_switch.o/
+trace_nop.o/
+blktrace.o/
+trace_events.o/
+trace_export.o/
+trace_event_perf.o/
+trace_events_filter.o/
+trace_events_trigger.o/
+bpf_trace.o/
+power-traces.o/
+rpm-traces.o/
+trace_probe.o/
+trace_uprobe.o/
+mtk_trace.o/
+
+/0              0           0     0     644     51832     `
+/15             0           0     0     644     677688    `
+/30             0           0     0     644     1222216   `
+/39             0           0     0     644     327704    `
+/55             0           0     0     644     124872    `
+/68             0           0     0     644     215360    `
+/82             0           0     0     644     217272    `
+/98             0           0     0     644     197120    `
+/120            0           0     0     644     185288    `
+/133            0           0     0     644     6704      `
+/145            0           0     0     644     548128    `
+/161            0           0     0     644     227680    `
+/177            0           0     0     644     216104    `
+/197            0           0     0     644     319512    `
+/220            0           0     0     644     368816    `
+/244            0           0     0     644     482536    `
+/257            0           0     0     644     436336    `
+/273            0           0     0     644     228240    `
+/287            0           0     0     644     263688    `
+/302            0           0     0     644     436840    `
+/318            0           0     0     644     202680    `

@@ -1,0 +1,25 @@
+!<thin>
+//                                              228       `
+core.o/
+pinctrl-utils.o/
+pinmux.o/
+pinconf.o/
+devicetree.o/
+pinconf-generic.o/
+mediatek/mtk-eint.o/
+mediatek/pinctrl-mtk-common-v2.o/
+mediatek/pinctrl-paris.o/
+mediatek/pinctrl-mtk-common-v2_debug.o/
+mediatek/pinctrl-mt6768.o/
+
+/0              0           0     0     644     325224    `
+/8              0           0     0     644     136872    `
+/25             0           0     0     644     159576    `
+/35             0           0     0     644     138832    `
+/46             0           0     0     644     159896    `
+/60             0           0     0     644     158984    `
+/79             0           0     0     644     191472    `
+/100            0           0     0     644     250864    `
+/134            0           0     0     644     222496    `
+/160            0           0     0     644     194792    `
+/200            0           0     0     644     232464    `

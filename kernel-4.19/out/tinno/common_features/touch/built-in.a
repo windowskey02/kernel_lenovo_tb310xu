@@ -1,0 +1,41 @@
+!<thin>
+//                                              608       `
+focaltech_touch/focaltech_core.o/
+focaltech_touch/focaltech_ex_fun.o/
+focaltech_touch/focaltech_ex_mode.o/
+focaltech_touch/focaltech_gesture.o/
+focaltech_touch/focaltech_esdcheck.o/
+focaltech_touch/focaltech_point_report_check.o/
+focaltech_touch/focaltech_proximity.o/
+focaltech_touch/focaltech_test/focaltech_test.o/
+focaltech_touch/focaltech_test/focaltech_test_ini.o/
+focaltech_touch/focaltech_test/supported_ic/focaltech_test_ft8201ab.o/
+focaltech_touch/focaltech_flash.o/
+focaltech_touch/focaltech_spi.o/
+mtk_tpd.o/
+tpd_button.o/
+tpd_calibrate.o/
+tpd_debug.o/
+tpd_default.o/
+tpd_misc.o/
+tpd_setting.o/
+
+/0              0           0     0     644     287320    `
+/34             0           0     0     644     267152    `
+/70             0           0     0     644     194720    `
+/107            0           0     0     644     194024    `
+/144            0           0     0     644     191728    `
+/182            0           0     0     644     174208    `
+/230            0           0     0     644     984       `
+/269            0           0     0     644     373888    `
+/318            0           0     0     644     364880    `
+/371            0           0     0     644     218392    `
+/442            0           0     0     644     410448    `
+/477            0           0     0     644     193536    `
+/510            0           0     0     644     279016    `
+/521            0           0     0     644     152200    `
+/535            0           0     0     644     6264      `
+/552            0           0     0     644     268040    `
+/565            0           0     0     644     3016      `
+/580            0           0     0     644     115336    `
+/592            0           0     0     644     120824    `

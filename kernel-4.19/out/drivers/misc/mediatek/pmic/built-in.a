@@ -1,0 +1,40 @@
+!<thin>
+//                                              480       `
+common/upmu.o/
+common/upmu_regulator.o/
+common/upmu_debugfs.o/
+common/upmu_initial_setting.o/
+common/upmu_lbat_service.o/
+mt6358/v1/pmic_ipi.o/
+mt6358/v1/mt6358_gauge.o/
+mt6358/v1/pmic.o/
+mt6358/v1/pmic_common.o/
+mt6358/v1/pmic_debugfs.o/
+mt6358/v1/pmic_irq.o/
+mt6358/v1/pmic_initial_setting.o/
+mt6358/v1/pmic_api.o/
+mt6358/v1/pmic_auxadc.o/
+mt6358/v1/regulator_codegen.o/
+mt6358/v1/pmic_lp_api.o/
+mt6358/v1/pmic_efuse.o/
+mt6358/v1/pmic_throttling_dlpt.o/
+mtk_battery_adc_intf.o/
+/0              0           0     0     644     560008    `
+/15             0           0     0     644     247160    `
+/40             0           0     0     644     177640    `
+/63             0           0     0     644     309640    `
+/94             0           0     0     644     479232    `
+/122            0           0     0     644     12808     `
+/144            0           0     0     644     888376    `
+/170            0           0     0     644     503456    `
+/188            0           0     0     644     372568    `
+/213            0           0     0     644     472648    `
+/239            0           0     0     644     503208    `
+/261            0           0     0     644     481072    `
+/295            0           0     0     644     3672392   `
+/317            0           0     0     644     668392    `
+/342            0           0     0     644     852288    `
+/373            0           0     0     644     38120     `
+/398            0           0     0     644     312000    `
+/422            0           0     0     644     785352    `
+/456            0           0     0     644     321432    `

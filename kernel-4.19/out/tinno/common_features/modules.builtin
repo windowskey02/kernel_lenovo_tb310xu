@@ -1,0 +1,7 @@
+kernel/drivers/../tinno/common_features/smartpa/aw883xx/aw883xx.ko
+kernel/drivers/../tinno/common_features/smartpa/aw883xx/aw883xx_monitor.ko
+kernel/drivers/../tinno/common_features/smartpa/aw883xx/aw883xx_bin_parse.ko
+kernel/drivers/../tinno/common_features/smartpa/aw883xx/aw883xx_device.ko
+kernel/drivers/../tinno/common_features/smartpa/aw883xx/aw883xx_init.ko
+kernel/drivers/../tinno/common_features/smartpa/aw883xx/aw883xx_calib.ko
+kernel/drivers/../tinno/common_features/smartpa/aw883xx/aw883xx_spin.ko

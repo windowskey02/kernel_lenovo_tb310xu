@@ -1,0 +1,1 @@
+cmd_sound/soc/codecs/mt6357-accdet.ko := ld.lld -r  -EL  -maarch64elf -T ../scripts/module-common.lds -T ../arch/arm64/kernel/module.lds  --build-id  -o sound/soc/codecs/mt6357-accdet.ko sound/soc/codecs/mt6357-accdet.o sound/soc/codecs/mt6357-accdet.mod.o ;  true

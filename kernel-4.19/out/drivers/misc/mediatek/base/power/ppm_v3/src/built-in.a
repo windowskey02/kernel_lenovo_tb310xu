@@ -1,0 +1,41 @@
+!<thin>
+//                                              470       `
+mtk_ppm_main.o/
+mtk_ppm_interface.o/
+mtk_ppm_api.o/
+mtk_ppm_profile.o/
+mtk_ppm_ipi.o/
+mtk_ppm_cpi.o/
+mtk_ppm_policy_dlpt.o/
+mtk_ppm_policy_sys_boost.o/
+mtk_ppm_policy_ptpod.o/
+mtk_ppm_policy_pwr_thro.o/
+mtk_ppm_policy_thermal.o/
+mtk_ppm_policy_lcm_off.o/
+mtk_ppm_policy_hard_user_limit.o/
+mtk_ppm_policy_user_limit.o/
+mtk_ppm_policy_force_limit.o/
+mtk_ppm_policy_ut.o/
+mach/mt6768/mtk_ppm_platform.o/
+mach/mt6768/mtk_ppm_power_data.o/
+mach/mt6768/mtk_ppm_cobra_algo.o/
+
+/0              0           0     0     644     310240    `
+/16             0           0     0     644     168824    `
+/37             0           0     0     644     133488    `
+/52             0           0     0     644     126640    `
+/71             0           0     0     644     2936      `
+/86             0           0     0     644     257112    `
+/101            0           0     0     644     139024    `
+/124            0           0     0     644     185472    `
+/152            0           0     0     644     129104    `
+/176            0           0     0     644     26136     `
+/203            0           0     0     644     146592    `
+/229            0           0     0     644     175256    `
+/255            0           0     0     644     176032    `
+/289            0           0     0     644     175656    `
+/318            0           0     0     644     136376    `
+/348            0           0     0     644     142984    `
+/369            0           0     0     644     47792     `
+/401            0           0     0     644     7760      `
+/435            0           0     0     644     175776    `

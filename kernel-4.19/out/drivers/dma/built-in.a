@@ -1,0 +1,10 @@
+!<thin>
+//                                              62        `
+dmaengine.o/
+virt-dma.o/
+of-dma.o/
+mediatek/mtk-uart-apdma.o/
+/0              0           0     0     644     310336    `
+/13             0           0     0     644     168040    `
+/25             0           0     0     644     168528    `
+/35             0           0     0     644     302560    `

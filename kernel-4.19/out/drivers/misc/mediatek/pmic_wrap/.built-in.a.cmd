@@ -1,0 +1,1 @@
+cmd_drivers/misc/mediatek/pmic_wrap/built-in.a :=  rm -f drivers/misc/mediatek/pmic_wrap/built-in.a; llvm-ar rcSTPD drivers/misc/mediatek/pmic_wrap/built-in.a drivers/misc/mediatek/pmic_wrap/mtk_pmic_wrap.o drivers/misc/mediatek/pmic_wrap/mt6768/built-in.a

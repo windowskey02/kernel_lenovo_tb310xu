@@ -1,0 +1,33 @@
+!<thin>
+//                                              836       `
+common/v1/imgsensor.o/
+common/v1/imgsensor_hw.o/
+common/v1/imgsensor_i2c.o/
+common/v1/imgsensor_legacy.o/
+common/v1/imgsensor_proc.o/
+mt6768/camera_project/tb8786p1_64_k419/v1/imgsensor_sensor_list.o/
+mt6768/imgsensor_clk.o/
+mt6768/camera_project/tb8786p1_64_k419/v1/gc08a3_mipi_raw/gc08a3_mipi_raw_Sensor.o/
+mt6768/camera_project/tb8786p1_64_k419/v1/s5k4h7yx_mipi_raw/s5k4h7yx_mipi_raw_Sensor.o/
+mt6768/camera_project/tb8786p1_64_k419/v1/gc02m1_mipi_raw/gc02m1_mipi_raw_Sensor.o/
+mt6768/camera_project/tb8786p1_64_k419/v1/sc202cs_mipi_raw/sc202cs_mipi_raw_Sensor.o/
+mt6768/camera_project/tb8786p1_64_k419/camera_hw/regulator/regulator.o/
+mt6768/camera_project/tb8786p1_64_k419/camera_hw/gpio/gpio.o/
+mt6768/camera_project/tb8786p1_64_k419/camera_hw/mclk/mclk.o/
+mt6768/camera_project/tb8786p1_64_k419/camera_hw/imgsensor_cfg_table.o/
+
+/0              0           0     0     644     1085480   `
+/23             0           0     0     644     193584    `
+/49             0           0     0     644     164472    `
+/76             0           0     0     644     152328    `
+/106            0           0     0     644     236840    `
+/134            0           0     0     644     36456     `
+/201            0           0     0     644     148784    `
+/225            0           0     0     644     171720    `
+/309            0           0     0     644     248576    `
+/397            0           0     0     644     134376    `
+/481            0           0     0     644     169312    `
+/567            0           0     0     644     187968    `
+/639            0           0     0     644     159904    `
+/701            0           0     0     644     164376    `
+/763            0           0     0     644     10056     `

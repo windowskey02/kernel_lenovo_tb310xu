@@ -1,0 +1,62 @@
+!<thin>
+//                                              994       `
+sensorHub/nanohub/main.o/
+sensorHub/nanohub/bl.o/
+sensorHub/nanohub/comms.o/
+sensorHub/nanohub/nanohub-mtk.o/
+sensorHub/SCP_nanoHub/SCP_nanoHub.o/
+sensorHub/SCP_power_monitor/SCP_power_monitor.o/
+hwmon/hwmsen/hwmsen_helper.o/
+hwmon/sensor_dts/sensor_dts.o/
+hwmon/sensor_attributes/sensor_attr.o/
+hwmon/sensor_event/sensor_event.o/
+hwmon/sensor_performance/sensor_performance.o/
+hwmon/sensor_list/sensor_list.o/
+alsps/alsps.o/
+alsps/alsps_factory.o/
+alsps/aal_control.o/
+alsps/alspshub/alspshub.o/
+accelerometer/accel.o/
+accelerometer/accel_factory.o/
+accelerometer/accelhub/accelhub.o/
+step_counter/step_counter.o/
+step_counter/stepsignhub/stepsignhub.o/
+situation/situation.o/
+situation/stationary/stationary.o/
+situation/wake_gesture/wake_gesture.o/
+situation/glance_gesture/glance_gesture.o/
+situation/pickup_gesture/pickup_gesture.o/
+situation/device_orientation/device_orientation.o/
+situation/motion_detect/motion_detect.o/
+situation/tilt_detector/tiltdetecthub.o/
+sensorfusion/fusion.o/
+/0              0           0     0     644     255576    `
+/26             0           0     0     644     169568    `
+/50             0           0     0     644     188848    `
+/77             0           0     0     644     196552    `
+/110            0           0     0     644     409336    `
+/147            0           0     0     644     19056     `
+/196            0           0     0     644     225344    `
+/226            0           0     0     644     124920    `
+/257            0           0     0     644     136200    `
+/296            0           0     0     644     130392    `
+/331            0           0     0     644     976       `
+/378            0           0     0     644     147504    `
+/411            0           0     0     644     274616    `
+/426            0           0     0     644     191920    `
+/449            0           0     0     644     154936    `
+/470            0           0     0     644     282208    `
+/497            0           0     0     644     235560    `
+/520            0           0     0     644     173352    `
+/551            0           0     0     644     238128    `
+/586            0           0     0     644     266592    `
+/615            0           0     0     644     174552    `
+/655            0           0     0     644     192072    `
+/678            0           0     0     644     22408     `
+/713            0           0     0     644     22560     `
+/752            0           0     0     644     21896     `
+/795            0           0     0     644     21912     `
+/838            0           0     0     644     23064     `
+/889            0           0     0     644     22720     `
+/930            0           0     0     644     22056     `
+/971            0           0     0     644     228408    `

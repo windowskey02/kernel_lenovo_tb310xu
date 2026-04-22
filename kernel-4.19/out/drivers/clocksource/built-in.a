@@ -1,0 +1,14 @@
+!<thin>
+//                                              86        `
+timer-of.o/
+timer-probe.o/
+mmio.o/
+timer-mediatek.o/
+arm_arch_timer.o/
+dummy_timer.o/
+/0              0           0     0     644     73608     `
+/12             0           0     0     644     75776     `
+/27             0           0     0     644     13816     `
+/35             0           0     0     644     106944    `
+/53             0           0     0     644     292472    `
+/71             0           0     0     644     20400     `

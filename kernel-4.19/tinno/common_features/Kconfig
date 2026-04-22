@@ -1,0 +1,25 @@
+menuconfig TINNO
+	bool "tinno kernel code"
+	help
+	  You can build and test tinno kernel code here.
+
+#hongmin.zhou for TP bringup start
+config TOUCHSCREEN_FTS
+	bool "FOCALTECH_TS for Mediatek package"
+	help
+	  Say Y here if you have FOCALTECH_TS touch panel.
+	  If unsure, say N.
+
+#hongmin.zhou for TP bringup end
+
+#hwx add audio_awinic bring up
+config SND_SMARTPA_AW883XX
+        tristate "SoC Audio for awinic aw883xxseries"
+        depends on I2C
+        help
+         This option enables support for aw883xxseries Smart PA.
+
+# product info.
+config TINNO_PRODUCT_INFO
+    bool "TINNO_PRODUCT_INFO"
+    default n

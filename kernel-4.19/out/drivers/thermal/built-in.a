@@ -1,0 +1,14 @@
+!<thin>
+//                                              104       `
+thermal_core.o/
+thermal_sysfs.o/
+thermal_helpers.o/
+of-thermal.o/
+backward_compatible.o/
+mtk_thermal.o/
+/0              0           0     0     644     469512    `
+/16             0           0     0     644     111720    `
+/33             0           0     0     644     97248     `
+/52             0           0     0     644     329456    `
+/66             0           0     0     644     54352     `
+/89             0           0     0     644     137120    `

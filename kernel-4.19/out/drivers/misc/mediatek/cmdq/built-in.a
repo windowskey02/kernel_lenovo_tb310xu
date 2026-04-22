@@ -1,0 +1,30 @@
+!<thin>
+//                                              274       `
+v3/cmdq_sec.o/
+v3/cmdq_sec_gp.o/
+v3/cmdq_record.o/
+v3/cmdq_virtual.o/
+v3/cmdq_device.o/
+v3/cmdq_driver.o/
+v3/cmdq_mdp_common.o/
+v3/cmdq_test.o/
+v3/cmdq_event_common.o/
+v3/cmdq_subsys_common.o/
+v3/cmdq_helper_ext.o/
+v3/cmdq_mmp.o/
+v3/mt6768/cmdq_mdp.o/
+mdp_sync/mdp_fence.o/
+/0              0           0     0     644     464984    `
+/15             0           0     0     644     209776    `
+/33             0           0     0     644     586680    `
+/51             0           0     0     644     269192    `
+/70             0           0     0     644     310984    `
+/88             0           0     0     644     415608    `
+/106            0           0     0     644     721904    `
+/128            0           0     0     644     1095712   `
+/144            0           0     0     644     64088     `
+/168            0           0     0     644     7424      `
+/193            0           0     0     644     1053992   `
+/215            0           0     0     644     4480      `
+/230            0           0     0     644     312392    `
+/252            0           0     0     644     179992    `

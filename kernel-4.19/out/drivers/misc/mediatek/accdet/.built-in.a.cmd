@@ -1,0 +1,1 @@
+cmd_drivers/misc/mediatek/accdet/built-in.a :=  rm -f drivers/misc/mediatek/accdet/built-in.a; llvm-ar rcSTPD drivers/misc/mediatek/accdet/built-in.a drivers/misc/mediatek/accdet/accdet_drv.o drivers/misc/mediatek/accdet/mt6358/built-in.a

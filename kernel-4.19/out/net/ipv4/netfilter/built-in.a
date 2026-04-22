@@ -1,0 +1,47 @@
+!<thin>
+//                                              382       `
+nf_nat_l3proto_ipv4.o/
+nf_nat_proto_icmp.o/
+nf_nat_masquerade_ipv4.o/
+nf_defrag_ipv4.o/
+nf_socket_ipv4.o/
+nf_tproxy_ipv4.o/
+nf_reject_ipv4.o/
+nf_nat_h323.o/
+nf_nat_pptp.o/
+nf_nat_proto_gre.o/
+ip_tables.o/
+iptable_filter.o/
+iptable_mangle.o/
+iptable_nat.o/
+iptable_raw.o/
+iptable_security.o/
+ipt_ah.o/
+ipt_MASQUERADE.o/
+ipt_REJECT.o/
+arp_tables.o/
+arpt_mangle.o/
+arptable_filter.o/
+
+/0              0           0     0     644     371704    `
+/23             0           0     0     644     320528    `
+/44             0           0     0     644     342816    `
+/70             0           0     0     644     339888    `
+/88             0           0     0     644     341464    `
+/106            0           0     0     644     341048    `
+/124            0           0     0     644     341016    `
+/142            0           0     0     644     405328    `
+/157            0           0     0     644     363840    `
+/172            0           0     0     644     328320    `
+/192            0           0     0     644     561080    `
+/205            0           0     0     644     320408    `
+/223            0           0     0     644     318896    `
+/241            0           0     0     644     321240    `
+/256            0           0     0     644     316200    `
+/271            0           0     0     644     314272    `
+/291            0           0     0     644     255064    `
+/301            0           0     0     644     324296    `
+/319            0           0     0     644     317136    `
+/333            0           0     0     644     537432    `
+/347            0           0     0     644     306064    `
+/362            0           0     0     644     250320    `

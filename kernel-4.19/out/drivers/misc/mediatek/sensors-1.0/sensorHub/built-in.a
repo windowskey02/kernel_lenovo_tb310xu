@@ -1,0 +1,14 @@
+!<thin>
+//                                              136       `
+nanohub/main.o/
+nanohub/bl.o/
+nanohub/comms.o/
+nanohub/nanohub-mtk.o/
+SCP_nanoHub/SCP_nanoHub.o/
+SCP_power_monitor/SCP_power_monitor.o/
+/0              0           0     0     644     255576    `
+/16             0           0     0     644     169568    `
+/30             0           0     0     644     188848    `
+/47             0           0     0     644     196552    `
+/70             0           0     0     644     409336    `
+/97             0           0     0     644     19056     `

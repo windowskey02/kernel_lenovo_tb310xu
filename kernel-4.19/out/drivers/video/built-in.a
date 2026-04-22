@@ -1,0 +1,32 @@
+!<thin>
+//                                              338       `
+logo/logo.o/
+logo/logo_linux_mono.o/
+logo/logo_linux_vga16.o/
+logo/logo_linux_clut224.o/
+fbdev/core/fb_cmdline.o/
+fbdev/core/fb_notify.o/
+fbdev/core/fbmem.o/
+fbdev/core/fbmon.o/
+fbdev/core/fbcmap.o/
+fbdev/core/fbsysfs.o/
+fbdev/core/modedb.o/
+fbdev/core/fbcvt.o/
+fbdev/core/cfbfillrect.o/
+fbdev/core/cfbcopyarea.o/
+fbdev/core/cfbimgblt.o/
+/0              0           0     0     644     29696     `
+/13             0           0     0     644     4080      `
+/37             0           0     0     644     6488      `
+/62             0           0     0     644     10464     `
+/89             0           0     0     644     11824     `
+/114            0           0     0     644     136856    `
+/138            0           0     0     644     581192    `
+/158            0           0     0     644     222600    `
+/178            0           0     0     644     205664    `
+/199            0           0     0     644     198624    `
+/221            0           0     0     644     215696    `
+/242            0           0     0     644     23832     `
+/262            0           0     0     644     185416    `
+/288            0           0     0     644     194992    `
+/314            0           0     0     644     167936    `

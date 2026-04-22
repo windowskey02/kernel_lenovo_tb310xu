@@ -1,0 +1,1 @@
+cmd_drivers/misc/mediatek/pmic/built-in.a :=  rm -f drivers/misc/mediatek/pmic/built-in.a; llvm-ar rcSTPD drivers/misc/mediatek/pmic/built-in.a drivers/misc/mediatek/pmic/common/built-in.a drivers/misc/mediatek/pmic/mt6358/built-in.a drivers/misc/mediatek/pmic/mtk_battery_adc_intf.o

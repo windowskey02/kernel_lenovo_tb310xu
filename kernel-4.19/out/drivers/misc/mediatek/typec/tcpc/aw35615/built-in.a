@@ -1,0 +1,42 @@
+!<thin>
+//                                              294       `
+aw35615_driver.o/
+aw35615_global.o/
+platform.o/
+platform_helpers.o/
+dfs.o/
+core.o/
+PDPolicy.o/
+timer.o/
+PDProtocol.o/
+TypeC.o/
+Log.o/
+Port.o/
+vendor_info.o/
+modules/dpm.o/
+modules/HostComm.o/
+modules/observer.o/
+vdm/bitfield_translators.o/
+vdm/vdm.o/
+vdm/vdm_callbacks.o/
+vdm/DisplayPort/dp.o/
+/0              0           0     0     644     276440    `
+/18             0           0     0     644     224960    `
+/36             0           0     0     644     10312     `
+/48             0           0     0     644     360616    `
+/68             0           0     0     644     968       `
+/75             0           0     0     644     58352     `
+/83             0           0     0     644     177512    `
+/95             0           0     0     644     7544      `
+/104            0           0     0     644     71024     `
+/118            0           0     0     644     145600    `
+/127            0           0     0     644     968       `
+/134            0           0     0     644     59688     `
+/142            0           0     0     644     9120      `
+/157            0           0     0     644     57032     `
+/172            0           0     0     644     968       `
+/192            0           0     0     644     6568      `
+/212            0           0     0     644     18160     `
+/240            0           0     0     644     98984     `
+/251            0           0     0     644     55568     `
+/272            0           0     0     644     67968     `

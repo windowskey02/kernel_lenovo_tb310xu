@@ -1,0 +1,1 @@
+cmd_drivers/../tinno/common_features/built-in.a :=  rm -f drivers/../tinno/common_features/built-in.a; llvm-ar rcSTPD drivers/../tinno/common_features/built-in.a drivers/../tinno/common_features/touch/built-in.a drivers/../tinno/common_features/smartpa/aw883xx/built-in.a drivers/../tinno/common_features/lcm/built-in.a drivers/../tinno/common_features/dev_info/built-in.a

@@ -1,0 +1,48 @@
+!<thin>
+//                                              352       `
+mtkfb_console.o/
+disp_assert_layer.o/
+mtkfb.o/
+mtkfb_fence.o/
+fbconfig_kdebug.o/
+mtkfb_vsync.o/
+disp_cust.o/
+debug.o/
+primary_display.o/
+disp_lowpower.o/
+disp_recovery.o/
+disp_lcm.o/
+disp_utils.o/
+mtk_disp_mgr.o/
+compat_mtk_disp_mgr.o/
+disp_helper.o/
+disp_dts_gpio.o/
+disp_rect.o/
+disp_arr.o/
+disp_partial.o/
+mtk_ovl.o/
+layering_rule.o/
+frame_queue.o/
+/0              0           0     0     644     45728     `
+/17             0           0     0     644     60952     `
+/38             0           0     0     644     604936    `
+/47             0           0     0     644     330880    `
+/62             0           0     0     644     1405112   `
+/81             0           0     0     644     234760    `
+/96             0           0     0     644     11216     `
+/109            0           0     0     644     446488    `
+/118            0           0     0     644     1442776   `
+/137            0           0     0     644     444824    `
+/154            0           0     0     644     396656    `
+/171            0           0     0     644     132752    `
+/183            0           0     0     644     8408      `
+/197            0           0     0     644     444192    `
+/213            0           0     0     644     3553888   `
+/236            0           0     0     644     29456     `
+/251            0           0     0     644     185240    `
+/268            0           0     0     644     16896     `
+/281            0           0     0     644     236520    `
+/293            0           0     0     644     248728    `
+/309            0           0     0     644     431624    `
+/320            0           0     0     644     56312     `
+/337            0           0     0     644     220360    `

@@ -1,0 +1,19 @@
+!<thin>
+//                                              132       `
+rs_trace.o/
+rs_base.o/
+rs_main.o/
+rs_usage.o/
+rs_state.o/
+rs_index.o/
+platform/mt6768/rs_vpu_pfm.o/
+platform/mt6768/rs_mdla_pfm.o/
+
+/0              0           0     0     644     185968    `
+/12             0           0     0     644     106096    `
+/23             0           0     0     644     19464     `
+/34             0           0     0     644     362648    `
+/46             0           0     0     644     23784     `
+/58             0           0     0     644     229392    `
+/70             0           0     0     644     4416      `
+/100            0           0     0     644     4432      `

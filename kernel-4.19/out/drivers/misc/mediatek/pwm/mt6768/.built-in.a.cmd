@@ -1,0 +1,1 @@
+cmd_drivers/misc/mediatek/pwm/mt6768/built-in.a :=  rm -f drivers/misc/mediatek/pwm/mt6768/built-in.a; llvm-ar rcSTPD drivers/misc/mediatek/pwm/mt6768/built-in.a drivers/misc/mediatek/pwm/mt6768/mtk_pwm_hal.o
